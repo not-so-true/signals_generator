@@ -1,0 +1,9 @@
+wyswietlacz
+https://pl.aliexpress.com/item/1005006100081942.html?spm=a2g0o.productlist.main.1.389d5f1d97pvRu&algo_pvid=1a6e0aed-3e25-4073-ad66-7f30f096127c&pdp_ext_f=%7B%22order%22%3A%228390%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005006100081942%7C_p_origin_prod%3A
+
+enkoder
+https://www.aliexpress.com/ssr/300000512/BundleDeals2?spm=a2g0o.productlist.main.7.58ffoMcKoMcKZw&productIds=1005007540128131:12000041212673713&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005007540128131%7C_p_origin_prod%3A1005008796691020&pvid=695d9a49-12e9-4c06-8bf4-005674353fea
+Zamówienie, dostawa i jakość zgodne z moimi oczekiwaniami. Przylutowałem kondensator 100nF do A, B i przełącznika. W ten sposób mogę uniknąć intensywnego programowania w celu deflacji. Potrzebuję tylko pinu przerwania i braku biblioteki. Podczas normalnej rotacji odbicie wynosi 5...10%, co mieści się w akceptowalnym zakresie. Kondensatory mogą być również lutowane przez producenta za bardzo niewielką dodatkową opłatę. Ze względu na już zainstalowane rezystory 10K PULLUP, czas ładowania kondensatorów do poziomu WYSOKIEGO wynosi maksymalnie 1,3 ms. Jest to całkowicie wystarczające dla większości częstotliwości.
+
+EEPROM I²C (np. 24L512)
+https://pl.aliexpress.com/item/1005007109141216.html?spm=a2g0o.productlist.main.1.2d5e4OVd4OVdrz&algo_pvid=83eb8cae-6142-4537-a5fa-4839ec3052dc&pdp_ext_f=%7B%22order%22%3A%2270%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005007109141216%7C_p_origin_prod%3A#nav-specification
