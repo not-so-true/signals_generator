@@ -1,0 +1,26 @@
+var signals_8h =
+[
+    [ "Signal", "struct_signal.html", "struct_signal" ],
+    [ "ARB_SAMPLES", "signals_8h.html#a28513349927a1118f1bc3a9ecd59628e", null ],
+    [ "DAC_ku", "signals_8h.html#a6499e8bb5a50e75c79b8edc8bd151007", null ],
+    [ "DAC_MAX_AMP", "signals_8h.html#afeeaa20862b63857a89f4be6eae11442", null ],
+    [ "DAC_MAX_FREQ", "signals_8h.html#ab94c1520935c267726177a745f6e5393", null ],
+    [ "DAC_MAX_VOLT", "signals_8h.html#aeb157ab6595041d8fd9477b6a8d9dac3", null ],
+    [ "DAC_OFFSET", "signals_8h.html#a25d0aa0f5fd314a4c7f101d16350a617", null ],
+    [ "DAC_RES", "signals_8h.html#ab8856ead374d98f2adf805caecb5a670", null ],
+    [ "HYBRID_FREQ", "signals_8h.html#a200c6e3b7dca0d7d9aac094afcd5bf52", null ],
+    [ "MAX_FREQ", "signals_8h.html#a9f1abe07c4d92ce70925be770153bb5d", null ],
+    [ "MIN_FREQ", "signals_8h.html#a3ff435ff8937e2045dcd00a26064594c", null ],
+    [ "SAMPLES", "signals_8h.html#ad0c329adebc27917fc0a4f51079acf6a", null ],
+    [ "TIM6_ARR", "signals_8h.html#a753133d147dce153cab682f0774426d3", null ],
+    [ "TIM_FREQ", "signals_8h.html#a0e9b7316c73cf410f578d835a2a28680", null ],
+    [ "__attribute__", "signals_8h.html#a1b78756be64fdd650473ae33f22553c2", null ],
+    [ "calcSinus", "signals_8h.html#a7a7b365c0cad5bf807c06ca0724b736d", null ],
+    [ "calcTriangle", "signals_8h.html#ac0edf67954b3458ae191a7f1f0af769a", null ],
+    [ "CalculateSamples", "signals_8h.html#a4f129c77fd0c557b748ad2ea1c2e921c", null ],
+    [ "setArbitrary", "signals_8h.html#a279c84224051769e30ea7fd0a4342ecd", null ],
+    [ "setPulse", "signals_8h.html#a0b6f4617a65b04b7c18b9710aaf41a10", null ],
+    [ "StartGenerator", "signals_8h.html#ade44d314a1b060f8652b651a931f2feb", null ],
+    [ "StopGenerator", "signals_8h.html#a3033cae0077cfc123d66b4127415c84d", null ],
+    [ "SignalType", "signals_8h.html#aad6ca876084fe82fadbaf26d6e919ade", null ]
+];

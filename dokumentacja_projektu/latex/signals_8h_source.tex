@@ -1,0 +1,59 @@
+\doxysection{signals.\+h}
+\hypertarget{signals_8h_source}{}\label{signals_8h_source}\index{signals\_generator/core/Inc/signals.h@{signals\_generator/core/Inc/signals.h}}
+\doxymbox{\hyperlink{signals_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ "{}stm32l0xx\_hal.h"{}}}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{comment}{/********************************\ DAC\ section\ *********************************/}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#define\ DAC\_ku\ 1\ }\textcolor{comment}{//\ [V/V]\ wzmocnienie\ stopnia\ wyjsciowego}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#define\ DAC\_RES\ 4095\ }\textcolor{comment}{//\ 2\string^12\ -\/\ 1\ poziomów\ napięcia}}
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#define\ DAC\_MAX\_VOLT\ 3160\ }\textcolor{comment}{//\ napiecie\ odniesienia\ DACa\ [mV]}}
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#define\ DAC\_MAX\_AMP\ 1200\ }\textcolor{comment}{//\ [mV]}}
+\DoxyCodeLine{00024\ \textcolor{preprocessor}{\#define\ DAC\_OFFSET\ 1500.0f\ }\textcolor{comment}{//\ [mV]}}
+\DoxyCodeLine{00025\ \textcolor{preprocessor}{\#define\ DAC\_MAX\_FREQ\ 1000000\ }\textcolor{comment}{//\ [Hz]\ 1\ MHz\ probkowania}}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{preprocessor}{\#define\ TIM\_FREQ\ 32000000\ }\textcolor{comment}{//\ [Hz]\ 32\ MHz\ zegara}}
+\DoxyCodeLine{00028\ \textcolor{preprocessor}{\#define\ TIM6\_ARR\ 32}}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \textcolor{comment}{/******************************\ Signals\ section\ \ ******************************/}}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \textcolor{preprocessor}{\#define\ SAMPLES\ 2000}}
+\DoxyCodeLine{00033\ \textcolor{preprocessor}{\#define\ ARB\_SAMPLES\ 100}}
+\DoxyCodeLine{00034\ \textcolor{preprocessor}{\#define\ MIN\_FREQ\ 10\ }\textcolor{comment}{//\ [Hz]}}
+\DoxyCodeLine{00035\ \textcolor{preprocessor}{\#define\ HYBRID\_FREQ\ 500\ }\textcolor{comment}{//\ [Hz]}}
+\DoxyCodeLine{00036\ \textcolor{preprocessor}{\#define\ MAX\_FREQ\ 10000\ }\textcolor{comment}{//\ [Hz]}}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}\ \doxymbox{\hyperlink{signals_8h_a1b78756be64fdd650473ae33f22553c2}{\_\_attribute\_\_}}((packed))\ \{}
+\DoxyCodeLine{00039\ \ \ \ \ SINUS,}
+\DoxyCodeLine{00040\ \ \ \ \ TRIANGLE,}
+\DoxyCodeLine{00041\ \ \ \ \ SQUARE,}
+\DoxyCodeLine{00042\ \ \ \ \ ARBITRAL,}
+\DoxyCodeLine{00043\ \ \ \ \ SAVE1,}
+\DoxyCodeLine{00044\ \ \ \ \ SAVE2,}
+\DoxyCodeLine{00045\ \ \ \ \ SAVE3}
+\DoxyCodeLine{00046\ \}\ \doxymbox{\hyperlink{signals_8h_aad6ca876084fe82fadbaf26d6e919ade}{SignalType}};}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00048\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00049\ \ \ \ \ \doxymbox{\hyperlink{signals_8h_aad6ca876084fe82fadbaf26d6e919ade}{SignalType}}\ \doxymbox{\hyperlink{struct_signal_a710d0c1d930fac46ba5ad7850d98be58}{type}};}
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{struct_signal_a608135ed82585ef130b16a00d8d333e8}{buffSize}};}
+\DoxyCodeLine{00051\ \ \ \ \ uint16\_t\ \doxymbox{\hyperlink{struct_signal_a5d4bd8053f60df306e8818950744d8b9}{buffor}}[\doxymbox{\hyperlink{signals_8h_ad0c329adebc27917fc0a4f51079acf6a}{SAMPLES}}];}
+\DoxyCodeLine{00052\ \ \ \ \ uint16\_t\ \doxymbox{\hyperlink{struct_signal_ab1fcb2dc55421c15542fe9944e2d05eb}{amplitude}};}
+\DoxyCodeLine{00053\ \ \ \ \ uint16\_t\ \doxymbox{\hyperlink{struct_signal_a72345af27614c312db2b5dbb3fb9a1fa}{frequency}};}
+\DoxyCodeLine{00054\ \ \ \ \ uint8\_t\ \doxymbox{\hyperlink{struct_signal_a62545bfbac3ae88082fc9a01cba0df7c}{duty}};}
+\DoxyCodeLine{00055\ \}\ \doxymbox{\hyperlink{struct_signal}{Signal}};}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \textcolor{comment}{/****************************\ Function\ Prototypes\ *****************************/}}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{signals_8h_ade44d314a1b060f8652b651a931f2feb}{StartGenerator}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00060\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{signals_8h_a3033cae0077cfc123d66b4127415c84d}{StopGenerator}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00062\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{signals_8h_a4f129c77fd0c557b748ad2ea1c2e921c}{CalculateSamples}}(\doxymbox{\hyperlink{struct_signal}{Signal}}*\ \doxymbox{\hyperlink{signals_8c_a01a4a6acb00e82af5bd290402b2fafaf}{signal}});}
+\DoxyCodeLine{00063\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{signals_8h_a7a7b365c0cad5bf807c06ca0724b736d}{calcSinus}}(uint16\_t\ amp,\ uint16\_t\ freq);}
+\DoxyCodeLine{00064\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{signals_8h_ac0edf67954b3458ae191a7f1f0af769a}{calcTriangle}}(uint16\_t\ amp,\ uint16\_t\ freq,\ uint8\_t\ duty);}
+\DoxyCodeLine{00065\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{signals_8h_a0b6f4617a65b04b7c18b9710aaf41a10}{setPulse}}(uint16\_t\ freq,\ uint8\_t\ duty);}
+\DoxyCodeLine{00066\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{signals_8h_a279c84224051769e30ea7fd0a4342ecd}{setArbitrary}}();}
+
+\end{DoxyCode}

@@ -1,0 +1,58 @@
+\doxysection{signals\+\_\+generator/\+core/\+\+Inc/\+button\+\_\+handler.h File Reference}
+\hypertarget{button__handler_8h}{}\label{button__handler_8h}\index{signals\_generator/core/Inc/button\_handler.h@{signals\_generator/core/Inc/button\_handler.h}}
+
+
+:\+ Header for \doxylink{button__handler_8c}{button\+\_\+handler.\+c} file.  
+
+
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal.\+h"{}}\newline
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{button__handler_8h_add56dedbc09f82766e39588e01978e7d}{DEBOUNCE\+\_\+\+MS}}~50
+\item 
+\+\#define \doxymbox{\hyperlink{button__handler_8h_a61271b2f6973cde7a3b2c4c6541026c8}{LONG\+\_\+\+PRESS\+\_\+\+MS}}~1000
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{button__handler_8h_a7407fdb8383362aabd0aafa5c6703944}{Button\+\_\+\+On\+Interrupt}} (\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \texorpdfstring{$\ast$}{*}btn)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+:\+ Header for \doxylink{button__handler_8c}{button\+\_\+handler.\+c} file. 
+
+
+
+\label{doc-define-members}
+\Hypertarget{button__handler_8h_doc-define-members}
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{button__handler_8h_add56dedbc09f82766e39588e01978e7d}\index{button\_handler.h@{button\_handler.h}!DEBOUNCE\_MS@{DEBOUNCE\_MS}}
+\index{DEBOUNCE\_MS@{DEBOUNCE\_MS}!button\_handler.h@{button\_handler.h}}
+\doxysubsubsection{\texorpdfstring{DEBOUNCE\_MS}{DEBOUNCE\_MS}}
+{\footnotesize\ttfamily \label{button__handler_8h_add56dedbc09f82766e39588e01978e7d} 
+\+\#define DEBOUNCE\+\_\+\+MS~50}
+
+\Hypertarget{button__handler_8h_a61271b2f6973cde7a3b2c4c6541026c8}\index{button\_handler.h@{button\_handler.h}!LONG\_PRESS\_MS@{LONG\_PRESS\_MS}}
+\index{LONG\_PRESS\_MS@{LONG\_PRESS\_MS}!button\_handler.h@{button\_handler.h}}
+\doxysubsubsection{\texorpdfstring{LONG\_PRESS\_MS}{LONG\_PRESS\_MS}}
+{\footnotesize\ttfamily \label{button__handler_8h_a61271b2f6973cde7a3b2c4c6541026c8} 
+\+\#define LONG\+\_\+\+PRESS\+\_\+\+MS~1000}
+
+
+
+\label{doc-func-members}
+\Hypertarget{button__handler_8h_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{button__handler_8h_a7407fdb8383362aabd0aafa5c6703944}\index{button\_handler.h@{button\_handler.h}!Button\_OnInterrupt@{Button\_OnInterrupt}}
+\index{Button\_OnInterrupt@{Button\_OnInterrupt}!button\_handler.h@{button\_handler.h}}
+\doxysubsubsection{\texorpdfstring{Button\_OnInterrupt()}{Button\_OnInterrupt()}}
+{\footnotesize\ttfamily \label{button__handler_8h_a7407fdb8383362aabd0aafa5c6703944} 
+void Button\+\_\+\+On\+Interrupt (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{btn}{}\end{DoxyParamCaption})}
+

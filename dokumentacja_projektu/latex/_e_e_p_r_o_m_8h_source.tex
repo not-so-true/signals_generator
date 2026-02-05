@@ -1,0 +1,28 @@
+\doxysection{EEPROM.\+h}
+\hypertarget{_e_e_p_r_o_m_8h_source}{}\label{_e_e_p_r_o_m_8h_source}\index{signals\_generator/core/Inc/EEPROM.h@{signals\_generator/core/Inc/EEPROM.h}}
+\doxymbox{\hyperlink{_e_e_p_r_o_m_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#include\ "{}stdint.h"{}}}
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#include\ "{}stm32l0xx\_hal.h"{}}}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \textcolor{comment}{/*****************************\ Constants\ Section\ ******************************/}}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{preprocessor}{\#define\ EEPROM\_ADDR\ 0xA0}}
+\DoxyCodeLine{00028\ \textcolor{preprocessor}{\#define\ EEPROM\_ARB\_PAGE\ 50}}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \textcolor{preprocessor}{\#define\ PAGE\_SIZE\ 64\ \ \ \ \ }\textcolor{comment}{//\ in\ Bytes}}
+\DoxyCodeLine{00031\ \textcolor{preprocessor}{\#define\ PAGE\_NUM\ \ 512\ \ \ \ }\textcolor{comment}{//\ number\ of\ pages}}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{comment}{/****************************\ Function\ Prototypes\ *****************************/}}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_a41aa723f10dff140428cb0e0495d3544}{EEPROM\_Write}}\ (uint16\_t\ page,\ uint16\_t\ offset,\ uint8\_t\ *data,\ uint16\_t\ size);}
+\DoxyCodeLine{00036\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_a05f57d9b471c1b1e1744317a7adb1dfe}{EEPROM\_Read}}\ (uint16\_t\ page,\ uint16\_t\ offset,\ uint8\_t\ *data,\ uint16\_t\ size);}
+\DoxyCodeLine{00037\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_add67ead64c6867b0d57aff9cbc53fc92}{EEPROM\_PageErase}}\ (uint16\_t\ page);}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_a119c79476484fa1bac7132554d5aa16e}{EEPROM\_Write\_NUM}}\ (uint16\_t\ page,\ uint16\_t\ offset,\ \textcolor{keywordtype}{float}\ \ fdata);}
+\DoxyCodeLine{00040\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_acd697c478107d0de40ca2645fd4dd983}{EEPROM\_Read\_NUM}}\ (uint16\_t\ page,\ uint16\_t\ offset);}
+\DoxyCodeLine{00041\ }
+
+\end{DoxyCode}

@@ -1,0 +1,90 @@
+\doxysection{signals\+\_\+generator/\+core/\+\+Src/\+i2c-\/lcd.c File Reference}
+\hypertarget{i2c-lcd_8c}{}\label{i2c-lcd_8c}\index{signals\_generator/core/Src/i2c-\/lcd.c@{signals\_generator/core/Src/i2c-\/lcd.c}}
+
+
+Obsługa komunikacji z wyświetlaczem.  
+
+
+{\ttfamily \+\#include "{}i2c-\/lcd.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{i2c-lcd_8c_a0934da706080d3b0b3b2f04c9d044e67}{lcd\+\_\+send\+\_\+cmd}} (char cmd)
+\item 
+void \doxymbox{\hyperlink{i2c-lcd_8c_ac6c9650fc3a35bf393a6bf535e6d0b9f}{lcd\+\_\+send\+\_\+data}} (char data)
+\item 
+void \doxymbox{\hyperlink{i2c-lcd_8c_a35c08b1fa742e650f4873939707b893b}{lcd\+\_\+clear}} ()
+\item 
+void \doxymbox{\hyperlink{i2c-lcd_8c_a335c8a975c28b9eb7ee6c27a6efe7c44}{lcd\+\_\+put\+\_\+cur}} (int row, int col)
+\item 
+void \doxymbox{\hyperlink{i2c-lcd_8c_ac23e73124dc9fabae95671fe71d074a6}{lcd\+\_\+init}} ()
+\item 
+void \doxymbox{\hyperlink{i2c-lcd_8c_a234ae1cb5d91fa756d1216e3540222ad}{lcd\+\_\+send\+\_\+string}} (char \texorpdfstring{$\ast$}{*}str)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+I2\+C\+\_\+\+Handle\+Type\+Def \doxymbox{\hyperlink{i2c-lcd_8c_af7b2c26e44dadaaa798a5c3d82914ba7}{hi2c1}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Obsługa komunikacji z wyświetlaczem. 
+
+
+\begin{DoxyItemize}
+\item 
+\end{DoxyItemize}
+
+Plik zabiera funkcje pozwalające przesyłanie ciągów znaków typu string na wyświetlacz 
+
+\label{doc-func-members}
+\Hypertarget{i2c-lcd_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{i2c-lcd_8c_a35c08b1fa742e650f4873939707b893b}\index{i2c-\/lcd.c@{i2c-\/lcd.c}!lcd\_clear@{lcd\_clear}}
+\index{lcd\_clear@{lcd\_clear}!i2c-\/lcd.c@{i2c-\/lcd.c}}
+\doxysubsubsection{\texorpdfstring{lcd\_clear()}{lcd\_clear()}}
+{\footnotesize\ttfamily \label{i2c-lcd_8c_a35c08b1fa742e650f4873939707b893b} 
+void lcd\+\_\+clear (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{i2c-lcd_8c_ac23e73124dc9fabae95671fe71d074a6}\index{i2c-\/lcd.c@{i2c-\/lcd.c}!lcd\_init@{lcd\_init}}
+\index{lcd\_init@{lcd\_init}!i2c-\/lcd.c@{i2c-\/lcd.c}}
+\doxysubsubsection{\texorpdfstring{lcd\_init()}{lcd\_init()}}
+{\footnotesize\ttfamily \label{i2c-lcd_8c_ac23e73124dc9fabae95671fe71d074a6} 
+void lcd\+\_\+init (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{i2c-lcd_8c_a335c8a975c28b9eb7ee6c27a6efe7c44}\index{i2c-\/lcd.c@{i2c-\/lcd.c}!lcd\_put\_cur@{lcd\_put\_cur}}
+\index{lcd\_put\_cur@{lcd\_put\_cur}!i2c-\/lcd.c@{i2c-\/lcd.c}}
+\doxysubsubsection{\texorpdfstring{lcd\_put\_cur()}{lcd\_put\_cur()}}
+{\footnotesize\ttfamily \label{i2c-lcd_8c_a335c8a975c28b9eb7ee6c27a6efe7c44} 
+void lcd\+\_\+put\+\_\+cur (\begin{DoxyParamCaption}\item[{int}]{row}{, }\item[{int}]{col}{}\end{DoxyParamCaption})}
+
+\Hypertarget{i2c-lcd_8c_a0934da706080d3b0b3b2f04c9d044e67}\index{i2c-\/lcd.c@{i2c-\/lcd.c}!lcd\_send\_cmd@{lcd\_send\_cmd}}
+\index{lcd\_send\_cmd@{lcd\_send\_cmd}!i2c-\/lcd.c@{i2c-\/lcd.c}}
+\doxysubsubsection{\texorpdfstring{lcd\_send\_cmd()}{lcd\_send\_cmd()}}
+{\footnotesize\ttfamily \label{i2c-lcd_8c_a0934da706080d3b0b3b2f04c9d044e67} 
+void lcd\+\_\+send\+\_\+cmd (\begin{DoxyParamCaption}\item[{char}]{cmd}{}\end{DoxyParamCaption})}
+
+\Hypertarget{i2c-lcd_8c_ac6c9650fc3a35bf393a6bf535e6d0b9f}\index{i2c-\/lcd.c@{i2c-\/lcd.c}!lcd\_send\_data@{lcd\_send\_data}}
+\index{lcd\_send\_data@{lcd\_send\_data}!i2c-\/lcd.c@{i2c-\/lcd.c}}
+\doxysubsubsection{\texorpdfstring{lcd\_send\_data()}{lcd\_send\_data()}}
+{\footnotesize\ttfamily \label{i2c-lcd_8c_ac6c9650fc3a35bf393a6bf535e6d0b9f} 
+void lcd\+\_\+send\+\_\+data (\begin{DoxyParamCaption}\item[{char}]{data}{}\end{DoxyParamCaption})}
+
+\Hypertarget{i2c-lcd_8c_a234ae1cb5d91fa756d1216e3540222ad}\index{i2c-\/lcd.c@{i2c-\/lcd.c}!lcd\_send\_string@{lcd\_send\_string}}
+\index{lcd\_send\_string@{lcd\_send\_string}!i2c-\/lcd.c@{i2c-\/lcd.c}}
+\doxysubsubsection{\texorpdfstring{lcd\_send\_string()}{lcd\_send\_string()}}
+{\footnotesize\ttfamily \label{i2c-lcd_8c_a234ae1cb5d91fa756d1216e3540222ad} 
+void lcd\+\_\+send\+\_\+string (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{str}{}\end{DoxyParamCaption})}
+
+
+
+\label{doc-var-members}
+\Hypertarget{i2c-lcd_8c_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{i2c-lcd_8c_af7b2c26e44dadaaa798a5c3d82914ba7}\index{i2c-\/lcd.c@{i2c-\/lcd.c}!hi2c1@{hi2c1}}
+\index{hi2c1@{hi2c1}!i2c-\/lcd.c@{i2c-\/lcd.c}}
+\doxysubsubsection{\texorpdfstring{hi2c1}{hi2c1}}
+{\footnotesize\ttfamily \label{i2c-lcd_8c_af7b2c26e44dadaaa798a5c3d82914ba7} 
+I2\+C\+\_\+\+Handle\+Type\+Def hi2c1\hspace{0.3cm}{\ttfamily [extern]}}
+

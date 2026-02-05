@@ -1,0 +1,106 @@
+\doxysubsubsection{RCCEx\+\_\+\+Private\+\_\+\+Macros }
+\hypertarget{group___r_c_c_ex___private___macros}{}\label{group___r_c_c_ex___private___macros}\index{RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}}
+Collaboration diagram for RCCEx\+\_\+\+Private\+\_\+\+Macros:\+
+% FIG 0
+\doxysubsubsubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___private___macros_gad0871c1f91966bdd646d4b583ed16f1b}{IS\+\_\+\+RCC\+\_\+\+USART2\+CLKSOURCE}}(\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___private___macros_ga1460e301aee805e26a6f6a4936213bd5}{IS\+\_\+\+RCC\+\_\+\+LPUART1\+CLKSOURCE}}(\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___private___macros_ga08abf8048ad8806f0fb9199ee3095436}{IS\+\_\+\+RCC\+\_\+\+I2\+C1\+CLKSOURCE}}(\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___private___macros_gafd0dc987cc75a8d4852ba565df935090}{IS\+\_\+\+RCC\+\_\+\+LPTIMCLK}}(\+\_\+\+\_\+\+LPTIMCLK\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___private___macros_ga925a772ad33130a6ab7e10c1ab6e4ebe}{IS\+\_\+\+RCC\+\_\+\+STOPWAKEUP\+\_\+\+CLOCK}}(\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___private___macros_gad52778efb019c0bae5ac6dfb3592c290}{IS\+\_\+\+RCC\+\_\+\+LSE\+\_\+\+DRIVE}}(\+\_\+\+\_\+\+DRIVE\+\_\+\+\_\+)
+\end{DoxyCompactItemize}
+
+
+\doxysubsubsubsection{Detailed Description}
+
+
+\label{doc-define-members}
+\Hypertarget{group___r_c_c_ex___private___macros_doc-define-members}
+\doxysubsubsubsection{Macro Definition Documentation}
+\Hypertarget{group___r_c_c_ex___private___macros_ga08abf8048ad8806f0fb9199ee3095436}\index{RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}!IS\_RCC\_I2C1CLKSOURCE@{IS\_RCC\_I2C1CLKSOURCE}}
+\index{IS\_RCC\_I2C1CLKSOURCE@{IS\_RCC\_I2C1CLKSOURCE}!RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_RCC\_I2C1CLKSOURCE}{IS\_RCC\_I2C1CLKSOURCE}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___private___macros_ga08abf8048ad8806f0fb9199ee3095436} 
+\+\#define IS\+\_\+\+RCC\+\_\+\+I2\+C1\+CLKSOURCE(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___i2_c1___clock___source_ga2fc90800e3059c5e65977746386f651c}{RCC\_I2C1CLKSOURCE\_PCLK1}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___i2_c1___clock___source_ga1a04c52a4f4665188e40cd7f4018ea3f}{RCC\_I2C1CLKSOURCE\_SYSCLK}})||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___i2_c1___clock___source_ga5645524b292048cfe127da02ba9b3df7}{RCC\_I2C1CLKSOURCE\_HSI}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___private___macros_gafd0dc987cc75a8d4852ba565df935090}\index{RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}!IS\_RCC\_LPTIMCLK@{IS\_RCC\_LPTIMCLK}}
+\index{IS\_RCC\_LPTIMCLK@{IS\_RCC\_LPTIMCLK}!RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_RCC\_LPTIMCLK}{IS\_RCC\_LPTIMCLK}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___private___macros_gafd0dc987cc75a8d4852ba565df935090} 
+\+\#define IS\+\_\+\+RCC\+\_\+\+LPTIMCLK(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+LPTIMCLK\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_LPTIMCLK\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_p_t_i_m1___clock___source_ga40cdb170aad26d4c4d0860ad5b35b455}{RCC\_LPTIM1CLKSOURCE\_PCLK1}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_LPTIMCLK\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_p_t_i_m1___clock___source_gac6dc141d42b90f46a14f6dc653856055}{RCC\_LPTIM1CLKSOURCE\_LSI}})\ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_LPTIMCLK\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_p_t_i_m1___clock___source_ga3194a321e6699246642dd78dcdefa7b9}{RCC\_LPTIM1CLKSOURCE\_HSI}})\ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_LPTIMCLK\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_p_t_i_m1___clock___source_ga6f268c170b61a50711db963c02356874}{RCC\_LPTIM1CLKSOURCE\_LSE}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___private___macros_ga1460e301aee805e26a6f6a4936213bd5}\index{RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}!IS\_RCC\_LPUART1CLKSOURCE@{IS\_RCC\_LPUART1CLKSOURCE}}
+\index{IS\_RCC\_LPUART1CLKSOURCE@{IS\_RCC\_LPUART1CLKSOURCE}!RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_RCC\_LPUART1CLKSOURCE}{IS\_RCC\_LPUART1CLKSOURCE}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___private___macros_ga1460e301aee805e26a6f6a4936213bd5} 
+\+\#define IS\+\_\+\+RCC\+\_\+\+LPUART1\+CLKSOURCE(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_ga8158f86dafbb5879aed91b766f64f360}{RCC\_LPUART1CLKSOURCE\_PCLK1}})\ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_gaec4723bf0172e21fcd0a1f85404c370d}{RCC\_LPUART1CLKSOURCE\_SYSCLK}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_gaf12ce77cb8bf9ec5b4053c7c3df8d8a0}{RCC\_LPUART1CLKSOURCE\_LSE}})\ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_gacbe5b8226a6804b33af9409d3de4986d}{RCC\_LPUART1CLKSOURCE\_HSI}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___private___macros_gad52778efb019c0bae5ac6dfb3592c290}\index{RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}!IS\_RCC\_LSE\_DRIVE@{IS\_RCC\_LSE\_DRIVE}}
+\index{IS\_RCC\_LSE\_DRIVE@{IS\_RCC\_LSE\_DRIVE}!RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_RCC\_LSE\_DRIVE}{IS\_RCC\_LSE\_DRIVE}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___private___macros_gad52778efb019c0bae5ac6dfb3592c290} 
+\+\#define IS\+\_\+\+RCC\+\_\+\+LSE\+\_\+\+DRIVE(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+DRIVE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_DRIVE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_s_e_drive___configuration_gab5fa5b50304710db2d7f6d583a225da3}{RCC\_LSEDRIVE\_LOW}})\ \ \ \ \ \ \ \ ||\ ((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_s_e_drive___configuration_ga1151beb7f9869e91fe7617936ad0efff}{RCC\_LSEDRIVE\_MEDIUMLOW}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_DRIVE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_s_e_drive___configuration_ga295eed1e1368d526fa0f6356ceecbc48}{RCC\_LSEDRIVE\_MEDIUMHIGH}})\ ||\ ((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___l_s_e_drive___configuration_ga90b0854f3813d7ab2781519bfa58fd95}{RCC\_LSEDRIVE\_HIGH}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___private___macros_ga925a772ad33130a6ab7e10c1ab6e4ebe}\index{RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}!IS\_RCC\_STOPWAKEUP\_CLOCK@{IS\_RCC\_STOPWAKEUP\_CLOCK}}
+\index{IS\_RCC\_STOPWAKEUP\_CLOCK@{IS\_RCC\_STOPWAKEUP\_CLOCK}!RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_RCC\_STOPWAKEUP\_CLOCK}{IS\_RCC\_STOPWAKEUP\_CLOCK}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___private___macros_ga925a772ad33130a6ab7e10c1ab6e4ebe} 
+\+\#define IS\+\_\+\+RCC\+\_\+\+STOPWAKEUP\+\_\+\+CLOCK(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___stop_wake_up___clock_gac18b40ff768e227cbb2f661b9f40373a}{RCC\_STOP\_WAKEUPCLOCK\_MSI}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___stop_wake_up___clock_ga7230033023839d06ad8cad89ea60a6c9}{RCC\_STOP\_WAKEUPCLOCK\_HSI}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___private___macros_gad0871c1f91966bdd646d4b583ed16f1b}\index{RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}!IS\_RCC\_USART2CLKSOURCE@{IS\_RCC\_USART2CLKSOURCE}}
+\index{IS\_RCC\_USART2CLKSOURCE@{IS\_RCC\_USART2CLKSOURCE}!RCCEx\_Private\_Macros@{RCCEx\_Private\_Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_RCC\_USART2CLKSOURCE}{IS\_RCC\_USART2CLKSOURCE}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___private___macros_gad0871c1f91966bdd646d4b583ed16f1b} 
+\+\#define IS\+\_\+\+RCC\+\_\+\+USART2\+CLKSOURCE(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gab289cffbef2f41c7df1866d7da23e8ec}{RCC\_USART2CLKSOURCE\_PCLK1}})\ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gab06c008b4b6015e3a13fbbdbfe8d0121}{RCC\_USART2CLKSOURCE\_SYSCLK}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gae95fa6fc4e888e6ea48d8f83ea4c0f4b}{RCC\_USART2CLKSOURCE\_LSE}})\ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((\_\_SOURCE\_\_)\ ==\ \doxymbox{\hyperlink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gae2ca7c150d24aa19b3cdfff9859872fc}{RCC\_USART2CLKSOURCE\_HSI}}))}
+
+\end{DoxyCode}

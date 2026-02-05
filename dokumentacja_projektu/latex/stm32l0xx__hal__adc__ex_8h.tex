@@ -1,0 +1,72 @@
+\doxysection{signals\+\_\+generator/\+\+Drivers/\+\+STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver/\+\+Inc/\+stm32l0xx\+\_\+hal\+\_\+adc\+\_\+ex.h File Reference}
+\hypertarget{stm32l0xx__hal__adc__ex_8h}{}\label{stm32l0xx__hal__adc__ex_8h}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_adc\_ex.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_adc\_ex.h}}
+
+
+Header file of ADC HAL extended module.  
+
+
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal\+\_\+def.\+h"{}}\newline
+Include dependency graph for stm32l0xx\+\_\+hal\+\_\+adc\+\_\+ex.\+h:\+
+% FIG 0
+This graph shows which files directly or indirectly include this file:\+
+% FIG 1
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c_ex___channel___mode_ga7069761023b070bb790ed044489ce582}{ADC\+\_\+\+SINGLE\+\_\+\+ENDED}}~0x00000000U   /\+\texorpdfstring{$\ast$}{*} dummy value \texorpdfstring{$\ast$}{*}/\+
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__source_gae0a4be77c45699e79a820768a3184886}{ADC\+\_\+\+EXTERNALTRIGCONV\+\_\+\+T6\+\_\+\+TRGO}}~(0x00000000U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__source_gae46b0b5681a1fc38443ce6daa6eab85c}{ADC\+\_\+\+EXTERNALTRIGCONV\+\_\+\+T21\+\_\+\+CC2}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6b23e26a7ff780ae4a913f9eb3c4fafb}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__source_gaa964f17f527400095888ca28c65507c4}{ADC\+\_\+\+EXTERNALTRIGCONV\+\_\+\+T2\+\_\+\+TRGO}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gabd08752ec8996d12b0dbf1b555f4a67f}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL\+\_\+1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__source_ga44ce0b71a1a4d92f40a8e89f550f63b7}{ADC\+\_\+\+EXTERNALTRIGCONV\+\_\+\+T2\+\_\+\+CC4}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gabd08752ec8996d12b0dbf1b555f4a67f}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6b23e26a7ff780ae4a913f9eb3c4fafb}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__source_gaabc6a11dc115b662415c0173c505fd21}{ADC\+\_\+\+EXTERNALTRIGCONV\+\_\+\+T22\+\_\+\+TRGO}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaf417f2e3a6ca8d741d074fc2734e3b9d}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL\+\_\+2}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__source_ga41bef7b6bfdb6641a97e89aa4abc405e}{ADC\+\_\+\+EXTERNALTRIGCONV\+\_\+\+T3\+\_\+\+TRGO}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaf417f2e3a6ca8d741d074fc2734e3b9d}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gabd08752ec8996d12b0dbf1b555f4a67f}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL\+\_\+1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__source_gaded75d5ddcb64cf735044cdc753571a9}{ADC\+\_\+\+EXTERNALTRIGCONV\+\_\+\+EXT\+\_\+\+IT11}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaf417f2e3a6ca8d741d074fc2734e3b9d}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gabd08752ec8996d12b0dbf1b555f4a67f}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6b23e26a7ff780ae4a913f9eb3c4fafb}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__source_ga349ec6a1c2a362fba718cbfd068e50dc}{ADC\+\_\+\+SOFTWARE\+\_\+\+START}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga01460f832e7bd04e150f86425aa922dd}{ADC\+\_\+\+CFGR1\+\_\+\+EXTSEL}} + 1U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___s_y_s_c_f_g__internal__paths__flags__definition_gacae37f26dc62ccc7841c5876947b29f9}{ADC\+\_\+\+FLAG\+\_\+\+SENSOR}}~\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga52c6a86e352651c91b2f5bddb0c5d483}{SYSCFG\+\_\+\+CFGR3\+\_\+\+VREFINT\+\_\+\+RDYF}}
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___s_y_s_c_f_g__internal__paths__flags__definition_ga9f8e3e692df2d6dc2ffe7e315a23fc57}{ADC\+\_\+\+FLAG\+\_\+\+VREFINT}}~\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga5628b06046c2e2c8c8afa57c8dca770d}{SYSCFG\+\_\+\+VREFINT\+\_\+\+ADC\+\_\+\+RDYF}}
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c_ex___private___macros_ga36085309a86240840dfe793023b55750}{IS\+\_\+\+ADC\+\_\+\+SINGLE\+\_\+\+DIFFERENTIAL}}(SING\+\_\+\+DIFF)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c_ex__calibration__factor__length__verification_gaad3e8e60e1301aa05e813b84f4b160bd}{IS\+\_\+\+ADC\+\_\+\+CALFACT}}(\+\_\+\+Calibration\+\_\+\+Factor\+\_\+)
+\begin{DoxyCompactList}\small\item\em Calibration factor length verification (7 bits maximum). \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_ga12d140e07af14ab117239e9d0b4a6545}{HAL\+\_\+\+ADCEx\+\_\+\+Calibration\+\_\+\+Start}} (\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}}, uint32\+\_\+t Single\+Diff)
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_gaf2f0a441cdd5047e313d5be7abbdb022}{HAL\+\_\+\+ADCEx\+\_\+\+Calibration\+\_\+\+Get\+Value}} (\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}}, uint32\+\_\+t Single\+Diff)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_ga716630eb7958eb75d3053c886a205e48}{HAL\+\_\+\+ADCEx\+\_\+\+Calibration\+\_\+\+Set\+Value}} (\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}}, uint32\+\_\+t Single\+Diff, uint32\+\_\+t Calibration\+Factor)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_gabd3ab06f4f8800d941860d0569d10b0a}{HAL\+\_\+\+ADCEx\+\_\+\+Enable\+VREFINT}} (void)
+\item 
+void \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_gaac38ad106d666cb2f6cc1595027241b7}{HAL\+\_\+\+ADCEx\+\_\+\+Disable\+VREFINT}} (void)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_ga4e884dfb1f38c9927db48f41d6ca6af0}{HAL\+\_\+\+ADCEx\+\_\+\+Enable\+VREFINTTemp\+Sensor}} (void)
+\item 
+void \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_gaa17bc4941389b6b33431fdafcb0b1898}{HAL\+\_\+\+ADCEx\+\_\+\+Disable\+VREFINTTemp\+Sensor}} (void)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Header file of ADC HAL extended module. 
+
+\begin{DoxyAuthor}{Author}
+MCD Application Team 
+\end{DoxyAuthor}
+\begin{DoxyAttention}{Attention}
+
+\end{DoxyAttention}
+Copyright (c) 2016 STMicroelectronics. All rights reserved.
+
+This software is licensed under terms that can be found in the LICENSE file in the root directory of this software component. If no LICENSE file comes with this software, it is provided AS-\/\+IS. 

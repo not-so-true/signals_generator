@@ -1,0 +1,344 @@
+\doxysection{signals\+\_\+generator/\+core/\+\+Src/\+ui.c File Reference}
+\hypertarget{ui_8c}{}\label{ui_8c}\index{signals\_generator/core/Src/ui.c@{signals\_generator/core/Src/ui.c}}
+
+
+Obsługa UI oraz maszyny stanów menu.  
+
+
+{\ttfamily \+\#include "{}ui.\+h"{}}\newline
+{\ttfamily \+\#include "{}i2c-\/lcd.\+h"{}}\newline
+{\ttfamily \+\#include "{}button\+\_\+handler.\+h"{}}\newline
+{\ttfamily \+\#include $<$stdio.\+h$>$}\newline
+{\ttfamily \+\#include $<$string.\+h$>$}\newline
+{\ttfamily \+\#include "{}EEPROM.\+h"{}}\newline
+{\ttfamily \+\#include "{}signals.\+h"{}}\newline
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_save_slot__t}{Save\+Slot\+\_\+t}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{ui_8c_a3342fc5c823ce30195037c48dcc8bccb}{SIGNAL\+\_\+\+COUNT}}~(sizeof(\doxymbox{\hyperlink{ui_8c_ab6a4f456197d8cbac82a274b4011a49e}{SIGNAL\+\_\+\+NAMES}}) /\+ sizeof(\doxymbox{\hyperlink{ui_8c_ab6a4f456197d8cbac82a274b4011a49e}{SIGNAL\+\_\+\+NAMES}}\+[0]\+))
+\item 
+\+\#define \doxymbox{\hyperlink{ui_8c_ac01bfae6eba1dbf3735f7f000a1a02a4}{PARAMETERS\+\_\+\+COUNT}}~(sizeof(\doxymbox{\hyperlink{ui_8c_ac45c816b0c9957b8043e900bf8b4ecd1}{PARAMETERS}}) /\+ sizeof(\doxymbox{\hyperlink{ui_8c_ac45c816b0c9957b8043e900bf8b4ecd1}{PARAMETERS}}\+[0]\+))
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{ui_8c_a55aaeaa82656ec027048c109b598fc11}{UI\+\_\+\+Init}} (void)
+\item 
+void \doxymbox{\hyperlink{ui_8c_a7816985fa2611f352fa2bcec21a66849}{UI\+\_\+\+Process}} (int32\+\_\+t enc\+\_\+diff)
+\item 
+void \doxymbox{\hyperlink{ui_8c_a92f583be02b7541ef33c655c2cf2cf27}{UI\+\_\+\+Update\+Display}} (void)
+\item 
+void \doxymbox{\hyperlink{ui_8c_a3234b3284c568ed56e701b98e6f064fb}{UI\+\_\+\+Save\+To\+EEPROM}} (uint8\+\_\+t slot)
+\item 
+void \doxymbox{\hyperlink{ui_8c_a81e3e8b2bb8a0b872bee06b9ab97429c}{UI\+\_\+\+Load\+All\+Saves}} (void)
+\item 
+void \doxymbox{\hyperlink{ui_8c_a49e3732cbca27a3db667ee5a1c883797}{UI\+\_\+\+Load\+Slot\+To\+Current}} (uint8\+\_\+t slot)
+\item 
+void \doxymbox{\hyperlink{ui_8c_a0d7e4afb2bd942af8c827c456e73ab4c}{UI\+\_\+\+Temporary\+Display}} (const char \texorpdfstring{$\ast$}{*}message1, const char \texorpdfstring{$\ast$}{*}message2)
+\item 
+void \doxymbox{\hyperlink{ui_8c_a5e433d3a46eda66a50c81c1eda46c84b}{UART\+\_\+\+Handler}} (void)
+\item 
+void \doxymbox{\hyperlink{ui_8c_a111ca6cdc05ca1334fc90be9dc18eeda}{UART\+\_\+\+Log}} (char \texorpdfstring{$\ast$}{*}msg)
+\item 
+int \doxymbox{\hyperlink{ui_8c_ad26faebf0996934fa88d8d893be2d60d}{UI\+\_\+\+Connectivity\+Tester}} (uint8\+\_\+t is\+\_\+first\+\_\+init)
+\begin{DoxyCompactList}\small\item\em Tester łączności i system monitorowania stanu sprzętu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+I2\+C\+\_\+\+Handle\+Type\+Def \doxymbox{\hyperlink{ui_8c_af7b2c26e44dadaaa798a5c3d82914ba7}{hi2c1}}
+\item 
+UART\+\_\+\+Handle\+Type\+Def \doxymbox{\hyperlink{ui_8c_aa9479c261d65eecedd3d9582f7f0f89c}{huart2}}
+\item 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \doxymbox{\hyperlink{ui_8c_ac9586e67d9fd1793b4d1f2594b40a01b}{btn\+\_\+up}}
+\item 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \doxymbox{\hyperlink{ui_8c_a4e9f99bae4b5dfc493589442c0702025}{btn\+\_\+dwn}}
+\item 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \doxymbox{\hyperlink{ui_8c_ad8575a0a3a48485de570861fd5ad9041}{btn\+\_\+lft}}
+\item 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \doxymbox{\hyperlink{ui_8c_aa3566310aa5816dbe29cfc71d61ea062}{btn\+\_\+rht}}
+\item 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \doxymbox{\hyperlink{ui_8c_a50d3b262940563bbd4de9112a0c9c849}{btn\+\_\+mid}}
+\item 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \doxymbox{\hyperlink{ui_8c_a2ec18a52ffbb7f3f26943cdd4f126dee}{btn\+\_\+rst}}
+\item 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \doxymbox{\hyperlink{ui_8c_abcf10636577e901f9e704ee813abed43}{btn\+\_\+en}}
+\item 
+\doxymbox{\hyperlink{struct_user_interface__t}{User\+Interface\+\_\+t}} \doxymbox{\hyperlink{ui_8c_ad5f570451a74c7a96285029c68fa7666}{ui}}
+\item 
+\doxymbox{\hyperlink{struct_signal}{Signal}} \doxymbox{\hyperlink{ui_8c_a01a4a6acb00e82af5bd290402b2fafaf}{signal}}
+\item 
+const char \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{ui_8c_ab6a4f456197d8cbac82a274b4011a49e}{SIGNAL\+\_\+\+NAMES}} \+[$\,$]\+ = \{"{}SINUS"{}, "{}RAMP"{}, "{}SQUARE"{}, "{}ARBITRARY"{}, "{}SAVE 1"{}, "{}SAVE 2"{}, "{}SAVE 3"{}\}
+\item 
+const char \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{ui_8c_a9cdc2969314fd84c17ce87e015fd842b}{SIGNAL\+\_\+\+NAMES\+\_\+\+SHORT}} \+[$\,$]\+ = \{"{}SINUS"{}, "{}RAMP"{}, "{}SQU"{}, "{}ARB"{}, "{}SAVE1"{}, "{}SAVE2"{}, "{}SAVE3"{}\}
+\item 
+char \doxymbox{\hyperlink{ui_8c_ac45c816b0c9957b8043e900bf8b4ecd1}{PARAMETERS}} \+[6]\+\+[17]\+
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{ui_8c_a427342a848c778f39ea28857d9ca18eb}{msg\+\_\+timeout}} = 0
+\item 
+const char \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{ui_8c_a9f1a371cd50471012c9db0feef7bd896}{current\+\_\+msg1}} = NULL
+\item 
+const char \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{ui_8c_a8a3915d39928517a9ef30d9bf5c1b4e9}{current\+\_\+msg2}} = NULL
+\item 
+uint8\+\_\+t \doxymbox{\hyperlink{ui_8c_a881a195b413b82321d7052713b8f3173}{output\+\_\+select}} = 0
+\item 
+uint8\+\_\+t \doxymbox{\hyperlink{ui_8c_a34373f8674af9ba1041ff35db56230e4}{save\+\_\+select}} = 0
+\item 
+uint8\+\_\+t \doxymbox{\hyperlink{ui_8c_afb29488d142e8ff57212bed64f75d235}{overwrite\+\_\+confirmation\+\_\+select}} = 0
+\item 
+\doxymbox{\hyperlink{struct_save_slot__t}{Save\+Slot\+\_\+t}} \doxymbox{\hyperlink{ui_8c_ab68ec34f45b4b069551151bbf2589743}{saveslots}} \+[3]\+
+\item 
+uint16\+\_\+t \doxymbox{\hyperlink{ui_8c_a3c2616f157cb74c4dfd6a57718c63485}{arbitral\+\_\+buffer}} \+[\doxymbox{\hyperlink{signals_8h_a28513349927a1118f1bc3a9ecd59628e}{ARB\+\_\+\+SAMPLES}}]\+
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Obsługa UI oraz maszyny stanów menu. 
+
+\begin{DoxyAuthor}{Authors}
+Kacper Konopacki, Kamil Tokarski
+\begin{DoxyItemize}
+\item 
+\end{DoxyItemize}
+\end{DoxyAuthor}
+Moduł zarządza wyświetlaczem LCD 16x2, interpretuje sygnały z enkodera i przycisków oraz kontroluje przepływ między stanami:\+
+\begin{DoxyItemize}
+\item {\bfseries{STATE\+\_\+\+SIGNAL\+\_\+\+SELECT}}:\+ Wybór rodzaju przebiegu.
+\item {\bfseries{STATE\+\_\+\+PARAM\+\_\+\+EDIT}}:\+ Edycja parametrów (amplituda, częstotliwość, wypełnienie), przełączanie wyjścia oraz umożliwienie zapisu.
+\item {\bfseries{STATE\+\_\+\+SAVE\+\_\+\+MENU}}:\+ Zarządzanie slotami pamięci EEPROM.
+\item {\bfseries{STATE\+\_\+\+OVERWRITE\+\_\+\+SAVE}}:\+ Potwierdzenie nadpisania istniejącego zapisu. 
+\end{DoxyItemize}
+
+\label{doc-define-members}
+\Hypertarget{ui_8c_doc-define-members}
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{ui_8c_ac01bfae6eba1dbf3735f7f000a1a02a4}\index{ui.c@{ui.c}!PARAMETERS\_COUNT@{PARAMETERS\_COUNT}}
+\index{PARAMETERS\_COUNT@{PARAMETERS\_COUNT}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{PARAMETERS\_COUNT}{PARAMETERS\_COUNT}}
+{\footnotesize\ttfamily \label{ui_8c_ac01bfae6eba1dbf3735f7f000a1a02a4} 
+\+\#define PARAMETERS\+\_\+\+COUNT~(sizeof(\doxymbox{\hyperlink{ui_8c_ac45c816b0c9957b8043e900bf8b4ecd1}{PARAMETERS}}) /\+ sizeof(\doxymbox{\hyperlink{ui_8c_ac45c816b0c9957b8043e900bf8b4ecd1}{PARAMETERS}}\+[0]\+))}
+
+\Hypertarget{ui_8c_a3342fc5c823ce30195037c48dcc8bccb}\index{ui.c@{ui.c}!SIGNAL\_COUNT@{SIGNAL\_COUNT}}
+\index{SIGNAL\_COUNT@{SIGNAL\_COUNT}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{SIGNAL\_COUNT}{SIGNAL\_COUNT}}
+{\footnotesize\ttfamily \label{ui_8c_a3342fc5c823ce30195037c48dcc8bccb} 
+\+\#define SIGNAL\+\_\+\+COUNT~(sizeof(\doxymbox{\hyperlink{ui_8c_ab6a4f456197d8cbac82a274b4011a49e}{SIGNAL\+\_\+\+NAMES}}) /\+ sizeof(\doxymbox{\hyperlink{ui_8c_ab6a4f456197d8cbac82a274b4011a49e}{SIGNAL\+\_\+\+NAMES}}\+[0]\+))}
+
+
+
+\label{doc-func-members}
+\Hypertarget{ui_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{ui_8c_a5e433d3a46eda66a50c81c1eda46c84b}\index{ui.c@{ui.c}!UART\_Handler@{UART\_Handler}}
+\index{UART\_Handler@{UART\_Handler}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{UART\_Handler()}{UART\_Handler()}}
+{\footnotesize\ttfamily \label{ui_8c_a5e433d3a46eda66a50c81c1eda46c84b} 
+void UART\+\_\+\+Handler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8c_a111ca6cdc05ca1334fc90be9dc18eeda}\index{ui.c@{ui.c}!UART\_Log@{UART\_Log}}
+\index{UART\_Log@{UART\_Log}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{UART\_Log()}{UART\_Log()}}
+{\footnotesize\ttfamily \label{ui_8c_a111ca6cdc05ca1334fc90be9dc18eeda} 
+void UART\+\_\+\+Log (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{msg}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8c_ad26faebf0996934fa88d8d893be2d60d}\index{ui.c@{ui.c}!UI\_ConnectivityTester@{UI\_ConnectivityTester}}
+\index{UI\_ConnectivityTester@{UI\_ConnectivityTester}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{UI\_ConnectivityTester()}{UI\_ConnectivityTester()}}
+{\footnotesize\ttfamily \label{ui_8c_ad26faebf0996934fa88d8d893be2d60d} 
+int UI\+\_\+\+Connectivity\+Tester (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{is\+\_\+first\+\_\+init}{}\end{DoxyParamCaption})}
+
+
+
+Tester łączności i system monitorowania stanu sprzętu. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em is\+\_\+first\+\_\+init} & 1:\+ Pełna inicjalizacja z komunikatami, 0:\+ Ciche sprawdzenie w tle. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int 0 jeśli OK, 1 jeśli wystąpił błąd krytyczny. 
+\end{DoxyReturn}
+\Hypertarget{ui_8c_a55aaeaa82656ec027048c109b598fc11}\index{ui.c@{ui.c}!UI\_Init@{UI\_Init}}
+\index{UI\_Init@{UI\_Init}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{UI\_Init()}{UI\_Init()}}
+{\footnotesize\ttfamily \label{ui_8c_a55aaeaa82656ec027048c109b598fc11} 
+void UI\+\_\+\+Init (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8c_a81e3e8b2bb8a0b872bee06b9ab97429c}\index{ui.c@{ui.c}!UI\_LoadAllSaves@{UI\_LoadAllSaves}}
+\index{UI\_LoadAllSaves@{UI\_LoadAllSaves}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{UI\_LoadAllSaves()}{UI\_LoadAllSaves()}}
+{\footnotesize\ttfamily \label{ui_8c_a81e3e8b2bb8a0b872bee06b9ab97429c} 
+void UI\+\_\+\+Load\+All\+Saves (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8c_a49e3732cbca27a3db667ee5a1c883797}\index{ui.c@{ui.c}!UI\_LoadSlotToCurrent@{UI\_LoadSlotToCurrent}}
+\index{UI\_LoadSlotToCurrent@{UI\_LoadSlotToCurrent}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{UI\_LoadSlotToCurrent()}{UI\_LoadSlotToCurrent()}}
+{\footnotesize\ttfamily \label{ui_8c_a49e3732cbca27a3db667ee5a1c883797} 
+void UI\+\_\+\+Load\+Slot\+To\+Current (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{slot}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8c_a7816985fa2611f352fa2bcec21a66849}\index{ui.c@{ui.c}!UI\_Process@{UI\_Process}}
+\index{UI\_Process@{UI\_Process}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{UI\_Process()}{UI\_Process()}}
+{\footnotesize\ttfamily \label{ui_8c_a7816985fa2611f352fa2bcec21a66849} 
+void UI\+\_\+\+Process (\begin{DoxyParamCaption}\item[{int32\+\_\+t}]{enc\+\_\+diff}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8c_a3234b3284c568ed56e701b98e6f064fb}\index{ui.c@{ui.c}!UI\_SaveToEEPROM@{UI\_SaveToEEPROM}}
+\index{UI\_SaveToEEPROM@{UI\_SaveToEEPROM}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{UI\_SaveToEEPROM()}{UI\_SaveToEEPROM()}}
+{\footnotesize\ttfamily \label{ui_8c_a3234b3284c568ed56e701b98e6f064fb} 
+void UI\+\_\+\+Save\+To\+EEPROM (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{slot}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8c_a0d7e4afb2bd942af8c827c456e73ab4c}\index{ui.c@{ui.c}!UI\_TemporaryDisplay@{UI\_TemporaryDisplay}}
+\index{UI\_TemporaryDisplay@{UI\_TemporaryDisplay}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{UI\_TemporaryDisplay()}{UI\_TemporaryDisplay()}}
+{\footnotesize\ttfamily \label{ui_8c_a0d7e4afb2bd942af8c827c456e73ab4c} 
+void UI\+\_\+\+Temporary\+Display (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{message1}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{message2}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8c_a92f583be02b7541ef33c655c2cf2cf27}\index{ui.c@{ui.c}!UI\_UpdateDisplay@{UI\_UpdateDisplay}}
+\index{UI\_UpdateDisplay@{UI\_UpdateDisplay}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{UI\_UpdateDisplay()}{UI\_UpdateDisplay()}}
+{\footnotesize\ttfamily \label{ui_8c_a92f583be02b7541ef33c655c2cf2cf27} 
+void UI\+\_\+\+Update\+Display (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+\label{doc-var-members}
+\Hypertarget{ui_8c_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{ui_8c_a3c2616f157cb74c4dfd6a57718c63485}\index{ui.c@{ui.c}!arbitral\_buffer@{arbitral\_buffer}}
+\index{arbitral\_buffer@{arbitral\_buffer}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{arbitral\_buffer}{arbitral\_buffer}}
+{\footnotesize\ttfamily \label{ui_8c_a3c2616f157cb74c4dfd6a57718c63485} 
+uint16\+\_\+t arbitral\+\_\+buffer\+[\doxymbox{\hyperlink{signals_8h_a28513349927a1118f1bc3a9ecd59628e}{ARB\+\_\+\+SAMPLES}}]\+}
+
+\Hypertarget{ui_8c_a4e9f99bae4b5dfc493589442c0702025}\index{ui.c@{ui.c}!btn\_dwn@{btn\_dwn}}
+\index{btn\_dwn@{btn\_dwn}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{btn\_dwn}{btn\_dwn}}
+{\footnotesize\ttfamily \label{ui_8c_a4e9f99bae4b5dfc493589442c0702025} 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} btn\+\_\+dwn}
+
+\Hypertarget{ui_8c_abcf10636577e901f9e704ee813abed43}\index{ui.c@{ui.c}!btn\_en@{btn\_en}}
+\index{btn\_en@{btn\_en}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{btn\_en}{btn\_en}}
+{\footnotesize\ttfamily \label{ui_8c_abcf10636577e901f9e704ee813abed43} 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} btn\+\_\+en}
+
+\Hypertarget{ui_8c_ad8575a0a3a48485de570861fd5ad9041}\index{ui.c@{ui.c}!btn\_lft@{btn\_lft}}
+\index{btn\_lft@{btn\_lft}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{btn\_lft}{btn\_lft}}
+{\footnotesize\ttfamily \label{ui_8c_ad8575a0a3a48485de570861fd5ad9041} 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} btn\+\_\+lft}
+
+\Hypertarget{ui_8c_a50d3b262940563bbd4de9112a0c9c849}\index{ui.c@{ui.c}!btn\_mid@{btn\_mid}}
+\index{btn\_mid@{btn\_mid}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{btn\_mid}{btn\_mid}}
+{\footnotesize\ttfamily \label{ui_8c_a50d3b262940563bbd4de9112a0c9c849} 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} btn\+\_\+mid}
+
+\Hypertarget{ui_8c_aa3566310aa5816dbe29cfc71d61ea062}\index{ui.c@{ui.c}!btn\_rht@{btn\_rht}}
+\index{btn\_rht@{btn\_rht}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{btn\_rht}{btn\_rht}}
+{\footnotesize\ttfamily \label{ui_8c_aa3566310aa5816dbe29cfc71d61ea062} 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} btn\+\_\+rht}
+
+\Hypertarget{ui_8c_a2ec18a52ffbb7f3f26943cdd4f126dee}\index{ui.c@{ui.c}!btn\_rst@{btn\_rst}}
+\index{btn\_rst@{btn\_rst}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{btn\_rst}{btn\_rst}}
+{\footnotesize\ttfamily \label{ui_8c_a2ec18a52ffbb7f3f26943cdd4f126dee} 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} btn\+\_\+rst}
+
+\Hypertarget{ui_8c_ac9586e67d9fd1793b4d1f2594b40a01b}\index{ui.c@{ui.c}!btn\_up@{btn\_up}}
+\index{btn\_up@{btn\_up}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{btn\_up}{btn\_up}}
+{\footnotesize\ttfamily \label{ui_8c_ac9586e67d9fd1793b4d1f2594b40a01b} 
+\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} btn\+\_\+up\hspace{0.3cm}{\ttfamily [extern]}}
+
+\Hypertarget{ui_8c_a9f1a371cd50471012c9db0feef7bd896}\index{ui.c@{ui.c}!current\_msg1@{current\_msg1}}
+\index{current\_msg1@{current\_msg1}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{current\_msg1}{current\_msg1}}
+{\footnotesize\ttfamily \label{ui_8c_a9f1a371cd50471012c9db0feef7bd896} 
+const char\texorpdfstring{$\ast$}{*} current\+\_\+msg1 = NULL}
+
+\Hypertarget{ui_8c_a8a3915d39928517a9ef30d9bf5c1b4e9}\index{ui.c@{ui.c}!current\_msg2@{current\_msg2}}
+\index{current\_msg2@{current\_msg2}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{current\_msg2}{current\_msg2}}
+{\footnotesize\ttfamily \label{ui_8c_a8a3915d39928517a9ef30d9bf5c1b4e9} 
+const char\texorpdfstring{$\ast$}{*} current\+\_\+msg2 = NULL}
+
+\Hypertarget{ui_8c_af7b2c26e44dadaaa798a5c3d82914ba7}\index{ui.c@{ui.c}!hi2c1@{hi2c1}}
+\index{hi2c1@{hi2c1}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{hi2c1}{hi2c1}}
+{\footnotesize\ttfamily \label{ui_8c_af7b2c26e44dadaaa798a5c3d82914ba7} 
+I2\+C\+\_\+\+Handle\+Type\+Def hi2c1\hspace{0.3cm}{\ttfamily [extern]}}
+
+\Hypertarget{ui_8c_aa9479c261d65eecedd3d9582f7f0f89c}\index{ui.c@{ui.c}!huart2@{huart2}}
+\index{huart2@{huart2}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{huart2}{huart2}}
+{\footnotesize\ttfamily \label{ui_8c_aa9479c261d65eecedd3d9582f7f0f89c} 
+UART\+\_\+\+Handle\+Type\+Def huart2\hspace{0.3cm}{\ttfamily [extern]}}
+
+\Hypertarget{ui_8c_a427342a848c778f39ea28857d9ca18eb}\index{ui.c@{ui.c}!msg\_timeout@{msg\_timeout}}
+\index{msg\_timeout@{msg\_timeout}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{msg\_timeout}{msg\_timeout}}
+{\footnotesize\ttfamily \label{ui_8c_a427342a848c778f39ea28857d9ca18eb} 
+uint32\+\_\+t msg\+\_\+timeout = 0}
+
+\Hypertarget{ui_8c_a881a195b413b82321d7052713b8f3173}\index{ui.c@{ui.c}!output\_select@{output\_select}}
+\index{output\_select@{output\_select}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{output\_select}{output\_select}}
+{\footnotesize\ttfamily \label{ui_8c_a881a195b413b82321d7052713b8f3173} 
+uint8\+\_\+t output\+\_\+select = 0}
+
+\Hypertarget{ui_8c_afb29488d142e8ff57212bed64f75d235}\index{ui.c@{ui.c}!overwrite\_confirmation\_select@{overwrite\_confirmation\_select}}
+\index{overwrite\_confirmation\_select@{overwrite\_confirmation\_select}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{overwrite\_confirmation\_select}{overwrite\_confirmation\_select}}
+{\footnotesize\ttfamily \label{ui_8c_afb29488d142e8ff57212bed64f75d235} 
+uint8\+\_\+t overwrite\+\_\+confirmation\+\_\+select = 0}
+
+\Hypertarget{ui_8c_ac45c816b0c9957b8043e900bf8b4ecd1}\index{ui.c@{ui.c}!PARAMETERS@{PARAMETERS}}
+\index{PARAMETERS@{PARAMETERS}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{PARAMETERS}{PARAMETERS}}
+{\footnotesize\ttfamily \label{ui_8c_ac45c816b0c9957b8043e900bf8b4ecd1} 
+char PARAMETERS\+[6]\+\+[17]\+}
+
+\Hypertarget{ui_8c_a34373f8674af9ba1041ff35db56230e4}\index{ui.c@{ui.c}!save\_select@{save\_select}}
+\index{save\_select@{save\_select}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{save\_select}{save\_select}}
+{\footnotesize\ttfamily \label{ui_8c_a34373f8674af9ba1041ff35db56230e4} 
+uint8\+\_\+t save\+\_\+select = 0}
+
+\Hypertarget{ui_8c_ab68ec34f45b4b069551151bbf2589743}\index{ui.c@{ui.c}!saveslots@{saveslots}}
+\index{saveslots@{saveslots}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{saveslots}{saveslots}}
+{\footnotesize\ttfamily \label{ui_8c_ab68ec34f45b4b069551151bbf2589743} 
+\doxymbox{\hyperlink{struct_save_slot__t}{Save\+Slot\+\_\+t}} saveslots\+[3]\+}
+
+\Hypertarget{ui_8c_a01a4a6acb00e82af5bd290402b2fafaf}\index{ui.c@{ui.c}!signal@{signal}}
+\index{signal@{signal}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{signal}{signal}}
+{\footnotesize\ttfamily \label{ui_8c_a01a4a6acb00e82af5bd290402b2fafaf} 
+\doxymbox{\hyperlink{struct_signal}{Signal}} signal\hspace{0.3cm}{\ttfamily [extern]}}
+
+\Hypertarget{ui_8c_ab6a4f456197d8cbac82a274b4011a49e}\index{ui.c@{ui.c}!SIGNAL\_NAMES@{SIGNAL\_NAMES}}
+\index{SIGNAL\_NAMES@{SIGNAL\_NAMES}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{SIGNAL\_NAMES}{SIGNAL\_NAMES}}
+{\footnotesize\ttfamily \label{ui_8c_ab6a4f456197d8cbac82a274b4011a49e} 
+const char\texorpdfstring{$\ast$}{*} SIGNAL\+\_\+\+NAMES\+[$\,$]\+ = \{"{}SINUS"{}, "{}RAMP"{}, "{}SQUARE"{}, "{}ARBITRARY"{}, "{}SAVE 1"{}, "{}SAVE 2"{}, "{}SAVE 3"{}\}}
+
+\Hypertarget{ui_8c_a9cdc2969314fd84c17ce87e015fd842b}\index{ui.c@{ui.c}!SIGNAL\_NAMES\_SHORT@{SIGNAL\_NAMES\_SHORT}}
+\index{SIGNAL\_NAMES\_SHORT@{SIGNAL\_NAMES\_SHORT}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{SIGNAL\_NAMES\_SHORT}{SIGNAL\_NAMES\_SHORT}}
+{\footnotesize\ttfamily \label{ui_8c_a9cdc2969314fd84c17ce87e015fd842b} 
+const char\texorpdfstring{$\ast$}{*} SIGNAL\+\_\+\+NAMES\+\_\+\+SHORT\+[$\,$]\+ = \{"{}SINUS"{}, "{}RAMP"{}, "{}SQU"{}, "{}ARB"{}, "{}SAVE1"{}, "{}SAVE2"{}, "{}SAVE3"{}\}}
+
+\Hypertarget{ui_8c_ad5f570451a74c7a96285029c68fa7666}\index{ui.c@{ui.c}!ui@{ui}}
+\index{ui@{ui}!ui.c@{ui.c}}
+\doxysubsubsection{\texorpdfstring{ui}{ui}}
+{\footnotesize\ttfamily \label{ui_8c_ad5f570451a74c7a96285029c68fa7666} 
+\doxymbox{\hyperlink{struct_user_interface__t}{User\+Interface\+\_\+t}} ui\hspace{0.3cm}{\ttfamily [extern]}}
+

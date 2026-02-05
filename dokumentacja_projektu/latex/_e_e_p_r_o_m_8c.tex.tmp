@@ -1,0 +1,123 @@
+\doxysection{signals\+\_\+generator/\+\+Core/\+\+Src/\+\+EEPROM.c File Reference}
+\hypertarget{_e_e_p_r_o_m_8c}{}\label{_e_e_p_r_o_m_8c}\index{signals\_generator/Core/Src/EEPROM.c@{signals\_generator/Core/Src/EEPROM.c}}
+{\ttfamily \+\#include "{}EEPROM.\+h"{}}\newline
+{\ttfamily \+\#include "{}string.\+h"{}}\newline
+{\ttfamily \+\#include $<$math.\+h$>$}\newline
+Include dependency graph for EEPROM.\+c:\+
+% FIG 0
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+uint16\+\_\+t \doxymbox{\hyperlink{_e_e_p_r_o_m_8c_a99df0022e939ce70a1600f3e4f37a694}{bytestowrite}} (uint16\+\_\+t size, uint16\+\_\+t offset)
+\item 
+void \doxymbox{\hyperlink{_e_e_p_r_o_m_8c_a41aa723f10dff140428cb0e0495d3544}{EEPROM\+\_\+\+Write}} (uint16\+\_\+t page, uint16\+\_\+t offset, uint8\+\_\+t \texorpdfstring{$\ast$}{*}data, uint16\+\_\+t size)
+\item 
+void \doxymbox{\hyperlink{_e_e_p_r_o_m_8c_a240b49ca05e36979ab5da0d081887a29}{float2\+Bytes}} (uint8\+\_\+t \texorpdfstring{$\ast$}{*}ftoa\+\_\+bytes\+\_\+temp, float float\+\_\+variable)
+\item 
+float \doxymbox{\hyperlink{_e_e_p_r_o_m_8c_a9c2a233df00e9fe48c07c4cb975612dd}{Bytes2float}} (uint8\+\_\+t \texorpdfstring{$\ast$}{*}ftoa\+\_\+bytes\+\_\+temp)
+\item 
+void \doxymbox{\hyperlink{_e_e_p_r_o_m_8c_aad7f6bc721ccf8b3a66b4387329ee04a}{EEPROM\+\_\+\+Write\+\_\+\+NUM}} (uint16\+\_\+t page, uint16\+\_\+t offset, float data)
+\item 
+float \doxymbox{\hyperlink{_e_e_p_r_o_m_8c_acd697c478107d0de40ca2645fd4dd983}{EEPROM\+\_\+\+Read\+\_\+\+NUM}} (uint16\+\_\+t page, uint16\+\_\+t offset)
+\item 
+void \doxymbox{\hyperlink{_e_e_p_r_o_m_8c_a05f57d9b471c1b1e1744317a7adb1dfe}{EEPROM\+\_\+\+Read}} (uint16\+\_\+t page, uint16\+\_\+t offset, uint8\+\_\+t \texorpdfstring{$\ast$}{*}data, uint16\+\_\+t size)
+\item 
+void \doxymbox{\hyperlink{_e_e_p_r_o_m_8c_add67ead64c6867b0d57aff9cbc53fc92}{EEPROM\+\_\+\+Page\+Erase}} (uint16\+\_\+t page)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{group___i2_c__handle___structure__definition_ga31b88eb31a4622a50e34f02a1c3d516b}{I2\+C\+\_\+\+Handle\+Type\+Def}} \doxymbox{\hyperlink{_e_e_p_r_o_m_8c_af7b2c26e44dadaaa798a5c3d82914ba7}{hi2c1}}
+\item 
+uint8\+\_\+t \doxymbox{\hyperlink{_e_e_p_r_o_m_8c_ae7fc8a7d12e0c0c2be596ccb2dd48fdd}{bytes\+\_\+temp}} \+[4]\+
+\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{_e_e_p_r_o_m_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{_e_e_p_r_o_m_8c_a9c2a233df00e9fe48c07c4cb975612dd}\index{EEPROM.c@{EEPROM.c}!Bytes2float@{Bytes2float}}
+\index{Bytes2float@{Bytes2float}!EEPROM.c@{EEPROM.c}}
+\doxysubsubsection{\texorpdfstring{Bytes2float()}{Bytes2float()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8c_a9c2a233df00e9fe48c07c4cb975612dd} 
+float Bytes2float (\begin{DoxyParamCaption}\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{ftoa\+\_\+bytes\+\_\+temp}{}\end{DoxyParamCaption})}
+
+Here is the caller graph for this function:\+
+% FIG 1
+\Hypertarget{_e_e_p_r_o_m_8c_a99df0022e939ce70a1600f3e4f37a694}\index{EEPROM.c@{EEPROM.c}!bytestowrite@{bytestowrite}}
+\index{bytestowrite@{bytestowrite}!EEPROM.c@{EEPROM.c}}
+\doxysubsubsection{\texorpdfstring{bytestowrite()}{bytestowrite()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8c_a99df0022e939ce70a1600f3e4f37a694} 
+uint16\+\_\+t bytestowrite (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{size}{, }\item[{uint16\+\_\+t}]{offset}{}\end{DoxyParamCaption})}
+
+Here is the caller graph for this function:\+
+% FIG 2
+\Hypertarget{_e_e_p_r_o_m_8c_add67ead64c6867b0d57aff9cbc53fc92}\index{EEPROM.c@{EEPROM.c}!EEPROM\_PageErase@{EEPROM\_PageErase}}
+\index{EEPROM\_PageErase@{EEPROM\_PageErase}!EEPROM.c@{EEPROM.c}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_PageErase()}{EEPROM\_PageErase()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8c_add67ead64c6867b0d57aff9cbc53fc92} 
+void EEPROM\+\_\+\+Page\+Erase (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{page}{}\end{DoxyParamCaption})}
+
+Here is the call graph for this function:\+
+% FIG 3
+\Hypertarget{_e_e_p_r_o_m_8c_a05f57d9b471c1b1e1744317a7adb1dfe}\index{EEPROM.c@{EEPROM.c}!EEPROM\_Read@{EEPROM\_Read}}
+\index{EEPROM\_Read@{EEPROM\_Read}!EEPROM.c@{EEPROM.c}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_Read()}{EEPROM\_Read()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8c_a05f57d9b471c1b1e1744317a7adb1dfe} 
+void EEPROM\+\_\+\+Read (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{page}{, }\item[{uint16\+\_\+t}]{offset}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{data}{, }\item[{uint16\+\_\+t}]{size}{}\end{DoxyParamCaption})}
+
+Here is the call graph for this function:\+
+% FIG 4
+Here is the caller graph for this function:\+
+% FIG 5
+\Hypertarget{_e_e_p_r_o_m_8c_acd697c478107d0de40ca2645fd4dd983}\index{EEPROM.c@{EEPROM.c}!EEPROM\_Read\_NUM@{EEPROM\_Read\_NUM}}
+\index{EEPROM\_Read\_NUM@{EEPROM\_Read\_NUM}!EEPROM.c@{EEPROM.c}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_Read\_NUM()}{EEPROM\_Read\_NUM()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8c_acd697c478107d0de40ca2645fd4dd983} 
+float EEPROM\+\_\+\+Read\+\_\+\+NUM (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{page}{, }\item[{uint16\+\_\+t}]{offset}{}\end{DoxyParamCaption})}
+
+Here is the call graph for this function:\+
+% FIG 6
+\Hypertarget{_e_e_p_r_o_m_8c_a41aa723f10dff140428cb0e0495d3544}\index{EEPROM.c@{EEPROM.c}!EEPROM\_Write@{EEPROM\_Write}}
+\index{EEPROM\_Write@{EEPROM\_Write}!EEPROM.c@{EEPROM.c}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_Write()}{EEPROM\_Write()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8c_a41aa723f10dff140428cb0e0495d3544} 
+void EEPROM\+\_\+\+Write (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{page}{, }\item[{uint16\+\_\+t}]{offset}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{data}{, }\item[{uint16\+\_\+t}]{size}{}\end{DoxyParamCaption})}
+
+Here is the call graph for this function:\+
+% FIG 7
+Here is the caller graph for this function:\+
+% FIG 8
+\Hypertarget{_e_e_p_r_o_m_8c_aad7f6bc721ccf8b3a66b4387329ee04a}\index{EEPROM.c@{EEPROM.c}!EEPROM\_Write\_NUM@{EEPROM\_Write\_NUM}}
+\index{EEPROM\_Write\_NUM@{EEPROM\_Write\_NUM}!EEPROM.c@{EEPROM.c}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_Write\_NUM()}{EEPROM\_Write\_NUM()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8c_aad7f6bc721ccf8b3a66b4387329ee04a} 
+void EEPROM\+\_\+\+Write\+\_\+\+NUM (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{page}{, }\item[{uint16\+\_\+t}]{offset}{, }\item[{float}]{data}{}\end{DoxyParamCaption})}
+
+Here is the call graph for this function:\+
+% FIG 9
+\Hypertarget{_e_e_p_r_o_m_8c_a240b49ca05e36979ab5da0d081887a29}\index{EEPROM.c@{EEPROM.c}!float2Bytes@{float2Bytes}}
+\index{float2Bytes@{float2Bytes}!EEPROM.c@{EEPROM.c}}
+\doxysubsubsection{\texorpdfstring{float2Bytes()}{float2Bytes()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8c_a240b49ca05e36979ab5da0d081887a29} 
+void float2\+Bytes (\begin{DoxyParamCaption}\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{ftoa\+\_\+bytes\+\_\+temp}{, }\item[{float}]{float\+\_\+variable}{}\end{DoxyParamCaption})}
+
+Here is the caller graph for this function:\+
+% FIG 10
+
+
+\label{doc-var-members}
+\Hypertarget{_e_e_p_r_o_m_8c_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{_e_e_p_r_o_m_8c_ae7fc8a7d12e0c0c2be596ccb2dd48fdd}\index{EEPROM.c@{EEPROM.c}!bytes\_temp@{bytes\_temp}}
+\index{bytes\_temp@{bytes\_temp}!EEPROM.c@{EEPROM.c}}
+\doxysubsubsection{\texorpdfstring{bytes\_temp}{bytes\_temp}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8c_ae7fc8a7d12e0c0c2be596ccb2dd48fdd} 
+uint8\+\_\+t bytes\+\_\+temp\+[4]\+}
+
+\Hypertarget{_e_e_p_r_o_m_8c_af7b2c26e44dadaaa798a5c3d82914ba7}\index{EEPROM.c@{EEPROM.c}!hi2c1@{hi2c1}}
+\index{hi2c1@{hi2c1}!EEPROM.c@{EEPROM.c}}
+\doxysubsubsection{\texorpdfstring{hi2c1}{hi2c1}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8c_af7b2c26e44dadaaa798a5c3d82914ba7} 
+\doxymbox{\hyperlink{group___i2_c__handle___structure__definition_ga31b88eb31a4622a50e34f02a1c3d516b}{I2\+C\+\_\+\+Handle\+Type\+Def}} hi2c1\hspace{0.3cm}{\ttfamily [extern]}}
+

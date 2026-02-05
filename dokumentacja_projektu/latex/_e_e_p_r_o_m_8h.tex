@@ -1,0 +1,106 @@
+\doxysection{signals\+\_\+generator/\+core/\+\+Inc/\+\+EEPROM.h File Reference}
+\hypertarget{_e_e_p_r_o_m_8h}{}\label{_e_e_p_r_o_m_8h}\index{signals\_generator/core/Inc/EEPROM.h@{signals\_generator/core/Inc/EEPROM.h}}
+
+
+:\+ Header for \doxylink{_e_e_p_r_o_m_8c}{eeprom.\+c} file.  
+
+
+{\ttfamily \+\#include "{}stdint.\+h"{}}\newline
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal.\+h"{}}\newline
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_a95a8626764b7fcbf81fddaa0a197def8}{EEPROM\+\_\+\+ADDR}}~0x\+A0
+\item 
+\+\#define \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_ae48396f6361ab7dd4875781086a619ea}{EEPROM\+\_\+\+ARB\+\_\+\+PAGE}}~50
+\item 
+\+\#define \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_a7d467c1d283fdfa1f2081ba1e0d01b6e}{PAGE\+\_\+\+SIZE}}~64
+\item 
+\+\#define \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_a7944066606b40c3231f807c478c5ba11}{PAGE\+\_\+\+NUM}}~512
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_a41aa723f10dff140428cb0e0495d3544}{EEPROM\+\_\+\+Write}} (uint16\+\_\+t page, uint16\+\_\+t offset, uint8\+\_\+t \texorpdfstring{$\ast$}{*}data, uint16\+\_\+t size)
+\item 
+void \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_a05f57d9b471c1b1e1744317a7adb1dfe}{EEPROM\+\_\+\+Read}} (uint16\+\_\+t page, uint16\+\_\+t offset, uint8\+\_\+t \texorpdfstring{$\ast$}{*}data, uint16\+\_\+t size)
+\item 
+void \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_add67ead64c6867b0d57aff9cbc53fc92}{EEPROM\+\_\+\+Page\+Erase}} (uint16\+\_\+t page)
+\item 
+void \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_a119c79476484fa1bac7132554d5aa16e}{EEPROM\+\_\+\+Write\+\_\+\+NUM}} (uint16\+\_\+t page, uint16\+\_\+t offset, float fdata)
+\item 
+float \doxymbox{\hyperlink{_e_e_p_r_o_m_8h_acd697c478107d0de40ca2645fd4dd983}{EEPROM\+\_\+\+Read\+\_\+\+NUM}} (uint16\+\_\+t page, uint16\+\_\+t offset)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+:\+ Header for \doxylink{_e_e_p_r_o_m_8c}{eeprom.\+c} file. 
+
+\doxylink{_e_e_p_r_o_m_8h}{EEPROM.\+h} Using the HAL I2C Functions Author:\+ Controllers\+Tech Updated:\+ Feb 16, 2021
+
+Copyright (C) 2017 Controllers\+Tech.\+com
+
+This is a free software under the GNU license, you can redistribute it and/\+or modify it under the terms of the GNU General Public License version 3 as published by the Free Software Foundation. This software library is shared with public for educational purposes, without WARRANTY and Author is not liable for any damages caused directly or indirectly by this software, read more about this on the GNU General Public License. 
+
+\label{doc-define-members}
+\Hypertarget{_e_e_p_r_o_m_8h_doc-define-members}
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{_e_e_p_r_o_m_8h_a95a8626764b7fcbf81fddaa0a197def8}\index{EEPROM.h@{EEPROM.h}!EEPROM\_ADDR@{EEPROM\_ADDR}}
+\index{EEPROM\_ADDR@{EEPROM\_ADDR}!EEPROM.h@{EEPROM.h}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_ADDR}{EEPROM\_ADDR}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8h_a95a8626764b7fcbf81fddaa0a197def8} 
+\+\#define EEPROM\+\_\+\+ADDR~0x\+A0}
+
+\Hypertarget{_e_e_p_r_o_m_8h_ae48396f6361ab7dd4875781086a619ea}\index{EEPROM.h@{EEPROM.h}!EEPROM\_ARB\_PAGE@{EEPROM\_ARB\_PAGE}}
+\index{EEPROM\_ARB\_PAGE@{EEPROM\_ARB\_PAGE}!EEPROM.h@{EEPROM.h}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_ARB\_PAGE}{EEPROM\_ARB\_PAGE}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8h_ae48396f6361ab7dd4875781086a619ea} 
+\+\#define EEPROM\+\_\+\+ARB\+\_\+\+PAGE~50}
+
+\Hypertarget{_e_e_p_r_o_m_8h_a7944066606b40c3231f807c478c5ba11}\index{EEPROM.h@{EEPROM.h}!PAGE\_NUM@{PAGE\_NUM}}
+\index{PAGE\_NUM@{PAGE\_NUM}!EEPROM.h@{EEPROM.h}}
+\doxysubsubsection{\texorpdfstring{PAGE\_NUM}{PAGE\_NUM}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8h_a7944066606b40c3231f807c478c5ba11} 
+\+\#define PAGE\+\_\+\+NUM~512}
+
+\Hypertarget{_e_e_p_r_o_m_8h_a7d467c1d283fdfa1f2081ba1e0d01b6e}\index{EEPROM.h@{EEPROM.h}!PAGE\_SIZE@{PAGE\_SIZE}}
+\index{PAGE\_SIZE@{PAGE\_SIZE}!EEPROM.h@{EEPROM.h}}
+\doxysubsubsection{\texorpdfstring{PAGE\_SIZE}{PAGE\_SIZE}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8h_a7d467c1d283fdfa1f2081ba1e0d01b6e} 
+\+\#define PAGE\+\_\+\+SIZE~64}
+
+
+
+\label{doc-func-members}
+\Hypertarget{_e_e_p_r_o_m_8h_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{_e_e_p_r_o_m_8h_add67ead64c6867b0d57aff9cbc53fc92}\index{EEPROM.h@{EEPROM.h}!EEPROM\_PageErase@{EEPROM\_PageErase}}
+\index{EEPROM\_PageErase@{EEPROM\_PageErase}!EEPROM.h@{EEPROM.h}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_PageErase()}{EEPROM\_PageErase()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8h_add67ead64c6867b0d57aff9cbc53fc92} 
+void EEPROM\+\_\+\+Page\+Erase (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{page}{}\end{DoxyParamCaption})}
+
+\Hypertarget{_e_e_p_r_o_m_8h_a05f57d9b471c1b1e1744317a7adb1dfe}\index{EEPROM.h@{EEPROM.h}!EEPROM\_Read@{EEPROM\_Read}}
+\index{EEPROM\_Read@{EEPROM\_Read}!EEPROM.h@{EEPROM.h}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_Read()}{EEPROM\_Read()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8h_a05f57d9b471c1b1e1744317a7adb1dfe} 
+void EEPROM\+\_\+\+Read (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{page}{, }\item[{uint16\+\_\+t}]{offset}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{data}{, }\item[{uint16\+\_\+t}]{size}{}\end{DoxyParamCaption})}
+
+\Hypertarget{_e_e_p_r_o_m_8h_acd697c478107d0de40ca2645fd4dd983}\index{EEPROM.h@{EEPROM.h}!EEPROM\_Read\_NUM@{EEPROM\_Read\_NUM}}
+\index{EEPROM\_Read\_NUM@{EEPROM\_Read\_NUM}!EEPROM.h@{EEPROM.h}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_Read\_NUM()}{EEPROM\_Read\_NUM()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8h_acd697c478107d0de40ca2645fd4dd983} 
+float EEPROM\+\_\+\+Read\+\_\+\+NUM (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{page}{, }\item[{uint16\+\_\+t}]{offset}{}\end{DoxyParamCaption})}
+
+\Hypertarget{_e_e_p_r_o_m_8h_a41aa723f10dff140428cb0e0495d3544}\index{EEPROM.h@{EEPROM.h}!EEPROM\_Write@{EEPROM\_Write}}
+\index{EEPROM\_Write@{EEPROM\_Write}!EEPROM.h@{EEPROM.h}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_Write()}{EEPROM\_Write()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8h_a41aa723f10dff140428cb0e0495d3544} 
+void EEPROM\+\_\+\+Write (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{page}{, }\item[{uint16\+\_\+t}]{offset}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{data}{, }\item[{uint16\+\_\+t}]{size}{}\end{DoxyParamCaption})}
+
+\Hypertarget{_e_e_p_r_o_m_8h_a119c79476484fa1bac7132554d5aa16e}\index{EEPROM.h@{EEPROM.h}!EEPROM\_Write\_NUM@{EEPROM\_Write\_NUM}}
+\index{EEPROM\_Write\_NUM@{EEPROM\_Write\_NUM}!EEPROM.h@{EEPROM.h}}
+\doxysubsubsection{\texorpdfstring{EEPROM\_Write\_NUM()}{EEPROM\_Write\_NUM()}}
+{\footnotesize\ttfamily \label{_e_e_p_r_o_m_8h_a119c79476484fa1bac7132554d5aa16e} 
+void EEPROM\+\_\+\+Write\+\_\+\+NUM (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{page}{, }\item[{uint16\+\_\+t}]{offset}{, }\item[{float}]{fdata}{}\end{DoxyParamCaption})}
+

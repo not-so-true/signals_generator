@@ -1,0 +1,55 @@
+\doxysection{ui.\+h}
+\hypertarget{ui_8h_source}{}\label{ui_8h_source}\index{signals\_generator/core/Inc/ui.h@{signals\_generator/core/Inc/ui.h}}
+\doxymbox{\hyperlink{ui_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#ifndef\ UI\_H}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#define\ UI\_H}}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{main_8h}{main.h}}"{}}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}\ \{}
+\DoxyCodeLine{00014\ \ \ \ \ \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a8a5d3af84479b7ff599082ded0396395}{STATE\_PARAM\_EDIT}},}
+\DoxyCodeLine{00015\ \ \ \ \ \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a5bc9ee010a6ed37925f7f88dba85757c}{STATE\_SIGNAL\_SELECT}},}
+\DoxyCodeLine{00016\ \ \ \ \ \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a90a245a34319694d5688ded3ccdc4291}{STATE\_SAVE\_MENU}},}
+\DoxyCodeLine{00017\ \ \ \ \ \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a527bc3a1242d08cd0684e956022b8e9b}{STATE\_OVERWRITE\_SAVE}},}
+\DoxyCodeLine{00018\ \ \ \ \ \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772ab48b45c95e46f218dca2c1eb5e59ca7e}{STATE\_SLEEP}}}
+\DoxyCodeLine{00019\ \}\ \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772}{AppState\_t}};}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}\ \{}
+\DoxyCodeLine{00022\ \ \ \ \ \doxymbox{\hyperlink{ui_8h_a5dd8e356075e80a75dff150772a7ad64a296d14c1cf82419a82ce3068a051c98d}{SUB\_NAVIGATE}},\ \textcolor{comment}{//\ wybor\ powrot,\ amp,\ freq}}
+\DoxyCodeLine{00023\ \ \ \ \ \doxymbox{\hyperlink{ui_8h_a5dd8e356075e80a75dff150772a7ad64ae5d3b4368b160fcdfcd33d0e0e6b33b1}{SUB\_EDIT}}\ \ \ \ \ \ \textcolor{comment}{//\ edycja\ cyfry}}
+\DoxyCodeLine{00024\ \}\ \doxymbox{\hyperlink{ui_8h_a5dd8e356075e80a75dff150772a7ad64}{ParamSubState\_t}};}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00027\ \ \ \ \ \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772}{AppState\_t}}\ \doxymbox{\hyperlink{struct_user_interface__t_ac91e5de04a4ae3a26fef38587683c306}{current\_state}};}
+\DoxyCodeLine{00028\ \ \ \ \ \doxymbox{\hyperlink{ui_8h_a5dd8e356075e80a75dff150772a7ad64}{ParamSubState\_t}}\ \doxymbox{\hyperlink{struct_user_interface__t_a22dbecf319aece6cfb5d7437873483c6}{sub\_state}};}
+\DoxyCodeLine{00029\ \ \ \ \ uint8\_t\ \doxymbox{\hyperlink{struct_user_interface__t_ad78cd2bcfae5ad92f359ac5189e5c9ef}{selected\_signal}};}
+\DoxyCodeLine{00030\ \ \ \ \ uint8\_t\ \doxymbox{\hyperlink{struct_user_interface__t_a97e983560ed900e2c486d22473272d2e}{selected\_parameter}};\ \ \ \ \ \textcolor{comment}{//\ do\ poruszania\ sie\ w\ param\ edit}}
+\DoxyCodeLine{00031\ \ \ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_user_interface__t_a477143b317ccbb528467c2aa7b141a70}{last\_activity}};}
+\DoxyCodeLine{00032\ \ \ \ \ uint8\_t\ \doxymbox{\hyperlink{struct_user_interface__t_adf9015eb9e52f30a16b62f079384d7f2}{amp\_digits}}[3];\ \ \textcolor{comment}{//\ np.\ [0,\ 5,\ 0]\ dla\ 0.50\ V}}
+\DoxyCodeLine{00033\ \ \ \ \ uint8\_t\ \doxymbox{\hyperlink{struct_user_interface__t_a53f70ad7388d93a4e8a3e35844bb0ae8}{freq\_digits}}[5];\ \textcolor{comment}{//\ np.\ [0,\ 1,\ 0,\ 0,\ 0]\ dla\ 01000\ Hz}}
+\DoxyCodeLine{00034\ \ \ \ \ uint8\_t\ \doxymbox{\hyperlink{struct_user_interface__t_a8e21eb43e0eabb7412ba88dc9ef61a53}{digit\_idx}};}
+\DoxyCodeLine{00035\ \ \ \ \ uint8\_t\ \doxymbox{\hyperlink{struct_user_interface__t_a867997d002b79ceef2cd2b52441dab32}{scroll\_offset}};\ \textcolor{comment}{//\ który\ element\ jest\ na\ górze\ ekranu}}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \ \ \ \ uint8\_t\ \doxymbox{\hyperlink{struct_user_interface__t_a8fd9e407fef9796291d650d1e83e97f2}{output}}\ \ \ \ \ \ :1;}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keyword}{volatile}\ uint8\_t\ \doxymbox{\hyperlink{struct_user_interface__t_a80a2650c5f8a1bd026d866e0f6d10137}{uart\_data\_ready}}\ \ \ \ :1;}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \}\ \doxymbox{\hyperlink{struct_user_interface__t}{UserInterface\_t}};}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \textcolor{comment}{//\ pfp}}
+\DoxyCodeLine{00045\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{ui_8h_a55aaeaa82656ec027048c109b598fc11}{UI\_Init}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00046\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{ui_8h_a7816985fa2611f352fa2bcec21a66849}{UI\_Process}}(int32\_t\ enc\_diff);}
+\DoxyCodeLine{00047\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{ui_8h_a92f583be02b7541ef33c655c2cf2cf27}{UI\_UpdateDisplay}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00048\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{ui_8h_a0d7e4afb2bd942af8c827c456e73ab4c}{UI\_TemporaryDisplay}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ message1,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ message2);}
+\DoxyCodeLine{00049\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{ui_8h_a81e3e8b2bb8a0b872bee06b9ab97429c}{UI\_LoadAllSaves}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00050\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{ui_8h_a49e3732cbca27a3db667ee5a1c883797}{UI\_LoadSlotToCurrent}}(uint8\_t\ slot);}
+\DoxyCodeLine{00051\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{ui_8h_a5e433d3a46eda66a50c81c1eda46c84b}{UART\_Handler}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00052\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{ui_8h_a111ca6cdc05ca1334fc90be9dc18eeda}{UART\_Log}}(\textcolor{keywordtype}{char}*\ msg);}
+\DoxyCodeLine{00053\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{ui_8h_ad26faebf0996934fa88d8d893be2d60d}{UI\_ConnectivityTester}}(uint8\_t\ is\_first\_init);}
+\DoxyCodeLine{00054\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

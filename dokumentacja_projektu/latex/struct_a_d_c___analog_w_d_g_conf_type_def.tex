@@ -1,0 +1,76 @@
+\doxysection{ADC\+\_\+\+Analog\+WDGConf\+Type\+Def Struct Reference}
+\hypertarget{struct_a_d_c___analog_w_d_g_conf_type_def}{}\label{struct_a_d_c___analog_w_d_g_conf_type_def}\index{ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}}
+
+
+Structure definition of ADC analog watchdog.  
+
+
+
+
+{\ttfamily \+\#include $<$stm32l0xx\+\_\+hal\+\_\+adc.\+h$>$}
+
+\doxysubsubsection*{Data Fields}
+\begin{DoxyCompactItemize}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def_ad4c60783321a30e8edffa323148e424d}{Watchdog\+Mode}}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def_abc86b5861e3eff802fe765e62054f348}{Channel}}
+\item 
+\doxymbox{\hyperlink{group___exported__types_gac9a7e9a35d2513ec15c3b537aaa4fba1}{Functional\+State}} \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def_a3bdb322d2f20ec5b94ae50ad954618af}{ITMode}}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def_a9bee62b3d364713a16a15cefcc217e65}{High\+Threshold}}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def_a77e1743ebd27333ac2c9de55a25cd4c8}{Low\+Threshold}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Structure definition of ADC analog watchdog. 
+
+\begin{DoxyNote}{Note}
+The setting of these parameters by function \doxylink{group___a_d_c___exported___functions___group3_gaebd9d3c15de8c92e92e18ee38d1bd998}{HAL\+\_\+\+ADC\+\_\+\+Analog\+WDGConfig()} is conditioned to ADC state. ADC state can be either:\+
+\begin{DoxyItemize}
+\item For all parameters:\+ ADC disabled or ADC enabled without conversion on going on ADC group regular
+\item For parameters \textquotesingle{}High\+Threshold\textquotesingle{} and \textquotesingle{}Low\+Threshold\textquotesingle{}:\+ ADC enabled with conversion on going on regular group (AWD thresholds can be modify on the fly while ADC conversion is on going) 
+\end{DoxyItemize}
+\end{DoxyNote}
+
+
+\label{doc-variable-members}
+\Hypertarget{struct_a_d_c___analog_w_d_g_conf_type_def_doc-variable-members}
+\doxysubsection{Field Documentation}
+\Hypertarget{struct_a_d_c___analog_w_d_g_conf_type_def_abc86b5861e3eff802fe765e62054f348}\index{ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}!Channel@{Channel}}
+\index{Channel@{Channel}!ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}}
+\doxysubsubsection{\texorpdfstring{Channel}{Channel}}
+{\footnotesize\ttfamily \label{struct_a_d_c___analog_w_d_g_conf_type_def_abc86b5861e3eff802fe765e62054f348} 
+uint32\+\_\+t ADC\+\_\+\+Analog\+WDGConf\+Type\+Def::\+\+Channel}
+
+Select which ADC channel to monitor by analog watchdog. This parameter has an effect only if watchdog mode is configured on single channel (parameter Watchdog\+Mode) This parameter can be a value of \doxylink{group___a_d_c__channels}{ADC\+\_\+\+Channels} \Hypertarget{struct_a_d_c___analog_w_d_g_conf_type_def_a9bee62b3d364713a16a15cefcc217e65}\index{ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}!HighThreshold@{HighThreshold}}
+\index{HighThreshold@{HighThreshold}!ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}}
+\doxysubsubsection{\texorpdfstring{HighThreshold}{HighThreshold}}
+{\footnotesize\ttfamily \label{struct_a_d_c___analog_w_d_g_conf_type_def_a9bee62b3d364713a16a15cefcc217e65} 
+uint32\+\_\+t ADC\+\_\+\+Analog\+WDGConf\+Type\+Def::\+\+High\+Threshold}
+
+Configures the ADC analog watchdog High threshold value. Depending of ADC resolution selected (12, 10, 8 or 6 bits), this parameter must be a number between Min\+\_\+\+Data = 0x000 and Max\+\_\+\+Data = 0x\+FFF, 0x3\+FF, 0x\+FF or 0x3F respectively. \Hypertarget{struct_a_d_c___analog_w_d_g_conf_type_def_a3bdb322d2f20ec5b94ae50ad954618af}\index{ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}!ITMode@{ITMode}}
+\index{ITMode@{ITMode}!ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}}
+\doxysubsubsection{\texorpdfstring{ITMode}{ITMode}}
+{\footnotesize\ttfamily \label{struct_a_d_c___analog_w_d_g_conf_type_def_a3bdb322d2f20ec5b94ae50ad954618af} 
+\doxymbox{\hyperlink{group___exported__types_gac9a7e9a35d2513ec15c3b537aaa4fba1}{Functional\+State}} ADC\+\_\+\+Analog\+WDGConf\+Type\+Def::\+\+ITMode}
+
+Specify whether the analog watchdog is configured in interrupt or polling mode. This parameter can be set to ENABLE or DISABLE \Hypertarget{struct_a_d_c___analog_w_d_g_conf_type_def_a77e1743ebd27333ac2c9de55a25cd4c8}\index{ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}!LowThreshold@{LowThreshold}}
+\index{LowThreshold@{LowThreshold}!ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}}
+\doxysubsubsection{\texorpdfstring{LowThreshold}{LowThreshold}}
+{\footnotesize\ttfamily \label{struct_a_d_c___analog_w_d_g_conf_type_def_a77e1743ebd27333ac2c9de55a25cd4c8} 
+uint32\+\_\+t ADC\+\_\+\+Analog\+WDGConf\+Type\+Def::\+\+Low\+Threshold}
+
+Configures the ADC analog watchdog High threshold value. Depending of ADC resolution selected (12, 10, 8 or 6 bits), this parameter must be a number between Min\+\_\+\+Data = 0x000 and Max\+\_\+\+Data = 0x\+FFF, 0x3\+FF, 0x\+FF or 0x3F respectively. \Hypertarget{struct_a_d_c___analog_w_d_g_conf_type_def_ad4c60783321a30e8edffa323148e424d}\index{ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}!WatchdogMode@{WatchdogMode}}
+\index{WatchdogMode@{WatchdogMode}!ADC\_AnalogWDGConfTypeDef@{ADC\_AnalogWDGConfTypeDef}}
+\doxysubsubsection{\texorpdfstring{WatchdogMode}{WatchdogMode}}
+{\footnotesize\ttfamily \label{struct_a_d_c___analog_w_d_g_conf_type_def_ad4c60783321a30e8edffa323148e424d} 
+uint32\+\_\+t ADC\+\_\+\+Analog\+WDGConf\+Type\+Def::\+\+Watchdog\+Mode}
+
+Configure the ADC analog watchdog mode:\+ single/\+all channels. This parameter can be a value of \doxylink{group___a_d_c__analog__watchdog__mode}{ADC Analog Watchdog Mode} 
+
+The documentation for this struct was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+signals\+\_\+generator/\+\+Drivers/\+\+STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver/\+\+Inc/\+\doxymbox{\hyperlink{stm32l0xx__hal__adc_8h}{stm32l0xx\+\_\+hal\+\_\+adc.\+h}}\end{DoxyCompactItemize}

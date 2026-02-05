@@ -1,0 +1,39 @@
+\doxysection{signals\+\_\+generator/\+\+Drivers/\+\+STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver/\+\+Src/\+stm32l0xx\+\_\+hal\+\_\+dac\+\_\+ex.c File Reference}
+\hypertarget{stm32l0xx__hal__dac__ex_8c}{}\label{stm32l0xx__hal__dac__ex_8c}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Src/stm32l0xx\_hal\_dac\_ex.c@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Src/stm32l0xx\_hal\_dac\_ex.c}}
+
+
+Extended DAC HAL module driver. This file provides firmware functions to manage the following functionalities of DAC extension peripheral:\+  
+
+
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal.\+h"{}}\newline
+Include dependency graph for stm32l0xx\+\_\+hal\+\_\+dac\+\_\+ex.\+c:\+
+% FIG 0
+
+
+\doxysubsection{Detailed Description}
+Extended DAC HAL module driver. This file provides firmware functions to manage the following functionalities of DAC extension peripheral:\+ 
+
+\begin{DoxyAuthor}{Author}
+MCD Application Team
+\begin{DoxyItemize}
+\item Extended features functions
+\end{DoxyItemize}
+\end{DoxyAuthor}
+\begin{DoxyAttention}{Attention}
+
+\end{DoxyAttention}
+Copyright (c) 2016 STMicroelectronics. All rights reserved.
+
+This software is licensed under terms that can be found in the LICENSE file in the root directory of this software component. If no LICENSE file comes with this software, it is provided AS-\/\+IS.
+
+\begin{DoxyVerb} ==============================================================================
+                     ##### How to use this driver #####
+ ==============================================================================
+   [..]          
+     (+) When Dual mode is enabled (i.e DAC Channel1 and Channel2 are used simultaneously) :
+         Use HAL_DACEx_DualGetValue() to get digital data to be converted and use
+         HAL_DACEx_DualSetValue() to set digital value to converted simultaneously in Channel 1 and Channel 2.  
+     (+) Use HAL_DACEx_TriangleWaveGenerate() to generate Triangle signal.
+     (+) Use HAL_DACEx_NoiseWaveGenerate() to generate Noise signal.
+\end{DoxyVerb}
+ 

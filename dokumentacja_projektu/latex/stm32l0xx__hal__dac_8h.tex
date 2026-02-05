@@ -1,0 +1,154 @@
+\doxysection{signals\+\_\+generator/\+\+Drivers/\+\+STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver/\+\+Inc/\+stm32l0xx\+\_\+hal\+\_\+dac.h File Reference}
+\hypertarget{stm32l0xx__hal__dac_8h}{}\label{stm32l0xx__hal__dac_8h}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_dac.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_dac.h}}
+
+
+Header file of DAC HAL module.  
+
+
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal\+\_\+def.\+h"{}}\newline
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal\+\_\+dac\+\_\+ex.\+h"{}}\newline
+Include dependency graph for stm32l0xx\+\_\+hal\+\_\+dac.\+h:\+
+% FIG 0
+This graph shows which files directly or indirectly include this file:\+
+% FIG 1
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}}
+\begin{DoxyCompactList}\small\item\em DAC handle Structure definition. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{struct_d_a_c___channel_conf_type_def}{DAC\+\_\+\+Channel\+Conf\+Type\+Def}}
+\begin{DoxyCompactList}\small\item\em DAC Configuration regular Channel structure definition. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___error___code_gac64c9d7d51b93cd3456964debff00329}{HAL\+\_\+\+DAC\+\_\+\+ERROR\+\_\+\+NONE}}~0x00U
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___error___code_ga31c84fe07f3d9cf8b534de0167b1e12f}{HAL\+\_\+\+DAC\+\_\+\+ERROR\+\_\+\+DMAUNDERRUNCH1}}~0x01U
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___error___code_ga6c79ec71467a1438b97e3c0bc2017b10}{HAL\+\_\+\+DAC\+\_\+\+ERROR\+\_\+\+DMA}}~0x04U
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__trigger__selection_ga9b7e1a1ac776ce97f65ffacb99e8f01e}{DAC\+\_\+\+TRIGGER\+\_\+\+NONE}}~(0x00000000U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__trigger__selection_ga9321fce86df1db6d865fb4765a3cffa7}{DAC\+\_\+\+TRIGGER\+\_\+\+T6\+\_\+\+TRGO}}~(                                                              \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga998aa4fd791ea2f4626df6ddc8fc7109}{DAC\+\_\+\+CR\+\_\+\+TEN1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__trigger__selection_ga30cf183757c1890be0356119cafd726b}{DAC\+\_\+\+TRIGGER\+\_\+\+T21\+\_\+\+TRGO}}~((uint32\+\_\+t)(                 \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga265e32c4fc43310acdf3ebea01376766}{DAC\+\_\+\+CR\+\_\+\+TSEL1\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga8dfa13ec123c583136e24b7890add45b}{DAC\+\_\+\+CR\+\_\+\+TSEL1\+\_\+0}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga998aa4fd791ea2f4626df6ddc8fc7109}{DAC\+\_\+\+CR\+\_\+\+TEN1}}))
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__trigger__selection_ga22ceec14e367d69b762460b18ee92c2f}{DAC\+\_\+\+TRIGGER\+\_\+\+T2\+\_\+\+TRGO}}~((uint32\+\_\+t)(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaa625d7638422e90a616ac93edd4bf408}{DAC\+\_\+\+CR\+\_\+\+TSEL1\+\_\+2}} \texorpdfstring{$\vert$}{|}                                   \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga998aa4fd791ea2f4626df6ddc8fc7109}{DAC\+\_\+\+CR\+\_\+\+TEN1}}))
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__trigger__selection_gaf7d4babe0dbcd473496ea913ee060ebb}{DAC\+\_\+\+TRIGGER\+\_\+\+EXT\+\_\+\+IT9}}~((uint32\+\_\+t)(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaa625d7638422e90a616ac93edd4bf408}{DAC\+\_\+\+CR\+\_\+\+TSEL1\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga265e32c4fc43310acdf3ebea01376766}{DAC\+\_\+\+CR\+\_\+\+TSEL1\+\_\+1}} \texorpdfstring{$\vert$}{|}                  \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga998aa4fd791ea2f4626df6ddc8fc7109}{DAC\+\_\+\+CR\+\_\+\+TEN1}}))
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__trigger__selection_gaffd98a8de78794c9ffa837598977c6a7}{DAC\+\_\+\+TRIGGER\+\_\+\+SOFTWARE}}~((uint32\+\_\+t)(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaa625d7638422e90a616ac93edd4bf408}{DAC\+\_\+\+CR\+\_\+\+TSEL1\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga265e32c4fc43310acdf3ebea01376766}{DAC\+\_\+\+CR\+\_\+\+TSEL1\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga8dfa13ec123c583136e24b7890add45b}{DAC\+\_\+\+CR\+\_\+\+TSEL1\+\_\+0}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga998aa4fd791ea2f4626df6ddc8fc7109}{DAC\+\_\+\+CR\+\_\+\+TEN1}}))
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__trigger__selection_ga4409b79639e6ae3b1f0ed61a33c810a3}{IS\+\_\+\+DAC\+\_\+\+TRIGGER}}(TRIGGER)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__output__buffer_gadbd90109641c5d95604c24f67a22f381}{DAC\+\_\+\+OUTPUTBUFFER\+\_\+\+ENABLE}}~(0x00000000U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__output__buffer_ga25f52df123a62f5046172dc159c7b38e}{DAC\+\_\+\+OUTPUTBUFFER\+\_\+\+DISABLE}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0b1e2b83ae1ab889cb1e34a99746c9d8}{DAC\+\_\+\+CR\+\_\+\+BOFF1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__output__buffer_gaa5a56816d641129fb62d11133c9dcccd}{IS\+\_\+\+DAC\+\_\+\+OUTPUT\+\_\+\+BUFFER\+\_\+\+STATE}}(STATE)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___channel__selection_ga3782e2fcffde5a400eb03a70365fdbac}{DAC\+\_\+\+CHANNEL\+\_\+1}}~(0x00000000U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___channel__selection_gafb2b9bdaccb3a5e3396925d7cba02cc3}{IS\+\_\+\+DAC\+\_\+\+CHANNEL}}(CHANNEL)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__data__alignement_ga10158e2a8d3568f3eb4a8cda1c951c3f}{DAC\+\_\+\+ALIGN\+\_\+12\+B\+\_\+R}}~(0x00000000U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__data__alignement_gae3bb4b491257d8386d80b2277388dfea}{DAC\+\_\+\+ALIGN\+\_\+12\+B\+\_\+L}}~(0x00000004U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__data__alignement_ga40c587f9c50207dcda458e6c0a2a9b5b}{DAC\+\_\+\+ALIGN\+\_\+8\+B\+\_\+R}}~(0x00000008U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__data__alignement_ga7779c36606827a6a2c4423414a441bde}{IS\+\_\+\+DAC\+\_\+\+ALIGN}}(ALIGN)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__data_ga903e28d4971e172b37c1c2fc17c2a884}{IS\+\_\+\+DAC\+\_\+\+DATA}}(DATA)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c__flags__definition_ga4ebd189564670bd02bdc7bdbe4fde19b}{DAC\+\_\+\+FLAG\+\_\+\+DMAUDR1}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga7d2048d6b521fb0946dc8c4e577a49c0}{DAC\+\_\+\+SR\+\_\+\+DMAUDR1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___i_t__definition_ga359125b464a0e3632f4ec26abd3ea089}{DAC\+\_\+\+IT\+\_\+\+DMAUDR1}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga7d2048d6b521fb0946dc8c4e577a49c0}{DAC\+\_\+\+SR\+\_\+\+DMAUDR1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___exported___macros_gaeed5419f40f68699d0bfc088d122ebda}{\+\_\+\+\_\+\+HAL\+\_\+\+DAC\+\_\+\+RESET\+\_\+\+HANDLE\+\_\+\+STATE}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Reset DAC handle state. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___exported___macros_gabb80fe4a8eadc6fd435b715bd0b54687}{\+\_\+\+\_\+\+HAL\+\_\+\+DAC\+\_\+\+ENABLE}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+DAC\+\_\+\+CHANNEL\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Enable the DAC channel. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___exported___macros_gaccf3ac58df83aca87b760d8ea299cc1c}{\+\_\+\+\_\+\+HAL\+\_\+\+DAC\+\_\+\+DISABLE}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+DAC\+\_\+\+CHANNEL\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Disable the DAC channel. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___exported___macros_gad2d1faa12c460680d8c9f16f7109fb28}{\+\_\+\+\_\+\+HAL\+\_\+\+DAC\+\_\+\+ENABLE\+\_\+\+IT}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___exported___macros_ga6d5ee5415ca4fd7bf0087d8d3346b30b}{\+\_\+\+\_\+\+HAL\+\_\+\+DAC\+\_\+\+DISABLE\+\_\+\+IT}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Disable the DAC interrupt. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___exported___macros_gaa1445e6fd0871e128a57dd01aa09660c}{\+\_\+\+\_\+\+HAL\+\_\+\+DAC\+\_\+\+GET\+\_\+\+IT\+\_\+\+SOURCE}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Check whether the specified DAC interrupt source is enabled or not. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___exported___macros_gae6aa1f116cfc0caef56192a83f51bf78}{\+\_\+\+\_\+\+HAL\+\_\+\+DAC\+\_\+\+GET\+\_\+\+FLAG}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+FLAG\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Get the selected DAC\textquotesingle{}s flag status. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___exported___macros_ga79f5a87ffeb8dc2a34a1d47154ac031b}{\+\_\+\+\_\+\+HAL\+\_\+\+DAC\+\_\+\+CLEAR\+\_\+\+FLAG}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+FLAG\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Clear the DAC\textquotesingle{}s flag. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___private___macros_gac3ebca33500c1a69df8b9b7ded88a9f5}{DAC\+\_\+\+DHR12\+R1\+\_\+\+ALIGNMENT}}(\+\_\+\+\_\+\+ALIGNMENT\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Set DHR12\+R1 alignment. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___private___macros_ga25186bb99978d84bb1b0103a1a023947}{DAC\+\_\+\+DHR12\+R2\+\_\+\+ALIGNMENT}}(\+\_\+\+\_\+\+ALIGNMENT\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Set DHR12\+R2 alignment. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c___private___macros_ga3d35c7e3872d5b79f83a7efdfe3df5f0}{DAC\+\_\+\+DHR12\+RD\+\_\+\+ALIGNMENT}}(\+\_\+\+\_\+\+ALIGNMENT\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Set DHR12\+RD alignment. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum \doxymbox{\hyperlink{group___d_a_c___exported___types_ga4e917340aba1cc3afd4e9a7fef15e4a5}{HAL\+\_\+\+DAC\+\_\+\+State\+Type\+Def}} \{ \newline
+\doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a225221a33734e3bfaf96837205e9284a}{HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+RESET}} = 0x00U
+, \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a1aa309188f7914d5f784844845e2fea1}{HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+READY}} = 0x01U
+, \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5affada80e942967574be53057d5605972}{HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+BUSY}} = 0x02U
+, \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a3c2698f346b203536a01b437f52e4215}{HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+TIMEOUT}} = 0x03U
+, \newline
+\doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a83347a132e56df40341053a475360d9f}{HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+ERROR}} = 0x04U
+ \}
+\begin{DoxyCompactList}\small\item\em HAL State structures definition. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c___exported___functions___group1_ga6be386704db79d8df98e631fac3348c3}{HAL\+\_\+\+DAC\+\_\+\+Init}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c___exported___functions___group1_gaa4594a7fa91599afeb846ec016194662}{HAL\+\_\+\+DAC\+\_\+\+De\+Init}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\item 
+void \doxymbox{\hyperlink{group___d_a_c___exported___functions___group1_gacd409f887681168e93817e8a5485d74b}{HAL\+\_\+\+DAC\+\_\+\+Msp\+Init}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\begin{DoxyCompactList}\small\item\em DAC MSP Initialization This function configures the hardware resources used in this example. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{group___d_a_c___exported___functions___group1_ga4caf761f179e82f99674ef63643340f3}{HAL\+\_\+\+DAC\+\_\+\+Msp\+De\+Init}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\begin{DoxyCompactList}\small\item\em DAC MSP De-\/\+Initialization This function freeze the hardware resources used in this example. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga140e6969466fdda2bfe32611ab695a8e}{HAL\+\_\+\+DAC\+\_\+\+Start}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}}, uint32\+\_\+t Channel)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga03f38e4427521c68828fa61d45e0a756}{HAL\+\_\+\+DAC\+\_\+\+Stop}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}}, uint32\+\_\+t Channel)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga97d37142050fb1c15006a170ecc47042}{HAL\+\_\+\+DAC\+\_\+\+Start\+\_\+\+DMA}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}}, uint32\+\_\+t Channel, uint32\+\_\+t \texorpdfstring{$\ast$}{*}p\+Data, uint32\+\_\+t Length, uint32\+\_\+t Alignment)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga24e8a2a971fab50eafea143ceeea1e92}{HAL\+\_\+\+DAC\+\_\+\+Stop\+\_\+\+DMA}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}}, uint32\+\_\+t Channel)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga5a5a57f36316e094f0a5d6721690a67e}{HAL\+\_\+\+DAC\+\_\+\+Set\+Value}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}}, uint32\+\_\+t Channel, uint32\+\_\+t Alignment, uint32\+\_\+t Data)
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_gad7a8f3c76cdb5bdb19d633bef147e8d0}{HAL\+\_\+\+DAC\+\_\+\+Get\+Value}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}}, uint32\+\_\+t Channel)
+\item 
+void \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_gace33df9eb40ac0447bc16bd8baa95db4}{HAL\+\_\+\+DAC\+\_\+\+IRQHandler}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\item 
+void \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga4c31d3d27f982c04b9a2a59973b35d23}{HAL\+\_\+\+DAC\+\_\+\+Conv\+Cplt\+Callback\+Ch1}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\item 
+void \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga60555b471a64d0a7f9603ca4ee23520d}{HAL\+\_\+\+DAC\+\_\+\+Conv\+Half\+Cplt\+Callback\+Ch1}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\item 
+void \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_gad0600b00c0db84b0f77839860aa6e89d}{HAL\+\_\+\+DAC\+\_\+\+Error\+Callback\+Ch1}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\item 
+void \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga9fcdd9a69872883ea186dfe189495bf9}{HAL\+\_\+\+DAC\+\_\+\+DMAUnderrun\+Callback\+Ch1}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c___exported___functions___group3_gad03e7bc4c7ab31da9d2812e403348c49}{HAL\+\_\+\+DAC\+\_\+\+Config\+Channel}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}}, \doxymbox{\hyperlink{struct_d_a_c___channel_conf_type_def}{DAC\+\_\+\+Channel\+Conf\+Type\+Def}} \texorpdfstring{$\ast$}{*}s\+Config, uint32\+\_\+t Channel)
+\item 
+\doxymbox{\hyperlink{group___d_a_c___exported___types_ga4e917340aba1cc3afd4e9a7fef15e4a5}{HAL\+\_\+\+DAC\+\_\+\+State\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c___exported___functions___group4_ga2b7002cf7396d79d7bcba0f0243dfec6}{HAL\+\_\+\+DAC\+\_\+\+Get\+State}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{group___d_a_c___exported___functions___group4_gac1b4903d6e80c1c0ec48c8fabaf968c2}{HAL\+\_\+\+DAC\+\_\+\+Get\+Error}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}})
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Header file of DAC HAL module. 
+
+\begin{DoxyAuthor}{Author}
+MCD Application Team 
+\end{DoxyAuthor}
+\begin{DoxyAttention}{Attention}
+
+\end{DoxyAttention}
+Copyright (c) 2016 STMicroelectronics. All rights reserved.
+
+This software is licensed under terms that can be found in the LICENSE file in the root directory of this software component. If no LICENSE file comes with this software, it is provided AS-\/\+IS. 

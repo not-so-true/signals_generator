@@ -1,0 +1,53 @@
+\doxysection{signals\+\_\+generator/\+\+Drivers/\+\+STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver/\+\+Src/\+stm32l0xx\+\_\+hal\+\_\+flash\+\_\+ex.c File Reference}
+\hypertarget{stm32l0xx__hal__flash__ex_8c}{}\label{stm32l0xx__hal__flash__ex_8c}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Src/stm32l0xx\_hal\_flash\_ex.c@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Src/stm32l0xx\_hal\_flash\_ex.c}}
+
+
+Extended FLASH HAL module driver.  
+
+
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal.\+h"{}}\newline
+Include dependency graph for stm32l0xx\+\_\+hal\+\_\+flash\+\_\+ex.\+c:\+
+% FIG 0
+
+
+\doxysubsection{Detailed Description}
+Extended FLASH HAL module driver. 
+
+\begin{DoxyAuthor}{Author}
+MCD Application Team \begin{DoxyVerb}     This file provides firmware functions to manage the following 
+     functionalities of the internal FLASH memory:
+       + FLASH Interface configuration
+       + FLASH Memory Erasing
+       + DATA EEPROM Programming/Erasing
+       + Option Bytes Programming
+       + Interrupts management
+\end{DoxyVerb}
+
+\end{DoxyAuthor}
+\begin{DoxyVerb}==============================================================================
+             ##### Flash peripheral Extended features  #####
+==============================================================================
+         
+[..] Comparing to other products, the FLASH interface for STM32L0xx
+     devices contains the following additional features        
+     (+) Erase functions
+     (+) DATA_EEPROM memory management
+     (+) BOOT option bit configuration       
+     (+) PCROP protection for all sectors
+ 
+                    ##### How to use this driver #####
+==============================================================================
+[..] This driver provides functions to configure and program the FLASH memory 
+     of all STM32L0xx. It includes:
+     (+) Full DATA_EEPROM erase and program management
+     (+) Boot activation
+     (+) PCROP protection configuration and control for all pages
+\end{DoxyVerb}
+
+
+\begin{DoxyAttention}{Attention}
+
+\end{DoxyAttention}
+Copyright (c) 2016 STMicroelectronics. All rights reserved.
+
+This software is licensed under terms that can be found in the LICENSE file in the root directory of this software component. If no LICENSE file comes with this software, it is provided AS-\/\+IS. 

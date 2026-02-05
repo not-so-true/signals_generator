@@ -1,0 +1,215 @@
+\doxysection{stm32l0xx\+\_\+hal\+\_\+exti.\+h}
+\hypertarget{stm32l0xx__hal__exti_8h_source}{}\label{stm32l0xx__hal__exti_8h_source}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_exti.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_exti.h}}
+\doxymbox{\hyperlink{stm32l0xx__hal__exti_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00018\ \textcolor{comment}{/*\ Define\ to\ prevent\ recursive\ inclusion\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#ifndef\ \_\_STM32L0xx\_HAL\_EXTI\_H}}
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#define\ \_\_STM32L0xx\_HAL\_EXTI\_H}}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{00023\ \textcolor{keyword}{extern}\ \textcolor{stringliteral}{"{}C"{}}\ \{}
+\DoxyCodeLine{00024\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00025\ \textcolor{comment}{/*\ Includes\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00026\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{stm32l0xx_8h}{stm32l0xx.h}}"{}}}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \textcolor{comment}{/*\ Exported\ types\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00038\ \textcolor{comment}{/*\ Exported\ types\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00043\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}}
+\DoxyCodeLine{00044\ \{}
+\DoxyCodeLine{00045\ \ \ \doxymbox{\hyperlink{group___e_x_t_i___exported___types_gga0ff36e8796a6ad3f2fc211e534c54c0ea9e0259c6eb4e5da890544489f133294b}{HAL\_EXTI\_COMMON\_CB\_ID}}\ \ \ \ \ \ \ \ \ \ =\ 0x00U,}
+\DoxyCodeLine{00046\ \ \ \doxymbox{\hyperlink{group___e_x_t_i___exported___types_gga0ff36e8796a6ad3f2fc211e534c54c0ea993a9cd5ef1967d498d127c413e40939}{HAL\_EXTI\_RISING\_CB\_ID}}\ \ \ \ \ \ \ \ \ \ =\ 0x01U,}
+\DoxyCodeLine{00047\ \ \ \doxymbox{\hyperlink{group___e_x_t_i___exported___types_gga0ff36e8796a6ad3f2fc211e534c54c0ea63a3d2d4561a471c3a5123e0df528841}{HAL\_EXTI\_FALLING\_CB\_ID}}\ \ \ \ \ \ \ \ \ =\ 0x02U,}
+\DoxyCodeLine{00048\ \}\ \doxymbox{\hyperlink{group___e_x_t_i___exported___types_ga0ff36e8796a6ad3f2fc211e534c54c0e}{EXTI\_CallbackIDTypeDef}};}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00054\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00055\ \{}
+\DoxyCodeLine{00056\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def_a6a2875051ad4276be5322ffa99e12566}{Line}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00057\ \ \ void\ (*\ \doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def_a4ae908c7b5ef022eecc64fac6241e83a}{PendingCallback}})(void);\ \ \ }
+\DoxyCodeLine{00058\ \}\ \doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def}{EXTI\_HandleTypeDef}};}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00063\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00064\ \{}
+\DoxyCodeLine{00065\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_e_x_t_i___config_type_def_a19ad88703f9ac13e8a741afdba86f6af}{Line}};\ \ \ \ \ \ }
+\DoxyCodeLine{00067\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_e_x_t_i___config_type_def_a6393a89a8cd198b19e10876e6f12cf5b}{Mode}};\ \ \ \ \ \ }
+\DoxyCodeLine{00069\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_e_x_t_i___config_type_def_acf6d2ea84df5f2b705676584ae00707a}{Trigger}};\ \ \ }
+\DoxyCodeLine{00071\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_e_x_t_i___config_type_def_acb9a59bb7943a21c105481f85007a79c}{GPIOSel}};\ \ \ }
+\DoxyCodeLine{00074\ \}\ \doxymbox{\hyperlink{struct_e_x_t_i___config_type_def}{EXTI\_ConfigTypeDef}};}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00080\ \textcolor{comment}{/*\ Exported\ constants\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00088\ }
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00090\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_0\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x00u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00091\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_1\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x01u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00092\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_2\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x02u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00093\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_3\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x03u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00094\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_4\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x04u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00095\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_5\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x05u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00096\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_6\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x06u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00097\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_7\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x07u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00098\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_8\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x08u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00099\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_9\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x09u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00100\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_10\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x0Au)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00101\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_11\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x0Bu)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00102\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_12\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x0Cu)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00103\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_13\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x0Du)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00104\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_14\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x0Eu)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00105\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_15\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_GPIO\ \ \ \ \ \ \ |\ 0x0Fu)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00106\ \textcolor{preprocessor}{\#if\ defined(EXTI\_IMR\_IM16)}}
+\DoxyCodeLine{00107\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_16\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_CONFIG\ \ \ \ \ |\ 0x10u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00108\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00109\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_16\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_RESERVED\ \ \ |\ 0x10u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00110\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ EXTI\_IMR\_IM16\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00111\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_17\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_CONFIG\ \ \ \ \ |\ 0x11u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00112\ \textcolor{preprocessor}{\#if\ defined(EXTI\_IMR\_IM18)}}
+\DoxyCodeLine{00113\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_18\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_DIRECT\ \ \ \ \ |\ 0x12u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00114\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00115\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_18\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_RESERVED\ \ \ |\ 0x12u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00116\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ EXTI\_IMR\_IM18\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00117\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_19\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_CONFIG\ \ \ \ \ |\ 0x13u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00118\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_20\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_CONFIG\ \ \ \ \ |\ 0x14u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00119\ \textcolor{preprocessor}{\#if\ defined(EXTI\_IMR\_IM21)}}
+\DoxyCodeLine{00120\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_21\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_CONFIG\ \ \ \ \ |\ 0x15u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00121\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00122\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_21\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_RESERVED\ \ \ |\ 0x15u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00123\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ EXTI\_IMR\_IM21\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00124\ \textcolor{preprocessor}{\#if\ defined(EXTI\_IMR\_IM22)}}
+\DoxyCodeLine{00125\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_22\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_CONFIG\ \ \ \ \ |\ 0x16u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00126\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00127\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_22\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_RESERVED\ \ \ |\ 0x16u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00128\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ EXTI\_IMR\_IM22\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00129\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_23\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_DIRECT\ \ \ \ \ |\ 0x17u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00130\ \textcolor{preprocessor}{\#if\ defined(EXTI\_IMR\_IM24)}}
+\DoxyCodeLine{00131\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_24\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_DIRECT\ \ \ \ \ |\ 0x18u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00132\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00133\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_24\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_RESERVED\ \ \ |\ 0x18u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00134\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ EXTI\_IMR\_IM24\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00135\ \textcolor{preprocessor}{\#if\ defined(EXTI\_IMR\_IM25)}}
+\DoxyCodeLine{00136\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_25\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_DIRECT\ \ \ \ \ |\ 0x19u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00137\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00138\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_25\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_RESERVED\ \ \ |\ 0x19u)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00139\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ EXTI\_IMR\_IM25\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00140\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_26\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_DIRECT\ \ \ \ \ |\ 0x1Au)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00141\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_27\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_RESERVED\ \ \ |\ 0x1Bu)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00142\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_28\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_DIRECT\ \ \ \ \ |\ 0x1Cu)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00143\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_29\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_DIRECT\ \ \ \ \ |\ 0x1Du)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00144\ }
+\DoxyCodeLine{00148\ }
+\DoxyCodeLine{00152\ \textcolor{preprocessor}{\#define\ EXTI\_MODE\_NONE\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000000u}}
+\DoxyCodeLine{00153\ \textcolor{preprocessor}{\#define\ EXTI\_MODE\_INTERRUPT\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000001u}}
+\DoxyCodeLine{00154\ \textcolor{preprocessor}{\#define\ EXTI\_MODE\_EVENT\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000002u}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00158\ }
+\DoxyCodeLine{00162\ \textcolor{preprocessor}{\#define\ EXTI\_TRIGGER\_NONE\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000000u}}
+\DoxyCodeLine{00163\ \textcolor{preprocessor}{\#define\ EXTI\_TRIGGER\_RISING\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000001u}}
+\DoxyCodeLine{00164\ \textcolor{preprocessor}{\#define\ EXTI\_TRIGGER\_FALLING\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000002u}}
+\DoxyCodeLine{00165\ \textcolor{preprocessor}{\#define\ EXTI\_TRIGGER\_RISING\_FALLING\ \ \ \ \ \ \ \ \ (EXTI\_TRIGGER\_RISING\ |\ EXTI\_TRIGGER\_FALLING)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00169\ }
+\DoxyCodeLine{00174\ \textcolor{preprocessor}{\#define\ EXTI\_GPIOA\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000000u}}
+\DoxyCodeLine{00175\ \textcolor{preprocessor}{\#define\ EXTI\_GPIOB\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000001u}}
+\DoxyCodeLine{00176\ \textcolor{preprocessor}{\#define\ EXTI\_GPIOC\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000002u}}
+\DoxyCodeLine{00177\ \textcolor{preprocessor}{\#if\ defined\ (GPIOD)}}
+\DoxyCodeLine{00178\ \textcolor{preprocessor}{\#define\ EXTI\_GPIOD\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000003u}}
+\DoxyCodeLine{00179\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ GPIOD*/}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00180\ \textcolor{preprocessor}{\#if\ defined\ (GPIOE)}}
+\DoxyCodeLine{00181\ \textcolor{preprocessor}{\#define\ EXTI\_GPIOE\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000004u}}
+\DoxyCodeLine{00182\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ GPIOE*/}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00183\ \textcolor{preprocessor}{\#if\ defined\ (GPIOH)}}
+\DoxyCodeLine{00184\ \textcolor{preprocessor}{\#define\ EXTI\_GPIOH\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000007u}}
+\DoxyCodeLine{00185\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ GPIOH*/}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00189\ }
+\DoxyCodeLine{00193\ }
+\DoxyCodeLine{00194\ \textcolor{comment}{/*\ Exported\ macro\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00198\ }
+\DoxyCodeLine{00202\ }
+\DoxyCodeLine{00203\ \textcolor{comment}{/*\ Private\ constants\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00210\ \textcolor{preprocessor}{\#define\ EXTI\_PROPERTY\_SHIFT\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 24u}}
+\DoxyCodeLine{00211\ \textcolor{preprocessor}{\#define\ EXTI\_DIRECT\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x01uL\ <<\ EXTI\_PROPERTY\_SHIFT)}}
+\DoxyCodeLine{00212\ \textcolor{preprocessor}{\#define\ EXTI\_CONFIG\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x02uL\ <<\ EXTI\_PROPERTY\_SHIFT)}}
+\DoxyCodeLine{00213\ \textcolor{preprocessor}{\#define\ EXTI\_GPIO\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((0x04uL\ <<\ EXTI\_PROPERTY\_SHIFT)\ |\ EXTI\_CONFIG)}}
+\DoxyCodeLine{00214\ \textcolor{preprocessor}{\#define\ EXTI\_RESERVED\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x08uL\ <<\ EXTI\_PROPERTY\_SHIFT)}}
+\DoxyCodeLine{00215\ \textcolor{preprocessor}{\#define\ EXTI\_PROPERTY\_MASK\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_DIRECT\ |\ EXTI\_CONFIG\ |\ EXTI\_GPIO)}}
+\DoxyCodeLine{00216\ }
+\DoxyCodeLine{00220\ \textcolor{preprocessor}{\#define\ EXTI\_PIN\_MASK\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x0000001Fu}}
+\DoxyCodeLine{00221\ }
+\DoxyCodeLine{00225\ \textcolor{preprocessor}{\#define\ EXTI\_MODE\_MASK\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_MODE\_EVENT\ |\ EXTI\_MODE\_INTERRUPT)}}
+\DoxyCodeLine{00226\ }
+\DoxyCodeLine{00230\ \textcolor{preprocessor}{\#define\ EXTI\_TRIGGER\_MASK\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_TRIGGER\_RISING\ |\ EXTI\_TRIGGER\_FALLING)}}
+\DoxyCodeLine{00231\ }
+\DoxyCodeLine{00235\ \textcolor{preprocessor}{\#define\ EXTI\_LINE\_NB\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 30u}}
+\DoxyCodeLine{00236\ }
+\DoxyCodeLine{00240\ }
+\DoxyCodeLine{00241\ \textcolor{comment}{/*\ Private\ macros\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00245\ \textcolor{preprocessor}{\#define\ IS\_EXTI\_LINE(\_\_EXTI\_LINE\_\_)\ \ \ \ \ \ \ \ \ \ ((((\_\_EXTI\_LINE\_\_)\ \&\ \string~(EXTI\_PROPERTY\_MASK\ |\ EXTI\_PIN\_MASK))\ ==\ 0x00u)\ \&\&\ \(\backslash\)}}
+\DoxyCodeLine{00246\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((((\_\_EXTI\_LINE\_\_)\ \&\ EXTI\_PROPERTY\_MASK)\ ==\ EXTI\_CONFIG)\ \ \ \ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00247\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (((\_\_EXTI\_LINE\_\_)\ \&\ EXTI\_PROPERTY\_MASK)\ ==\ EXTI\_GPIO))\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \&\&\ \(\backslash\)}}
+\DoxyCodeLine{00248\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (((\_\_EXTI\_LINE\_\_)\ \&\ EXTI\_PIN\_MASK)\ <\ EXTI\_LINE\_NB))}}
+\DoxyCodeLine{00249\ }
+\DoxyCodeLine{00250\ \textcolor{preprocessor}{\#define\ IS\_EXTI\_MODE(\_\_EXTI\_LINE\_\_)\ \ \ \ \ \ \ \ \ \ ((((\_\_EXTI\_LINE\_\_)\ \&\ EXTI\_MODE\_MASK)\ !=\ 0x00u)\ \&\&\ \(\backslash\)}}
+\DoxyCodeLine{00251\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (((\_\_EXTI\_LINE\_\_)\ \&\ \string~EXTI\_MODE\_MASK)\ ==\ 0x00u))}}
+\DoxyCodeLine{00252\ }
+\DoxyCodeLine{00253\ \textcolor{preprocessor}{\#define\ IS\_EXTI\_TRIGGER(\_\_EXTI\_LINE\_\_)\ \ \ \ \ \ \ (((\_\_EXTI\_LINE\_\_)\ \ \&\ \string~EXTI\_TRIGGER\_MASK)\ ==\ 0x00u)}}
+\DoxyCodeLine{00254\ }
+\DoxyCodeLine{00255\ \textcolor{preprocessor}{\#define\ IS\_EXTI\_PENDING\_EDGE(\_\_EXTI\_LINE\_\_)\ \ ((\_\_EXTI\_LINE\_\_)\ ==\ EXTI\_TRIGGER\_RISING\_FALLING)}}
+\DoxyCodeLine{00256\ }
+\DoxyCodeLine{00257\ \textcolor{preprocessor}{\#define\ IS\_EXTI\_CONFIG\_LINE(\_\_EXTI\_LINE\_\_)\ \ \ (((\_\_EXTI\_LINE\_\_)\ \&\ EXTI\_CONFIG)\ !=\ 0x00u)}}
+\DoxyCodeLine{00258\ }
+\DoxyCodeLine{00259\ \textcolor{preprocessor}{\#if\ !defined\ (GPIOH)}}
+\DoxyCodeLine{00260\ \textcolor{preprocessor}{\#define\ IS\_EXTI\_GPIO\_PORT(\_\_PORT\_\_)\ \ \ \ \ (((\_\_PORT\_\_)\ ==\ EXTI\_GPIOA)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00261\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOB)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00262\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOC))}}
+\DoxyCodeLine{00263\ \textcolor{preprocessor}{\#elif\ !defined\ (GPIOD)}}
+\DoxyCodeLine{00264\ \textcolor{preprocessor}{\#define\ IS\_EXTI\_GPIO\_PORT(\_\_PORT\_\_)\ \ \ \ \ (((\_\_PORT\_\_)\ ==\ EXTI\_GPIOA)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00265\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOB)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00266\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOC)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00267\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOH))}}
+\DoxyCodeLine{00268\ \textcolor{preprocessor}{\#elif\ !defined\ (GPIOE)}}
+\DoxyCodeLine{00269\ \textcolor{preprocessor}{\#define\ IS\_EXTI\_GPIO\_PORT(\_\_PORT\_\_)\ \ \ \ \ (((\_\_PORT\_\_)\ ==\ EXTI\_GPIOA)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00270\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOB)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00271\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOC)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00272\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOD)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00273\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOH))}}
+\DoxyCodeLine{00274\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00275\ \textcolor{preprocessor}{\#define\ IS\_EXTI\_GPIO\_PORT(\_\_PORT\_\_)\ \ \ \ \ (((\_\_PORT\_\_)\ ==\ EXTI\_GPIOA)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00276\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOB)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00277\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOC)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00278\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOD)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00279\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOE)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00280\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_PORT\_\_)\ ==\ EXTI\_GPIOH))}}
+\DoxyCodeLine{00281\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ GPIOH\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00282\ }
+\DoxyCodeLine{00283\ \textcolor{preprocessor}{\#define\ IS\_EXTI\_GPIO\_PIN(\_\_PIN\_\_)\ \ \ \ \ \ \ ((\_\_PIN\_\_)\ <\ 16u)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00287\ }
+\DoxyCodeLine{00288\ }
+\DoxyCodeLine{00289\ \textcolor{comment}{/*\ Exported\ functions\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00294\ }
+\DoxyCodeLine{00299\ \textcolor{comment}{/*\ Configuration\ functions\ ****************************************************/}}
+\DoxyCodeLine{00300\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___e_x_t_i___exported___functions___group1_ga21c31dc6d13f1e32b4352e00ab6ad2b3}{HAL\_EXTI\_SetConfigLine}}(\doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def}{EXTI\_HandleTypeDef}}\ *hexti,\ \doxymbox{\hyperlink{struct_e_x_t_i___config_type_def}{EXTI\_ConfigTypeDef}}\ *pExtiConfig);}
+\DoxyCodeLine{00301\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___e_x_t_i___exported___functions___group1_gabc6617165a2712df438f38509c8205dd}{HAL\_EXTI\_GetConfigLine}}(\doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def}{EXTI\_HandleTypeDef}}\ *hexti,\ \doxymbox{\hyperlink{struct_e_x_t_i___config_type_def}{EXTI\_ConfigTypeDef}}\ *pExtiConfig);}
+\DoxyCodeLine{00302\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___e_x_t_i___exported___functions___group1_gae8ed1defdcf965a62618af09c45c7866}{HAL\_EXTI\_ClearConfigLine}}(\doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def}{EXTI\_HandleTypeDef}}\ *hexti);}
+\DoxyCodeLine{00303\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___e_x_t_i___exported___functions___group1_gacb6ee7e9f2429c3c3a1c99d4fe2d26d7}{HAL\_EXTI\_RegisterCallback}}(\doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def}{EXTI\_HandleTypeDef}}\ *hexti,\ \doxymbox{\hyperlink{group___e_x_t_i___exported___types_ga0ff36e8796a6ad3f2fc211e534c54c0e}{EXTI\_CallbackIDTypeDef}}\ CallbackID,\ \textcolor{keywordtype}{void}\ (*pPendingCbfn)(\textcolor{keywordtype}{void}));}
+\DoxyCodeLine{00304\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___e_x_t_i___exported___functions___group1_gaa5856ee92dc1265db144af025673ee46}{HAL\_EXTI\_GetHandle}}(\doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def}{EXTI\_HandleTypeDef}}\ *hexti,\ uint32\_t\ ExtiLine);}
+\DoxyCodeLine{00308\ }
+\DoxyCodeLine{00313\ \textcolor{comment}{/*\ IO\ operation\ functions\ *****************************************************/}}
+\DoxyCodeLine{00314\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___e_x_t_i___exported___functions___group2_ga241422a810a8e2aeb0cd8467145d33bb}{HAL\_EXTI\_IRQHandler}}(\doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def}{EXTI\_HandleTypeDef}}\ *hexti);}
+\DoxyCodeLine{00315\ uint32\_t\ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___e_x_t_i___exported___functions___group2_ga96319c70ad567d85105e4608f8b0887e}{HAL\_EXTI\_GetPending}}(\doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def}{EXTI\_HandleTypeDef}}\ *hexti,\ uint32\_t\ Edge);}
+\DoxyCodeLine{00316\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___e_x_t_i___exported___functions___group2_gaa99dea85ad2aea36f0abbe022a82664d}{HAL\_EXTI\_ClearPending}}(\doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def}{EXTI\_HandleTypeDef}}\ *hexti,\ uint32\_t\ Edge);}
+\DoxyCodeLine{00317\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___e_x_t_i___exported___functions___group2_ga6deebffde84bc80fa9ff1b7faa38615a}{HAL\_EXTI\_GenerateSWI}}(\doxymbox{\hyperlink{struct_e_x_t_i___handle_type_def}{EXTI\_HandleTypeDef}}\ *hexti);}
+\DoxyCodeLine{00318\ }
+\DoxyCodeLine{00322\ }
+\DoxyCodeLine{00326\ }
+\DoxyCodeLine{00330\ }
+\DoxyCodeLine{00334\ }
+\DoxyCodeLine{00335\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{00336\ \}}
+\DoxyCodeLine{00337\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00338\ }
+\DoxyCodeLine{00339\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L0xx\_HAL\_EXTI\_H\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00340\ }
+
+\end{DoxyCode}

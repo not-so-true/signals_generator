@@ -1,0 +1,133 @@
+\doxysubsection{AHB Peripheral Clock Sleep Enable Disable }
+\hypertarget{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable}{}\label{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable}\index{AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}}
+
+
+Enable or disable the AHB peripheral clock during Low Power (Sleep) mode.  
+
+
+Collaboration diagram for AHB Peripheral Clock Sleep Enable Disable:\+
+% FIG 0
+\doxysubsubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gac113d2ed8df0f0d727f8ffa68033e681}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+TSC\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+ENABLE}}()
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga03ec704e7309312630b3a572fb6f8856}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RNG\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+ENABLE}}()
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gaf092bddae9a4cffc3616b1669d5b83c9}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+TSC\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+DISABLE}}()
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gae85e4ea41a2b365ee27c459ddcb9a3a1}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RNG\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+DISABLE}}()
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga2e2effa26842da9516e21bf45d7176de}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+TSC\+\_\+\+IS\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+ENABLED}}()
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga536dc31ed0e24ad8b82f5b8c2a920b42}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RNG\+\_\+\+IS\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+ENABLED}}()
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga9be7b9fc0e44ced1e4a80be307692d9b}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+TSC\+\_\+\+IS\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+DISABLED}}()
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gac7b5c1c60774ca2af36591d897eb352b}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RNG\+\_\+\+IS\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+DISABLED}}()
+\end{DoxyCompactItemize}
+
+
+\doxysubsubsection{Detailed Description}
+Enable or disable the AHB peripheral clock during Low Power (Sleep) mode. 
+
+\begin{DoxyNote}{Note}
+Peripheral clock gating in SLEEP mode can be used to further reduce power consumption. 
+
+After wakeup from SLEEP mode, the peripheral clock is enabled again. 
+
+By default, all peripheral clocks are enabled during SLEEP mode. 
+\end{DoxyNote}
+
+
+\label{doc-define-members}
+\Hypertarget{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_doc-define-members}
+\doxysubsubsection{Macro Definition Documentation}
+\Hypertarget{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gae85e4ea41a2b365ee27c459ddcb9a3a1}\index{AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}!\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_DISABLE@{\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_DISABLE}}
+\index{\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_DISABLE@{\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_DISABLE}!AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}}
+\doxysubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_DISABLE}{\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_DISABLE}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gae85e4ea41a2b365ee27c459ddcb9a3a1} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RNG\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+DISABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>AHBSMENR,\ (\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaac2d171d91eb2b8c771ece6562c1a6e2}{RCC\_AHBSMENR\_RNGSMEN}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga03ec704e7309312630b3a572fb6f8856}\index{AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}!\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_ENABLE@{\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_ENABLE}}
+\index{\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_ENABLE@{\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_ENABLE}!AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}}
+\doxysubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_ENABLE}{\_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_ENABLE}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga03ec704e7309312630b3a572fb6f8856} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RNG\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+ENABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>AHBSMENR,\ (\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaac2d171d91eb2b8c771ece6562c1a6e2}{RCC\_AHBSMENR\_RNGSMEN}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gac7b5c1c60774ca2af36591d897eb352b}\index{AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}!\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_DISABLED@{\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_DISABLED}}
+\index{\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_DISABLED@{\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_DISABLED}!AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}}
+\doxysubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_DISABLED}{\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_DISABLED}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gac7b5c1c60774ca2af36591d897eb352b} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RNG\+\_\+\+IS\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+DISABLED(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>AHBSMENR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaac2d171d91eb2b8c771ece6562c1a6e2}{RCC\_AHBSMENR\_RNGSMEN}})\ ==\ 0U)}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga536dc31ed0e24ad8b82f5b8c2a920b42}\index{AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}!\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_ENABLED@{\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_ENABLED}}
+\index{\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_ENABLED@{\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_ENABLED}!AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}}
+\doxysubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_ENABLED}{\_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_ENABLED}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga536dc31ed0e24ad8b82f5b8c2a920b42} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RNG\+\_\+\+IS\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+ENABLED(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>AHBSMENR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaac2d171d91eb2b8c771ece6562c1a6e2}{RCC\_AHBSMENR\_RNGSMEN}})\ !=\ 0U)}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gaf092bddae9a4cffc3616b1669d5b83c9}\index{AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}!\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_DISABLE@{\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_DISABLE}}
+\index{\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_DISABLE@{\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_DISABLE}!AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}}
+\doxysubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_DISABLE}{\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_DISABLE}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gaf092bddae9a4cffc3616b1669d5b83c9} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+TSC\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+DISABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>AHBSMENR,\ (\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga3606bdfdc05aa63d2d594cb3dbd7702f}{RCC\_AHBSMENR\_TSCSMEN}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gac113d2ed8df0f0d727f8ffa68033e681}\index{AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}!\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_ENABLE@{\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_ENABLE}}
+\index{\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_ENABLE@{\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_ENABLE}!AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}}
+\doxysubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_ENABLE}{\_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_ENABLE}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_gac113d2ed8df0f0d727f8ffa68033e681} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+TSC\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+ENABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>AHBSMENR,\ (\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga3606bdfdc05aa63d2d594cb3dbd7702f}{RCC\_AHBSMENR\_TSCSMEN}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga9be7b9fc0e44ced1e4a80be307692d9b}\index{AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}!\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_DISABLED@{\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_DISABLED}}
+\index{\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_DISABLED@{\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_DISABLED}!AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}}
+\doxysubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_DISABLED}{\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_DISABLED}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga9be7b9fc0e44ced1e4a80be307692d9b} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+TSC\+\_\+\+IS\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+DISABLED(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>AHBSMENR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga3606bdfdc05aa63d2d594cb3dbd7702f}{RCC\_AHBSMENR\_TSCSMEN}})\ ==\ 0U)}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga2e2effa26842da9516e21bf45d7176de}\index{AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}!\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_ENABLED@{\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_ENABLED}}
+\index{\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_ENABLED@{\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_ENABLED}!AHB Peripheral Clock Sleep Enable Disable@{AHB Peripheral Clock Sleep Enable Disable}}
+\doxysubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_ENABLED}{\_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_ENABLED}}
+{\footnotesize\ttfamily \label{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable_ga2e2effa26842da9516e21bf45d7176de} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+TSC\+\_\+\+IS\+\_\+\+CLK\+\_\+\+SLEEP\+\_\+\+ENABLED(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>AHBSMENR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga3606bdfdc05aa63d2d594cb3dbd7702f}{RCC\_AHBSMENR\_TSCSMEN}})\ !=\ 0U)}
+
+\end{DoxyCode}

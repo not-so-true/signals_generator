@@ -1,0 +1,1302 @@
+\doxysection{stm32l0xx\+\_\+hal\+\_\+rcc\+\_\+ex.\+h}
+\hypertarget{stm32l0xx__hal__rcc__ex_8h_source}{}\label{stm32l0xx__hal__rcc__ex_8h_source}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_rcc\_ex.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_rcc\_ex.h}}
+\doxymbox{\hyperlink{stm32l0xx__hal__rcc__ex_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{comment}{/*\ Define\ to\ prevent\ recursive\ inclusion\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#ifndef\ \_\_STM32L0xx\_HAL\_RCC\_EX\_H}}
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#define\ \_\_STM32L0xx\_HAL\_RCC\_EX\_H}}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{00023\ \ \textcolor{keyword}{extern}\ \textcolor{stringliteral}{"{}C"{}}\ \{}
+\DoxyCodeLine{00024\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{comment}{/*\ Includes\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00027\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{stm32l0xx__hal__def_8h}{stm32l0xx\_hal\_def.h}}"{}}}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \textcolor{preprocessor}{\#if\ defined(CRS)}}
+\DoxyCodeLine{00043\ \textcolor{comment}{/*\ CRS\ IT\ Error\ Mask\ */}}
+\DoxyCodeLine{00044\ \textcolor{preprocessor}{\#define\ \ RCC\_CRS\_IT\_ERROR\_MASK\ \ ((uint32\_t)(RCC\_CRS\_IT\_TRIMOVF\ |\ RCC\_CRS\_IT\_SYNCERR\ |\ RCC\_CRS\_IT\_SYNCMISS))}}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00046\ \textcolor{comment}{/*\ CRS\ Flag\ Error\ Mask\ */}}
+\DoxyCodeLine{00047\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_FLAG\_ERROR\_MASK\ ((uint32\_t)(RCC\_CRS\_FLAG\_TRIMOVF\ |\ RCC\_CRS\_FLAG\_SYNCERR\ |\ RCC\_CRS\_FLAG\_SYNCMISS))}}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00049\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ CRS\ */}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00057\ \textcolor{preprocessor}{\#if\ defined\ (STM32L052xx)\ ||\ defined(STM32L062xx)}}
+\DoxyCodeLine{00058\ \textcolor{preprocessor}{\#define\ IS\_RCC\_PERIPHCLOCK(\_\_CLK\_\_)\ ((\_\_CLK\_\_)\ <=\ (RCC\_PERIPHCLK\_USART1\ |\ RCC\_PERIPHCLK\_USART2\ |\ RCC\_PERIPHCLK\_LPUART1\ |\ \(\backslash\)}}
+\DoxyCodeLine{00059\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_I2C1\ \ \ |\ RCC\_PERIPHCLK\_I2C2\ |\ RCC\_PERIPHCLK\_RTC\ \ \ \ \ \ \ |\ \ \(\backslash\)}}
+\DoxyCodeLine{00060\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_USB\ |\ RCC\_PERIPHCLK\_LPTIM1))}}
+\DoxyCodeLine{00061\ \textcolor{preprocessor}{\#elif\ defined\ (STM32L053xx)\ ||\ defined(STM32L063xx)}}
+\DoxyCodeLine{00062\ \textcolor{preprocessor}{\#define\ IS\_RCC\_PERIPHCLOCK(\_\_CLK\_\_)\ ((\_\_CLK\_\_)\ <=\ (RCC\_PERIPHCLK\_USART1\ |\ RCC\_PERIPHCLK\_USART2\ |\ RCC\_PERIPHCLK\_LPUART1\ |\ \(\backslash\)}}
+\DoxyCodeLine{00063\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_I2C1\ \ \ |\ RCC\_PERIPHCLK\_I2C2\ |\ RCC\_PERIPHCLK\_RTC\ \ \ \ \ \ \ |\ \ \(\backslash\)}}
+\DoxyCodeLine{00064\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_USB\ |\ RCC\_PERIPHCLK\_LPTIM1\ |\ RCC\_PERIPHCLK\_LCD))}}
+\DoxyCodeLine{00065\ \textcolor{preprocessor}{\#elif\ defined\ (STM32L072xx)\ ||\ defined(STM32L082xx)}}
+\DoxyCodeLine{00066\ \textcolor{preprocessor}{\#define\ IS\_RCC\_PERIPHCLOCK(\_\_CLK\_\_)\ ((\_\_CLK\_\_)\ <=\ (RCC\_PERIPHCLK\_USART1\ |\ RCC\_PERIPHCLK\_USART2\ |\ RCC\_PERIPHCLK\_LPUART1\ |\ \(\backslash\)}}
+\DoxyCodeLine{00067\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_I2C1\ \ \ |\ RCC\_PERIPHCLK\_I2C2\ |\ RCC\_PERIPHCLK\_RTC\ \ \ \ \ \ \ |\ \ \(\backslash\)}}
+\DoxyCodeLine{00068\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_USB\ |\ RCC\_PERIPHCLK\_LPTIM1\ \ |\ RCC\_PERIPHCLK\_I2C3\ ))}}
+\DoxyCodeLine{00069\ \textcolor{preprocessor}{\#elif\ defined\ (STM32L073xx)\ ||\ defined(STM32L083xx)}}
+\DoxyCodeLine{00070\ \textcolor{preprocessor}{\#define\ IS\_RCC\_PERIPHCLOCK(\_\_CLK\_\_)\ ((\_\_CLK\_\_)\ <=\ (RCC\_PERIPHCLK\_USART1\ |\ RCC\_PERIPHCLK\_USART2\ |\ RCC\_PERIPHCLK\_LPUART1\ |\ \(\backslash\)}}
+\DoxyCodeLine{00071\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_I2C1\ \ \ |\ RCC\_PERIPHCLK\_I2C2\ |\ RCC\_PERIPHCLK\_RTC\ \ |\ \ \(\backslash\)}}
+\DoxyCodeLine{00072\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_USB\ |\ RCC\_PERIPHCLK\_LPTIM1\ \ |\ RCC\_PERIPHCLK\_I2C3\ |\ \(\backslash\)}}
+\DoxyCodeLine{00073\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_LCD))}}
+\DoxyCodeLine{00074\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \textcolor{preprocessor}{\#if\ defined(STM32L011xx)\ ||\ defined(STM32L021xx)\ ||\ defined(STM32L031xx)\ ||\ defined(STM32L041xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00077\ \textcolor{preprocessor}{\ \ \ \ defined(STM32L010xB)\ ||\ defined(STM32L010x8)\ ||\ defined(STM32L010x6)\ ||\ defined(STM32L010x4)}}
+\DoxyCodeLine{00078\ \textcolor{preprocessor}{\#define\ IS\_RCC\_PERIPHCLOCK(\_\_CLK\_\_)\ ((\_\_CLK\_\_)\ <=\ (\ RCC\_PERIPHCLK\_USART2\ |\ RCC\_PERIPHCLK\_LPUART1\ |\ \(\backslash\)}}
+\DoxyCodeLine{00079\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_I2C1\ \ \ |\ \ RCC\_PERIPHCLK\_RTC\ \ \ \ |\ \(\backslash\)}}
+\DoxyCodeLine{00080\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_LPTIM1))}}
+\DoxyCodeLine{00081\ \textcolor{preprocessor}{\#elif\ defined(STM32L051xx)}}
+\DoxyCodeLine{00082\ \textcolor{preprocessor}{\#define\ IS\_RCC\_PERIPHCLOCK(\_\_CLK\_\_)\ ((\_\_CLK\_\_)\ <=\ (RCC\_PERIPHCLK\_USART1\ |\ RCC\_PERIPHCLK\_USART2\ |\ RCC\_PERIPHCLK\_LPUART1\ |\ \(\backslash\)}}
+\DoxyCodeLine{00083\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_I2C1\ \ \ |\ RCC\_PERIPHCLK\_I2C2\ |\ RCC\_PERIPHCLK\_RTC\ \ \ \ \ \ \ |\ \ \(\backslash\)}}
+\DoxyCodeLine{00084\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_LPTIM1))}}
+\DoxyCodeLine{00085\ \textcolor{preprocessor}{\#elif\ defined(STM32L071xx)\ ||\ defined(STM32L081xx)}}
+\DoxyCodeLine{00086\ \textcolor{preprocessor}{\#define\ IS\_RCC\_PERIPHCLOCK(\_\_CLK\_\_)\ ((\_\_CLK\_\_)\ <=\ (RCC\_PERIPHCLK\_USART1\ |\ RCC\_PERIPHCLK\_USART2\ |\ RCC\_PERIPHCLK\_LPUART1\ |\ \(\backslash\)}}
+\DoxyCodeLine{00087\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_I2C1\ \ \ |\ RCC\_PERIPHCLK\_I2C2\ |\ RCC\_PERIPHCLK\_RTC\ \ \ \ \ \ \ |\ \ \(\backslash\)}}
+\DoxyCodeLine{00088\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_PERIPHCLK\_LPTIM1\ |\ RCC\_PERIPHCLK\_I2C3))}}
+\DoxyCodeLine{00089\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00090\ }
+\DoxyCodeLine{00091\ \textcolor{preprocessor}{\#if\ defined\ (RCC\_CCIPR\_USART1SEL)}}
+\DoxyCodeLine{00092\ \textcolor{preprocessor}{\#define\ IS\_RCC\_USART1CLKSOURCE(\_\_SOURCE\_\_)\ \ (((\_\_SOURCE\_\_)\ ==\ RCC\_USART1CLKSOURCE\_PCLK2)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00093\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_USART1CLKSOURCE\_SYSCLK)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00094\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_USART1CLKSOURCE\_LSE)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00095\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_USART1CLKSOURCE\_HSI))}}
+\DoxyCodeLine{00096\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_USART1SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00098\ \textcolor{preprocessor}{\#define\ IS\_RCC\_USART2CLKSOURCE(\_\_SOURCE\_\_)\ \ (((\_\_SOURCE\_\_)\ ==\ RCC\_USART2CLKSOURCE\_PCLK1)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00099\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_USART2CLKSOURCE\_SYSCLK)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00100\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_USART2CLKSOURCE\_LSE)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00101\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_USART2CLKSOURCE\_HSI))}}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00103\ \textcolor{preprocessor}{\#define\ IS\_RCC\_LPUART1CLKSOURCE(\_\_SOURCE\_\_)\ (((\_\_SOURCE\_\_)\ ==\ RCC\_LPUART1CLKSOURCE\_PCLK1)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00104\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_LPUART1CLKSOURCE\_SYSCLK)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00105\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_LPUART1CLKSOURCE\_LSE)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00106\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_LPUART1CLKSOURCE\_HSI))}}
+\DoxyCodeLine{00107\ }
+\DoxyCodeLine{00108\ \textcolor{preprocessor}{\#define\ IS\_RCC\_I2C1CLKSOURCE(\_\_SOURCE\_\_)\ (((\_\_SOURCE\_\_)\ ==\ RCC\_I2C1CLKSOURCE\_PCLK1)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00109\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_I2C1CLKSOURCE\_SYSCLK)||\ \(\backslash\)}}
+\DoxyCodeLine{00110\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_I2C1CLKSOURCE\_HSI))}}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00112\ \textcolor{preprocessor}{\#if\ defined(RCC\_CCIPR\_I2C3SEL)}}
+\DoxyCodeLine{00113\ \textcolor{preprocessor}{\#define\ IS\_RCC\_I2C3CLKSOURCE(\_\_SOURCE\_\_)\ \ (((\_\_SOURCE\_\_)\ ==\ RCC\_I2C3CLKSOURCE\_PCLK1)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00114\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_I2C3CLKSOURCE\_SYSCLK)||\ \(\backslash\)}}
+\DoxyCodeLine{00115\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_I2C3CLKSOURCE\_HSI))}}
+\DoxyCodeLine{00116\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_I2C3SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00117\ }
+\DoxyCodeLine{00118\ \textcolor{preprocessor}{\#if\ defined(USB)}}
+\DoxyCodeLine{00119\ \textcolor{preprocessor}{\#define\ IS\_RCC\_USBCLKSOURCE(\_\_SOURCE\_\_)\ \ (((\_\_SOURCE\_\_)\ ==\ RCC\_USBCLKSOURCE\_HSI48)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00120\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_USBCLKSOURCE\_PLL))}}
+\DoxyCodeLine{00121\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USB\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00122\ }
+\DoxyCodeLine{00123\ \textcolor{preprocessor}{\#if\ defined(RNG)}}
+\DoxyCodeLine{00124\ \textcolor{preprocessor}{\#define\ IS\_RCC\_RNGCLKSOURCE(\_SOURCE\_)\ \ (((\_SOURCE\_)\ ==\ RCC\_RNGCLKSOURCE\_HSI48)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00125\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_SOURCE\_)\ ==\ RCC\_RNGCLKSOURCE\_PLLCLK))}}
+\DoxyCodeLine{00126\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RNG\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00127\ }
+\DoxyCodeLine{00128\ \textcolor{preprocessor}{\#if\ defined(RCC\_CCIPR\_HSI48SEL)}}
+\DoxyCodeLine{00129\ \textcolor{preprocessor}{\#define\ IS\_RCC\_HSI48MCLKSOURCE(\_\_HSI48MCLK\_\_)\ (((\_\_HSI48MCLK\_\_)\ ==\ RCC\_HSI48M\_PLL)\ ||\ ((\_\_HSI48MCLK\_\_)\ ==\ RCC\_HSI48M\_HSI48))}}
+\DoxyCodeLine{00130\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_HSI48SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00131\ }
+\DoxyCodeLine{00132\ \textcolor{preprocessor}{\#define\ IS\_RCC\_LPTIMCLK(\_\_LPTIMCLK\_)\ \ \ \ \ (((\_\_LPTIMCLK\_)\ ==\ RCC\_LPTIM1CLKSOURCE\_PCLK1)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00133\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_LPTIMCLK\_)\ ==\ RCC\_LPTIM1CLKSOURCE\_LSI)\ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00134\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_LPTIMCLK\_)\ ==\ RCC\_LPTIM1CLKSOURCE\_HSI)\ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00135\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_LPTIMCLK\_)\ ==\ RCC\_LPTIM1CLKSOURCE\_LSE))}}
+\DoxyCodeLine{00136\ }
+\DoxyCodeLine{00137\ \textcolor{preprocessor}{\#define\ IS\_RCC\_STOPWAKEUP\_CLOCK(\_\_SOURCE\_\_)\ (((\_\_SOURCE\_\_)\ ==\ RCC\_STOP\_WAKEUPCLOCK\_MSI)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00138\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_SOURCE\_\_)\ ==\ RCC\_STOP\_WAKEUPCLOCK\_HSI))}}
+\DoxyCodeLine{00139\ }
+\DoxyCodeLine{00140\ \textcolor{preprocessor}{\#define\ IS\_RCC\_LSE\_DRIVE(\_\_DRIVE\_\_)\ (((\_\_DRIVE\_\_)\ ==\ RCC\_LSEDRIVE\_LOW)\ \ \ \ \ \ \ \ ||\ ((\_\_SOURCE\_\_)\ ==\ RCC\_LSEDRIVE\_MEDIUMLOW)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00141\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_\_DRIVE\_\_)\ ==\ RCC\_LSEDRIVE\_MEDIUMHIGH)\ ||\ ((\_\_SOURCE\_\_)\ ==\ RCC\_LSEDRIVE\_HIGH))}}
+\DoxyCodeLine{00142\ }
+\DoxyCodeLine{00143\ \textcolor{preprocessor}{\#if\ defined(CRS)}}
+\DoxyCodeLine{00144\ }
+\DoxyCodeLine{00145\ \textcolor{preprocessor}{\#define\ IS\_RCC\_CRS\_SYNC\_SOURCE(\_SOURCE\_)\ (((\_SOURCE\_)\ ==\ RCC\_CRS\_SYNC\_SOURCE\_GPIO)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00146\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_SOURCE\_)\ ==\ RCC\_CRS\_SYNC\_SOURCE\_LSE)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00147\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_SOURCE\_)\ ==\ RCC\_CRS\_SYNC\_SOURCE\_USB))}}
+\DoxyCodeLine{00148\ \textcolor{preprocessor}{\#define\ IS\_RCC\_CRS\_SYNC\_DIV(\_DIV\_)\ (((\_DIV\_)\ ==\ RCC\_CRS\_SYNC\_DIV1)\ \ ||\ ((\_DIV\_)\ ==\ RCC\_CRS\_SYNC\_DIV2)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00149\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_DIV\_)\ ==\ RCC\_CRS\_SYNC\_DIV4)\ \ ||\ ((\_DIV\_)\ ==\ RCC\_CRS\_SYNC\_DIV8)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00150\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_DIV\_)\ ==\ RCC\_CRS\_SYNC\_DIV16)\ ||\ ((\_DIV\_)\ ==\ RCC\_CRS\_SYNC\_DIV32)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00151\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_DIV\_)\ ==\ RCC\_CRS\_SYNC\_DIV64)\ ||\ ((\_DIV\_)\ ==\ RCC\_CRS\_SYNC\_DIV128))}}
+\DoxyCodeLine{00152\ \textcolor{preprocessor}{\#define\ IS\_RCC\_CRS\_SYNC\_POLARITY(\_POLARITY\_)\ (((\_POLARITY\_)\ ==\ RCC\_CRS\_SYNC\_POLARITY\_RISING)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00153\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_POLARITY\_)\ ==\ RCC\_CRS\_SYNC\_POLARITY\_FALLING))}}
+\DoxyCodeLine{00154\ \textcolor{preprocessor}{\#define\ IS\_RCC\_CRS\_RELOADVALUE(\_VALUE\_)\ (((\_VALUE\_)\ <=\ 0xFFFFU))}}
+\DoxyCodeLine{00155\ \textcolor{preprocessor}{\#define\ IS\_RCC\_CRS\_ERRORLIMIT(\_VALUE\_)\ (((\_VALUE\_)\ <=\ 0xFFU))}}
+\DoxyCodeLine{00156\ \textcolor{preprocessor}{\#define\ IS\_RCC\_CRS\_HSI48CALIBRATION(\_VALUE\_)\ (((\_VALUE\_)\ <=\ 0x3FU))}}
+\DoxyCodeLine{00157\ \textcolor{preprocessor}{\#define\ IS\_RCC\_CRS\_FREQERRORDIR(\_DIR\_)\ (((\_DIR\_)\ ==\ RCC\_CRS\_FREQERRORDIR\_UP)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00158\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((\_DIR\_)\ ==\ RCC\_CRS\_FREQERRORDIR\_DOWN))}}
+\DoxyCodeLine{00159\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ CRS\ */}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00163\ }
+\DoxyCodeLine{00164\ \textcolor{comment}{/*\ Exported\ types\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00165\ }
+\DoxyCodeLine{00169\ }
+\DoxyCodeLine{00173\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00174\ \{}
+\DoxyCodeLine{00175\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_r_c_c___periph_c_l_k_init_type_def_a1fe6e3d75864d85b911eef15dfc35925}{PeriphClockSelection}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00177\ }
+\DoxyCodeLine{00178\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_r_c_c___periph_c_l_k_init_type_def_ad2c422d62b056a61d7bbb599c89dbc1e}{RTCClockSelection}};\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00180\ }
+\DoxyCodeLine{00181\ \textcolor{preprocessor}{\#if\ defined(LCD)}}
+\DoxyCodeLine{00182\ }
+\DoxyCodeLine{00183\ \ \ uint32\_t\ LCDClockSelection;\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00185\ }
+\DoxyCodeLine{00186\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ LCD\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00187\ \textcolor{preprocessor}{\#if\ defined(RCC\_CCIPR\_USART1SEL)}}
+\DoxyCodeLine{00188\ \ \ uint32\_t\ Usart1ClockSelection;\ \ \ }
+\DoxyCodeLine{00190\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_USART1SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00191\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_r_c_c___periph_c_l_k_init_type_def_a105ffb9ec6b544d1faae281484d9a98a}{Usart2ClockSelection}};\ \ \ }
+\DoxyCodeLine{00193\ }
+\DoxyCodeLine{00194\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_r_c_c___periph_c_l_k_init_type_def_aedf7d9667b60b41d77913dd78c5e0228}{Lpuart1ClockSelection}};\ \ }
+\DoxyCodeLine{00196\ }
+\DoxyCodeLine{00197\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_r_c_c___periph_c_l_k_init_type_def_ac5531272c0509cb646c4ddac15392dbf}{I2c1ClockSelection}};\ \ \ \ \ }
+\DoxyCodeLine{00199\ }
+\DoxyCodeLine{00200\ \textcolor{preprocessor}{\#if\ defined(RCC\_CCIPR\_I2C3SEL)}}
+\DoxyCodeLine{00201\ \ \ uint32\_t\ I2c3ClockSelection;\ \ \ \ \ }
+\DoxyCodeLine{00203\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_I2C3SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00204\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_r_c_c___periph_c_l_k_init_type_def_a0dba5b9dc18e282fb636f71234883bfd}{LptimClockSelection}};\ \ \ \ }
+\DoxyCodeLine{00206\ \textcolor{preprocessor}{\#if\ defined(USB)}}
+\DoxyCodeLine{00207\ \ \ uint32\_t\ UsbClockSelection;\ \ \ \ \ \ }
+\DoxyCodeLine{00209\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USB\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00210\ \}\ \doxymbox{\hyperlink{struct_r_c_c___periph_c_l_k_init_type_def}{RCC\_PeriphCLKInitTypeDef}};}
+\DoxyCodeLine{00211\ }
+\DoxyCodeLine{00212\ \textcolor{preprocessor}{\#if\ defined\ (CRS)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00216\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00217\ \{}
+\DoxyCodeLine{00218\ \ \ uint32\_t\ Prescaler;\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00220\ }
+\DoxyCodeLine{00221\ \ \ uint32\_t\ Source;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00223\ }
+\DoxyCodeLine{00224\ \ \ uint32\_t\ Polarity;\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00226\ }
+\DoxyCodeLine{00227\ \ \ uint32\_t\ ReloadValue;\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00230\ }
+\DoxyCodeLine{00231\ \ \ uint32\_t\ ErrorLimitValue;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00233\ }
+\DoxyCodeLine{00234\ \ \ uint32\_t\ HSI48CalibrationValue;\ }
+\DoxyCodeLine{00236\ }
+\DoxyCodeLine{00237\ \}RCC\_CRSInitTypeDef;}
+\DoxyCodeLine{00238\ }
+\DoxyCodeLine{00242\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00243\ \{}
+\DoxyCodeLine{00244\ \ \ uint32\_t\ ReloadValue;\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00246\ }
+\DoxyCodeLine{00247\ \ \ uint32\_t\ HSI48CalibrationValue;\ }
+\DoxyCodeLine{00249\ }
+\DoxyCodeLine{00250\ \ \ uint32\_t\ FreqErrorCapture;\ \ \ \ \ \ }
+\DoxyCodeLine{00253\ }
+\DoxyCodeLine{00254\ \ \ uint32\_t\ FreqErrorDirection;\ \ \ \ }
+\DoxyCodeLine{00258\ }
+\DoxyCodeLine{00259\ \}RCC\_CRSSynchroInfoTypeDef;}
+\DoxyCodeLine{00260\ }
+\DoxyCodeLine{00261\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ CRS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00262\ }
+\DoxyCodeLine{00266\ }
+\DoxyCodeLine{00267\ \textcolor{comment}{/*\ Exported\ constants\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00268\ }
+\DoxyCodeLine{00272\ }
+\DoxyCodeLine{00273\ }
+\DoxyCodeLine{00277\ \textcolor{preprocessor}{\#define\ RCC\_EXTI\_LINE\_LSECSS\ \ \ \ \ \ \ \ \ \ \ \ \ (EXTI\_IMR\_IM19)\ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00281\ }
+\DoxyCodeLine{00285\ \textcolor{preprocessor}{\#if\ defined(RCC\_CCIPR\_USART1SEL)}}
+\DoxyCodeLine{00286\ \textcolor{preprocessor}{\#define\ RCC\_PERIPHCLK\_USART1\ \ \ \ \ \ \ \ \ \ \ (0x00000001U)}}
+\DoxyCodeLine{00287\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_USART1SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00288\ \textcolor{preprocessor}{\#define\ RCC\_PERIPHCLK\_USART2\ \ \ \ \ \ \ \ \ \ \ (0x00000002U)}}
+\DoxyCodeLine{00289\ \textcolor{preprocessor}{\#define\ RCC\_PERIPHCLK\_LPUART1\ \ \ \ \ \ \ \ \ \ (0x00000004U)}}
+\DoxyCodeLine{00290\ \textcolor{preprocessor}{\#define\ RCC\_PERIPHCLK\_I2C1\ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000008U)}}
+\DoxyCodeLine{00291\ \textcolor{preprocessor}{\#define\ RCC\_PERIPHCLK\_I2C2\ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000010U)}}
+\DoxyCodeLine{00292\ \textcolor{preprocessor}{\#define\ RCC\_PERIPHCLK\_RTC\ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000020U)}}
+\DoxyCodeLine{00293\ \textcolor{preprocessor}{\#if\ defined(USB)}}
+\DoxyCodeLine{00294\ \textcolor{preprocessor}{\#define\ RCC\_PERIPHCLK\_USB\ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000040U)}}
+\DoxyCodeLine{00295\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USB\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00296\ \textcolor{preprocessor}{\#define\ RCC\_PERIPHCLK\_LPTIM1\ \ \ \ \ \ \ \ \ \ \ (0x00000080U)}}
+\DoxyCodeLine{00297\ \textcolor{preprocessor}{\#if\ defined(LCD)}}
+\DoxyCodeLine{00298\ \textcolor{preprocessor}{\#define\ RCC\_PERIPHCLK\_LCD\ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000800U)}}
+\DoxyCodeLine{00299\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ LCD\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00300\ \textcolor{preprocessor}{\#if\ defined(RCC\_CCIPR\_I2C3SEL)}}
+\DoxyCodeLine{00301\ \textcolor{preprocessor}{\#define\ RCC\_PERIPHCLK\_I2C3\ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000100U)}}
+\DoxyCodeLine{00302\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_I2C3SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00303\ }
+\DoxyCodeLine{00307\ }
+\DoxyCodeLine{00308\ \textcolor{preprocessor}{\#if\ defined\ (RCC\_CCIPR\_USART1SEL)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00312\ \textcolor{preprocessor}{\#define\ RCC\_USART1CLKSOURCE\_PCLK2\ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00313\ \textcolor{preprocessor}{\#define\ RCC\_USART1CLKSOURCE\_SYSCLK\ \ \ \ \ \ \ RCC\_CCIPR\_USART1SEL\_0}}
+\DoxyCodeLine{00314\ \textcolor{preprocessor}{\#define\ RCC\_USART1CLKSOURCE\_HSI\ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_USART1SEL\_1}}
+\DoxyCodeLine{00315\ \textcolor{preprocessor}{\#define\ RCC\_USART1CLKSOURCE\_LSE\ \ \ \ \ \ \ \ \ \ (RCC\_CCIPR\_USART1SEL\_0\ |\ RCC\_CCIPR\_USART1SEL\_1)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00319\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_USART1SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00320\ }
+\DoxyCodeLine{00324\ \textcolor{preprocessor}{\#define\ RCC\_USART2CLKSOURCE\_PCLK1\ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00325\ \textcolor{preprocessor}{\#define\ RCC\_USART2CLKSOURCE\_SYSCLK\ \ \ \ \ \ \ RCC\_CCIPR\_USART2SEL\_0}}
+\DoxyCodeLine{00326\ \textcolor{preprocessor}{\#define\ RCC\_USART2CLKSOURCE\_HSI\ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_USART2SEL\_1}}
+\DoxyCodeLine{00327\ \textcolor{preprocessor}{\#define\ RCC\_USART2CLKSOURCE\_LSE\ \ \ \ \ \ \ \ \ \ (RCC\_CCIPR\_USART2SEL\_0\ |\ RCC\_CCIPR\_USART2SEL\_1)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00331\ }
+\DoxyCodeLine{00335\ \textcolor{preprocessor}{\#define\ RCC\_LPUART1CLKSOURCE\_PCLK1\ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00336\ \textcolor{preprocessor}{\#define\ RCC\_LPUART1CLKSOURCE\_SYSCLK\ \ \ \ \ \ \ RCC\_CCIPR\_LPUART1SEL\_0}}
+\DoxyCodeLine{00337\ \textcolor{preprocessor}{\#define\ RCC\_LPUART1CLKSOURCE\_HSI\ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_LPUART1SEL\_1}}
+\DoxyCodeLine{00338\ \textcolor{preprocessor}{\#define\ RCC\_LPUART1CLKSOURCE\_LSE\ \ \ \ \ \ \ \ \ \ (RCC\_CCIPR\_LPUART1SEL\_0\ |\ RCC\_CCIPR\_LPUART1SEL\_1)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00342\ }
+\DoxyCodeLine{00346\ \textcolor{preprocessor}{\#define\ RCC\_I2C1CLKSOURCE\_PCLK1\ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00347\ \textcolor{preprocessor}{\#define\ RCC\_I2C1CLKSOURCE\_SYSCLK\ \ \ \ \ \ \ \ \ RCC\_CCIPR\_I2C1SEL\_0}}
+\DoxyCodeLine{00348\ \textcolor{preprocessor}{\#define\ RCC\_I2C1CLKSOURCE\_HSI\ \ \ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_I2C1SEL\_1}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00352\ }
+\DoxyCodeLine{00353\ \textcolor{preprocessor}{\#if\ defined(RCC\_CCIPR\_I2C3SEL)}}
+\DoxyCodeLine{00354\ }
+\DoxyCodeLine{00358\ \textcolor{preprocessor}{\#define\ RCC\_I2C3CLKSOURCE\_PCLK1\ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00359\ \textcolor{preprocessor}{\#define\ RCC\_I2C3CLKSOURCE\_SYSCLK\ \ \ \ \ \ \ \ \ RCC\_CCIPR\_I2C3SEL\_0}}
+\DoxyCodeLine{00360\ \textcolor{preprocessor}{\#define\ RCC\_I2C3CLKSOURCE\_HSI\ \ \ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_I2C3SEL\_1}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00364\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_I2C3SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00365\ }
+\DoxyCodeLine{00369\ \textcolor{preprocessor}{\#define\ RCC\_TIMPRES\_DESACTIVATED\ \ \ \ \ \ \ \ ((uint8\_t)0x00)}}
+\DoxyCodeLine{00370\ \textcolor{preprocessor}{\#define\ RCC\_TIMPRES\_ACTIVATED\ \ \ \ \ \ \ \ \ \ \ ((uint8\_t)0x01)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00374\ }
+\DoxyCodeLine{00375\ \textcolor{preprocessor}{\#if\ defined(USB)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00379\ \textcolor{preprocessor}{\#define\ RCC\_USBCLKSOURCE\_HSI48\ \ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_HSI48SEL}}
+\DoxyCodeLine{00380\ \textcolor{preprocessor}{\#define\ RCC\_USBCLKSOURCE\_PLL\ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00384\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USB\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00385\ }
+\DoxyCodeLine{00386\ \textcolor{preprocessor}{\#if\ defined(RNG)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00390\ \textcolor{preprocessor}{\#define\ RCC\_RNGCLKSOURCE\_HSI48\ \ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_HSI48SEL}}
+\DoxyCodeLine{00391\ \textcolor{preprocessor}{\#define\ RCC\_RNGCLKSOURCE\_PLLCLK\ \ \ \ \ \ \ \ \ \ (0x00000000U)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00395\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RNG\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00396\ }
+\DoxyCodeLine{00397\ \textcolor{preprocessor}{\#if\ defined(RCC\_CCIPR\_HSI48SEL)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00401\ \textcolor{preprocessor}{\#define\ RCC\_FLAG\_HSI48\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SYSCFG\_CFGR3\_VREFINT\_RDYF}}
+\DoxyCodeLine{00402\ }
+\DoxyCodeLine{00403\ \textcolor{preprocessor}{\#define\ RCC\_HSI48M\_PLL\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00404\ \textcolor{preprocessor}{\#define\ RCC\_HSI48M\_HSI48\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_HSI48SEL}}
+\DoxyCodeLine{00405\ }
+\DoxyCodeLine{00409\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_HSI48SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00410\ }
+\DoxyCodeLine{00414\ \textcolor{preprocessor}{\#define\ RCC\_LPTIM1CLKSOURCE\_PCLK1\ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00415\ \textcolor{preprocessor}{\#define\ RCC\_LPTIM1CLKSOURCE\_LSI\ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_LPTIM1SEL\_0}}
+\DoxyCodeLine{00416\ \textcolor{preprocessor}{\#define\ RCC\_LPTIM1CLKSOURCE\_HSI\ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_LPTIM1SEL\_1}}
+\DoxyCodeLine{00417\ \textcolor{preprocessor}{\#define\ RCC\_LPTIM1CLKSOURCE\_LSE\ \ \ \ \ \ \ \ \ \ RCC\_CCIPR\_LPTIM1SEL}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00421\ }
+\DoxyCodeLine{00425\ }
+\DoxyCodeLine{00426\ \textcolor{preprocessor}{\#define\ RCC\_STOP\_WAKEUPCLOCK\_MSI\ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00427\ \textcolor{preprocessor}{\#define\ RCC\_STOP\_WAKEUPCLOCK\_HSI\ \ \ \ \ \ \ \ \ RCC\_CFGR\_STOPWUCK}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00431\ }
+\DoxyCodeLine{00435\ }
+\DoxyCodeLine{00436\ \textcolor{preprocessor}{\#define\ RCC\_LSEDRIVE\_LOW\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00437\ \textcolor{preprocessor}{\#define\ RCC\_LSEDRIVE\_MEDIUMLOW\ \ \ \ \ \ \ \ \ \ \ RCC\_CSR\_LSEDRV\_0}}
+\DoxyCodeLine{00438\ \textcolor{preprocessor}{\#define\ RCC\_LSEDRIVE\_MEDIUMHIGH\ \ \ \ \ \ \ \ \ \ RCC\_CSR\_LSEDRV\_1}}
+\DoxyCodeLine{00439\ \textcolor{preprocessor}{\#define\ RCC\_LSEDRIVE\_HIGH\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ RCC\_CSR\_LSEDRV}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00443\ }
+\DoxyCodeLine{00444\ \textcolor{preprocessor}{\#if\ defined(CRS)}}
+\DoxyCodeLine{00445\ }
+\DoxyCodeLine{00449\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_NONE\ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00450\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_TIMEOUT\ \ \ (0x00000001U)}}
+\DoxyCodeLine{00451\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNCOK\ \ \ \ (0x00000002U)}}
+\DoxyCodeLine{00452\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNCWARN\ \ (0x00000004U)}}
+\DoxyCodeLine{00453\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNCERR\ \ \ (0x00000008U)}}
+\DoxyCodeLine{00454\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNCMISS\ \ (0x00000010U)}}
+\DoxyCodeLine{00455\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_TRIMOVF\ \ \ (0x00000020U)}}
+\DoxyCodeLine{00456\ }
+\DoxyCodeLine{00460\ }
+\DoxyCodeLine{00464\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_SOURCE\_GPIO\ \ \ \ \ \ \ (0x00000000U)\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00465\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_SOURCE\_LSE\ \ \ \ \ \ \ \ CRS\_CFGR\_SYNCSRC\_0\ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00466\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_SOURCE\_USB\ \ \ \ \ \ \ \ CRS\_CFGR\_SYNCSRC\_1\ \ \ \ \ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00470\ }
+\DoxyCodeLine{00474\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_DIV1\ \ \ \ \ \ \ \ (0x00000000U)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00475\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_DIV2\ \ \ \ \ \ \ \ CRS\_CFGR\_SYNCDIV\_0\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00476\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_DIV4\ \ \ \ \ \ \ \ CRS\_CFGR\_SYNCDIV\_1\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00477\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_DIV8\ \ \ \ \ \ \ \ (CRS\_CFGR\_SYNCDIV\_1\ |\ CRS\_CFGR\_SYNCDIV\_0)\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00478\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_DIV16\ \ \ \ \ \ \ CRS\_CFGR\_SYNCDIV\_2\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00479\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_DIV32\ \ \ \ \ \ \ (CRS\_CFGR\_SYNCDIV\_2\ |\ CRS\_CFGR\_SYNCDIV\_0)\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00480\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_DIV64\ \ \ \ \ \ \ (CRS\_CFGR\_SYNCDIV\_2\ |\ CRS\_CFGR\_SYNCDIV\_1)\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00481\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_DIV128\ \ \ \ \ \ CRS\_CFGR\_SYNCDIV\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00485\ }
+\DoxyCodeLine{00489\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_POLARITY\_RISING\ \ \ (0x00000000U)\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00490\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_SYNC\_POLARITY\_FALLING\ \ CRS\_CFGR\_SYNCPOL\ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00494\ }
+\DoxyCodeLine{00498\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_RELOADVALUE\_DEFAULT\ \ \ \ (0x0000BB7FU)\ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00503\ }
+\DoxyCodeLine{00507\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_ERRORLIMIT\_DEFAULT\ \ \ \ \ (0x00000022U)\ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00511\ }
+\DoxyCodeLine{00515\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_HSI48CALIBRATION\_DEFAULT\ (0x00000020U)\ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00521\ }
+\DoxyCodeLine{00525\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_FREQERRORDIR\_UP\ \ \ \ \ \ \ \ (0x00000000U)\ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00526\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_FREQERRORDIR\_DOWN\ \ \ \ \ \ CRS\_ISR\_FEDIR\ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00530\ }
+\DoxyCodeLine{00534\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_IT\_SYNCOK\ \ \ \ \ \ \ \ \ \ \ \ \ \ CRS\_CR\_SYNCOKIE\ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00535\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_IT\_SYNCWARN\ \ \ \ \ \ \ \ \ \ \ \ CRS\_CR\_SYNCWARNIE\ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00536\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_IT\_ERR\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CRS\_CR\_ERRIE\ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00537\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_IT\_ESYNC\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CRS\_CR\_ESYNCIE\ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00538\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_IT\_SYNCERR\ \ \ \ \ \ \ \ \ \ \ \ \ CRS\_CR\_ERRIE\ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00539\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_IT\_SYNCMISS\ \ \ \ \ \ \ \ \ \ \ \ CRS\_CR\_ERRIE\ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00540\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_IT\_TRIMOVF\ \ \ \ \ \ \ \ \ \ \ \ \ CRS\_CR\_ERRIE\ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00541\ }
+\DoxyCodeLine{00545\ }
+\DoxyCodeLine{00549\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_FLAG\_SYNCOK\ \ \ \ \ \ \ \ \ \ \ \ CRS\_ISR\_SYNCOKF\ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00550\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_FLAG\_SYNCWARN\ \ \ \ \ \ \ \ \ \ CRS\_ISR\_SYNCWARNF\ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00551\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_FLAG\_ERR\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CRS\_ISR\_ERRF\ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00552\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_FLAG\_ESYNC\ \ \ \ \ \ \ \ \ \ \ \ \ CRS\_ISR\_ESYNCF\ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00553\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_FLAG\_SYNCERR\ \ \ \ \ \ \ \ \ \ \ CRS\_ISR\_SYNCERR\ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00554\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_FLAG\_SYNCMISS\ \ \ \ \ \ \ \ \ \ CRS\_ISR\_SYNCMISS\ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00555\ \textcolor{preprocessor}{\#define\ RCC\_CRS\_FLAG\_TRIMOVF\ \ \ \ \ \ \ \ \ \ \ CRS\_ISR\_TRIMOVF\ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00556\ }
+\DoxyCodeLine{00560\ }
+\DoxyCodeLine{00561\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ CRS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00562\ }
+\DoxyCodeLine{00566\ }
+\DoxyCodeLine{00567\ \textcolor{comment}{/*\ Exported\ macro\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00571\ }
+\DoxyCodeLine{00579\ }
+\DoxyCodeLine{00580\ \textcolor{preprocessor}{\#if\ defined(STM32L062xx)\ ||\ defined(STM32L063xx)\ ||\ defined(STM32L081xx)\ ||\ defined(STM32L082xx)\ ||\ defined(STM32L083xx)\ ||\ defined(STM32L041xx)\ ||\ defined(STM32L021xx)}}
+\DoxyCodeLine{00581\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_AES\_CLK\_ENABLE()\ \ \ do\ \{\ \(\backslash\)}}
+\DoxyCodeLine{00582\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_\_IO\ uint32\_t\ tmpreg;\ \(\backslash\)}}
+\DoxyCodeLine{00583\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_CRYPEN);\(\backslash\)}}
+\DoxyCodeLine{00584\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{comment}{/*\ Delay\ after\ an\ RCC\ peripheral\ clock\ enabling\ */}\textcolor{preprocessor}{\ \(\backslash\)}}
+\DoxyCodeLine{00585\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ tmpreg\ =\ READ\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_CRYPEN);\(\backslash\)}}
+\DoxyCodeLine{00586\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ UNUSED(tmpreg);\ \(\backslash\)}}
+\DoxyCodeLine{00587\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while(0)}}
+\DoxyCodeLine{00588\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_AES\_CLK\_DISABLE()\ \ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>AHBENR,\ (RCC\_AHBENR\_CRYPEN))}}
+\DoxyCodeLine{00589\ }
+\DoxyCodeLine{00590\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_AES\_IS\_CLK\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_CRYPEN)\ !=\ 0U)}}
+\DoxyCodeLine{00591\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_AES\_IS\_CLK\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_CRYPEN)\ ==\ 0U)}}
+\DoxyCodeLine{00592\ }
+\DoxyCodeLine{00593\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L062xx\ ||\ STM32L063xx\ ||\ STM32L072xx\ \ ||\ STM32L073xx\ ||\ STM32L081xx\ ||\ STM32L082xx\ \ ||\ STM32L083xx\ ||\ STM32L041xx\ ||\ STM32L021xx\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00594\ }
+\DoxyCodeLine{00595\ \textcolor{preprocessor}{\#if\ !defined(STM32L010xB)\ \&\&\ !defined(STM32L010x8)\ \&\&\ !defined(STM32L010x6)\ \&\&\ !defined(STM32L010x4)\ \&\&\ !defined(STM32L011xx)\ \&\&\ !defined(STM32L021xx)\ \&\&\ !defined(STM32L031xx)\ \&\&\ !defined(STM32L041xx)\ \&\&\ !defined(STM32L051xx)\ \&\&\ !defined(STM32L071xx)\ \&\&\ !defined(STM32L081xx)}}
+\DoxyCodeLine{00596\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TSC\_CLK\_ENABLE()\ \ \ do\ \{\ \(\backslash\)}}
+\DoxyCodeLine{00597\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_\_IO\ uint32\_t\ tmpreg;\ \(\backslash\)}}
+\DoxyCodeLine{00598\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_TSCEN);\(\backslash\)}}
+\DoxyCodeLine{00599\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{comment}{/*\ Delay\ after\ an\ RCC\ peripheral\ clock\ enabling\ */}\textcolor{preprocessor}{\ \(\backslash\)}}
+\DoxyCodeLine{00600\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ tmpreg\ =\ READ\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_TSCEN);\(\backslash\)}}
+\DoxyCodeLine{00601\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ UNUSED(tmpreg);\ \(\backslash\)}}
+\DoxyCodeLine{00602\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while(0)}}
+\DoxyCodeLine{00603\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TSC\_CLK\_DISABLE()\ \ \ \ \ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>AHBENR,\ (RCC\_AHBENR\_TSCEN))}}
+\DoxyCodeLine{00604\ }
+\DoxyCodeLine{00605\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TSC\_IS\_CLK\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_TSCEN)\ !=\ 0U)}}
+\DoxyCodeLine{00606\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TSC\_IS\_CLK\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_TSCEN)\ ==\ 0U)}}
+\DoxyCodeLine{00607\ }
+\DoxyCodeLine{00608\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_CLK\_ENABLE()\ \ \ do\ \{\ \(\backslash\)}}
+\DoxyCodeLine{00609\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_\_IO\ uint32\_t\ tmpreg;\ \(\backslash\)}}
+\DoxyCodeLine{00610\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_RNGEN);\(\backslash\)}}
+\DoxyCodeLine{00611\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{comment}{/*\ Delay\ after\ an\ RCC\ peripheral\ clock\ enabling\ */}\textcolor{preprocessor}{\ \(\backslash\)}}
+\DoxyCodeLine{00612\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ tmpreg\ =\ READ\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_RNGEN);\(\backslash\)}}
+\DoxyCodeLine{00613\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ UNUSED(tmpreg);\ \(\backslash\)}}
+\DoxyCodeLine{00614\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while(0)}}
+\DoxyCodeLine{00615\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_CLK\_DISABLE()\ \ \ \ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>AHBENR,\ (RCC\_AHBENR\_RNGEN))}}
+\DoxyCodeLine{00616\ }
+\DoxyCodeLine{00617\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_IS\_CLK\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_RNGEN)\ !=\ 0U)}}
+\DoxyCodeLine{00618\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_IS\_CLK\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>AHBENR,\ RCC\_AHBENR\_RNGEN)\ ==\ 0U)}}
+\DoxyCodeLine{00619\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !(STM32L010xB)\ \&\&\ !(STM32L010x8)\ \&\&\ !(STM32L010x6)\ \&\&\ !(STM32L010x4)\ \&\&\ !(STM32L011xx)\ \&\&\ !(STM32L021xx)\ \&\&\ !(STM32L031xx\ )\ \&\&\ !(STM32L041xx\ )\ \&\&\ !(STM32L051xx\ )\ \&\&\ !(STM32L071xx\ )\ \&\&\ !(STM32L081xx\ )\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00620\ }
+\DoxyCodeLine{00624\ }
+\DoxyCodeLine{00632\ \textcolor{preprocessor}{\#if\ defined(GPIOE)}}
+\DoxyCodeLine{00633\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOE\_CLK\_ENABLE()\ \ \ do\ \{\ \(\backslash\)}}
+\DoxyCodeLine{00634\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_\_IO\ uint32\_t\ tmpreg;\ \(\backslash\)}}
+\DoxyCodeLine{00635\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>IOPENR,\ RCC\_IOPENR\_GPIOEEN);\(\backslash\)}}
+\DoxyCodeLine{00636\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{comment}{/*\ Delay\ after\ an\ RCC\ peripheral\ clock\ enabling\ */}\textcolor{preprocessor}{\ \(\backslash\)}}
+\DoxyCodeLine{00637\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ tmpreg\ =\ READ\_BIT(RCC-\/>IOPENR,\ RCC\_IOPENR\_GPIOEEN);\(\backslash\)}}
+\DoxyCodeLine{00638\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ UNUSED(tmpreg);\ \(\backslash\)}}
+\DoxyCodeLine{00639\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while(0)}}
+\DoxyCodeLine{00640\ }
+\DoxyCodeLine{00641\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOE\_CLK\_DISABLE()\ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>IOPENR,(RCC\_IOPENR\_GPIOEEN))}}
+\DoxyCodeLine{00642\ }
+\DoxyCodeLine{00643\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOE\_IS\_CLK\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>IOPENR,\ RCC\_IOPENR\_GPIOEEN)\ !=\ 0U)}}
+\DoxyCodeLine{00644\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOE\_IS\_CLK\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>IOPENR,\ RCC\_IOPENR\_GPIOEEN)\ ==\ 0U)}}
+\DoxyCodeLine{00645\ }
+\DoxyCodeLine{00646\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ GPIOE\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00647\ \textcolor{preprocessor}{\#if\ defined(GPIOD)}}
+\DoxyCodeLine{00648\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOD\_CLK\_ENABLE()\ \ \ do\ \{\ \(\backslash\)}}
+\DoxyCodeLine{00649\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_\_IO\ uint32\_t\ tmpreg;\ \(\backslash\)}}
+\DoxyCodeLine{00650\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>IOPENR,\ RCC\_IOPENR\_GPIODEN);\(\backslash\)}}
+\DoxyCodeLine{00651\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{comment}{/*\ Delay\ after\ an\ RCC\ peripheral\ clock\ enabling\ */}\textcolor{preprocessor}{\ \(\backslash\)}}
+\DoxyCodeLine{00652\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ tmpreg\ =\ READ\_BIT(RCC-\/>IOPENR,\ RCC\_IOPENR\_GPIODEN);\(\backslash\)}}
+\DoxyCodeLine{00653\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ UNUSED(tmpreg);\ \(\backslash\)}}
+\DoxyCodeLine{00654\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while(0)}}
+\DoxyCodeLine{00655\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOD\_CLK\_DISABLE()\ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>IOPENR,(RCC\_IOPENR\_GPIODEN))}}
+\DoxyCodeLine{00656\ }
+\DoxyCodeLine{00657\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOD\_IS\_CLK\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>IOPENR,\ RCC\_IOPENR\_GPIODEN)\ !=\ 0U)}}
+\DoxyCodeLine{00658\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOD\_IS\_CLK\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>IOPENR,\ RCC\_IOPENR\_GPIODEN)\ ==\ 0U)}}
+\DoxyCodeLine{00659\ }
+\DoxyCodeLine{00660\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{/*\ GPIOD\ */}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00664\ }
+\DoxyCodeLine{00672\ }
+\DoxyCodeLine{00673\ \textcolor{preprocessor}{\#if\ !defined(STM32L010xB)\ \&\&\ !defined(STM32L010x8)\ \&\&\ !defined(STM32L010x6)\ \&\&\ !defined(STM32L010x4)\ \&\&\ !defined(STM32L011xx)\ \&\&\ !defined(STM32L021xx)\ \&\&\ !defined(STM32L031xx)\ \&\&\ !defined(STM32L041xx)\ \&\&\ !defined(STM32L051xx)\ \&\&\ !defined(STM32L071xx)\ \&\&\ !defined(STM32L081xx)}}
+\DoxyCodeLine{00674\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_CLK\_ENABLE()\ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USBEN))}}
+\DoxyCodeLine{00675\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_CLK\_DISABLE()\ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USBEN))}}
+\DoxyCodeLine{00676\ }
+\DoxyCodeLine{00677\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_IS\_CLK\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USBEN)\ !=\ 0U)}}
+\DoxyCodeLine{00678\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_IS\_CLK\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USBEN)\ ==\ 0U)}}
+\DoxyCodeLine{00679\ }
+\DoxyCodeLine{00680\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_CLK\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_CRSEN))}}
+\DoxyCodeLine{00681\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,(RCC\_APB1ENR\_CRSEN))}}
+\DoxyCodeLine{00682\ }
+\DoxyCodeLine{00683\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_IS\_CLK\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_CRSEN)\ !=\ 0U)}}
+\DoxyCodeLine{00684\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_IS\_CLK\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_CRSEN)\ ==\ 0U)}}
+\DoxyCodeLine{00685\ }
+\DoxyCodeLine{00686\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !(STM32L010xB)\ \&\&\ !(STM32L010x8)\ \&\&\ !(STM32L010x6)\ \&\&\ !(STM32L010x4)\ \&\&\ !(STM32L011xx)\ \&\&\ !(STM32L021xx)\ \&\&\ !(STM32L031xx\ )\ \&\&\ !(STM32L041xx\ )\ \&\&\ !(STM32L051xx\ )\ \&\&\ !(STM32L071xx\ )\ \&\&\ !(STM32L081xx\ )\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00687\ }
+\DoxyCodeLine{00688\ }
+\DoxyCodeLine{00689\ \textcolor{preprocessor}{\#if\ defined(STM32L053xx)\ ||\ defined(STM32L063xx)\ ||\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)}}
+\DoxyCodeLine{00690\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_CLK\_ENABLE()\ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LCDEN))}}
+\DoxyCodeLine{00691\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_CLK\_DISABLE()\ \ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LCDEN))}}
+\DoxyCodeLine{00692\ }
+\DoxyCodeLine{00693\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_IS\_CLK\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LCDEN)\ !=\ 0U)}}
+\DoxyCodeLine{00694\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_IS\_CLK\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LCDEN)\ ==\ 0U)}}
+\DoxyCodeLine{00695\ }
+\DoxyCodeLine{00696\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L053xx\ ||\ STM32L063xx\ ||\ STM32L073xx\ \ ||\ STM32L083xx\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00697\ }
+\DoxyCodeLine{00698\ \textcolor{preprocessor}{\#if\ defined(STM32L053xx)\ ||\ defined(STM32L063xx)\ \(\backslash\)}}
+\DoxyCodeLine{00699\ \textcolor{preprocessor}{\ ||\ defined(STM32L052xx)\ ||\ defined(STM32L062xx)\ \(\backslash\)}}
+\DoxyCodeLine{00700\ \textcolor{preprocessor}{\ ||\ defined(STM32L051xx)}}
+\DoxyCodeLine{00701\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM2EN))}}
+\DoxyCodeLine{00702\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM6EN))}}
+\DoxyCodeLine{00703\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_SPI2EN))}}
+\DoxyCodeLine{00704\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USART2EN))}}
+\DoxyCodeLine{00705\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_ENABLE()\ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPUART1EN))}}
+\DoxyCodeLine{00706\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C1EN))}}
+\DoxyCodeLine{00707\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C2EN))}}
+\DoxyCodeLine{00708\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_CLK\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_DACEN))}}
+\DoxyCodeLine{00709\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPTIM1EN))}}
+\DoxyCodeLine{00710\ }
+\DoxyCodeLine{00711\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM2EN))}}
+\DoxyCodeLine{00712\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM6EN))}}
+\DoxyCodeLine{00713\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_SPI2EN))}}
+\DoxyCodeLine{00714\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USART2EN))}}
+\DoxyCodeLine{00715\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_DISABLE()\ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPUART1EN))}}
+\DoxyCodeLine{00716\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C1EN))}}
+\DoxyCodeLine{00717\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C2EN))}}
+\DoxyCodeLine{00718\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_CLK\_DISABLE()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_DACEN))}}
+\DoxyCodeLine{00719\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPTIM1EN))}}
+\DoxyCodeLine{00720\ }
+\DoxyCodeLine{00721\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM2EN)\ !=\ 0U)}}
+\DoxyCodeLine{00722\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_IS\_CLK\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM6EN)\ !=\ 0U)}}
+\DoxyCodeLine{00723\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_IS\_CLK\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_SPI2EN)\ !=\ 0U)}}
+\DoxyCodeLine{00724\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_ENABLED()\ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USART2EN)\ !=\ 0U)}}
+\DoxyCodeLine{00725\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPUART1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00726\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00727\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_IS\_CLK\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C2EN)\ !=\ 0U)}}
+\DoxyCodeLine{00728\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_IS\_CLK\_ENABLED()\ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_DACEN)\ !=\ 0U)}}
+\DoxyCodeLine{00729\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_ENABLED()\ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPTIM1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00730\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM2EN)\ ==\ 0U)}}
+\DoxyCodeLine{00731\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM6EN)\ ==\ 0U)}}
+\DoxyCodeLine{00732\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_SPI2EN)\ ==\ 0U)}}
+\DoxyCodeLine{00733\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USART2EN)\ ==\ 0U)}}
+\DoxyCodeLine{00734\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_DISABLED()\ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPUART1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00735\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00736\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C2EN)\ ==\ 0U)}}
+\DoxyCodeLine{00737\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_IS\_CLK\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_DACEN)\ ==\ 0U)}}
+\DoxyCodeLine{00738\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPTIM1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00739\ }
+\DoxyCodeLine{00740\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L053xx\ \ ||\ STM32L063xx\ \ ||\ \ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00741\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L052xx\ \ ||\ STM32L062xx\ \ ||\ \ */}}
+\DoxyCodeLine{00742\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L051xx\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00743\ }
+\DoxyCodeLine{00744\ \textcolor{preprocessor}{\#if\ defined(STM32L010xB)\ ||\ defined(STM32L010x8)\ ||\ defined(STM32L010x6)\ ||\ defined(STM32L010x4)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00745\ \textcolor{preprocessor}{\ \ \ \ defined(STM32L011xx)\ ||\ defined(STM32L021xx)\ ||\ defined(STM32L031xx)\ ||\ defined(STM32L041xx)}}
+\DoxyCodeLine{00746\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM2EN))}}
+\DoxyCodeLine{00747\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_ENABLE()\ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USART2EN))}}
+\DoxyCodeLine{00748\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPUART1EN))}}
+\DoxyCodeLine{00749\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C1EN))}}
+\DoxyCodeLine{00750\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_ENABLE()\ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPTIM1EN))}}
+\DoxyCodeLine{00751\ }
+\DoxyCodeLine{00752\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM2EN))}}
+\DoxyCodeLine{00753\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USART2EN))}}
+\DoxyCodeLine{00754\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_DISABLE()\ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPUART1EN))}}
+\DoxyCodeLine{00755\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C1EN))}}
+\DoxyCodeLine{00756\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPTIM1EN))}}
+\DoxyCodeLine{00757\ }
+\DoxyCodeLine{00758\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM2EN)\ !=\ 0U)}}
+\DoxyCodeLine{00759\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_ENABLED()\ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USART2EN)\ !=\ 0U)}}
+\DoxyCodeLine{00760\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPUART1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00761\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00762\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_ENABLED()\ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPTIM1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00763\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM2EN)\ ==\ 0U)}}
+\DoxyCodeLine{00764\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_DISABLED()\ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USART2EN)\ ==\ 0U)}}
+\DoxyCodeLine{00765\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPUART1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00766\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00767\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_DISABLED()\ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPTIM1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00768\ }
+\DoxyCodeLine{00769\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L010xB\ ||\ STM32L010x8\ ||\ STM32L010x6\ ||\ STM32L010x4\ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00770\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L011xx\ ||\ STM32L021xx\ ||\ STM32L031xx\ ||\ STM32L041xx\ \ \ */}}
+\DoxyCodeLine{00771\ }
+\DoxyCodeLine{00772\ }
+\DoxyCodeLine{00773\ \textcolor{preprocessor}{\#if\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)\ \(\backslash\)}}
+\DoxyCodeLine{00774\ \textcolor{preprocessor}{\ ||\ defined(STM32L072xx)\ ||\ defined(STM32L082xx)\ \(\backslash\)}}
+\DoxyCodeLine{00775\ \textcolor{preprocessor}{\ ||\ defined(STM32L071xx)\ ||\ defined(STM32L081xx)}}
+\DoxyCodeLine{00776\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM2EN))}}
+\DoxyCodeLine{00777\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM3\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM3EN))}}
+\DoxyCodeLine{00778\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM6EN))}}
+\DoxyCodeLine{00779\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM7\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM7EN))}}
+\DoxyCodeLine{00780\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_SPI2EN))}}
+\DoxyCodeLine{00781\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USART2EN))}}
+\DoxyCodeLine{00782\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART4\_CLK\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USART4EN))}}
+\DoxyCodeLine{00783\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART5\_CLK\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USART5EN))}}
+\DoxyCodeLine{00784\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_ENABLE()\ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPUART1EN))}}
+\DoxyCodeLine{00785\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C1EN))}}
+\DoxyCodeLine{00786\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C2EN))}}
+\DoxyCodeLine{00787\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C3EN))}}
+\DoxyCodeLine{00788\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_CLK\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_DACEN))}}
+\DoxyCodeLine{00789\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPTIM1EN))}}
+\DoxyCodeLine{00790\ }
+\DoxyCodeLine{00791\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM2EN))}}
+\DoxyCodeLine{00792\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM3\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM3EN))}}
+\DoxyCodeLine{00793\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM6EN))}}
+\DoxyCodeLine{00794\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM7\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_TIM7EN))}}
+\DoxyCodeLine{00795\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_SPI2EN))}}
+\DoxyCodeLine{00796\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USART2EN))}}
+\DoxyCodeLine{00797\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART4\_CLK\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USART4EN))}}
+\DoxyCodeLine{00798\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART5\_CLK\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_USART5EN))}}
+\DoxyCodeLine{00799\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_DISABLE()\ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPUART1EN))}}
+\DoxyCodeLine{00800\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C1EN))}}
+\DoxyCodeLine{00801\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C2EN))}}
+\DoxyCodeLine{00802\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_I2C3EN))}}
+\DoxyCodeLine{00803\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_CLK\_DISABLE()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_DACEN))}}
+\DoxyCodeLine{00804\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1ENR,\ (RCC\_APB1ENR\_LPTIM1EN))}}
+\DoxyCodeLine{00805\ }
+\DoxyCodeLine{00806\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM2EN)\ !=\ 0U)}}
+\DoxyCodeLine{00807\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM3\_IS\_CLK\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM3EN)\ !=\ 0U)}}
+\DoxyCodeLine{00808\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_IS\_CLK\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM6EN)\ !=\ 0U)}}
+\DoxyCodeLine{00809\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM7\_IS\_CLK\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM7EN)\ !=\ 0U)}}
+\DoxyCodeLine{00810\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_IS\_CLK\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_SPI2EN)\ !=\ 0U)}}
+\DoxyCodeLine{00811\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USART2EN)\ !=\ 0U)}}
+\DoxyCodeLine{00812\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART4\_IS\_CLK\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USART4EN)\ !=\ 0U)}}
+\DoxyCodeLine{00813\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART5\_IS\_CLK\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USART5EN)\ !=\ 0U)}}
+\DoxyCodeLine{00814\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_ENABLED()\ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPUART1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00815\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00816\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_IS\_CLK\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C2EN)\ !=\ 0U)}}
+\DoxyCodeLine{00817\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_IS\_CLK\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C3EN)\ !=\ 0U)}}
+\DoxyCodeLine{00818\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_IS\_CLK\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_DACEN)\ !=\ 0U)}}
+\DoxyCodeLine{00819\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPTIM1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00820\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM2EN)\ ==\ 0U)}}
+\DoxyCodeLine{00821\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM3\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM3EN)\ ==\ 0U)}}
+\DoxyCodeLine{00822\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM6EN)\ ==\ 0U)}}
+\DoxyCodeLine{00823\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM7\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_TIM7EN)\ ==\ 0U)}}
+\DoxyCodeLine{00824\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_SPI2EN)\ ==\ 0U)}}
+\DoxyCodeLine{00825\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USART2EN)\ ==\ 0U)}}
+\DoxyCodeLine{00826\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART4\_IS\_CLK\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USART4EN)\ ==\ 0U)}}
+\DoxyCodeLine{00827\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART5\_IS\_CLK\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_USART5EN)\ ==\ 0U)}}
+\DoxyCodeLine{00828\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_DISABLED()\ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPUART1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00829\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00830\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C2EN)\ ==\ 0U)}}
+\DoxyCodeLine{00831\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_I2C3EN)\ ==\ 0U)}}
+\DoxyCodeLine{00832\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_IS\_CLK\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_DACEN)\ ==\ 0U)}}
+\DoxyCodeLine{00833\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1ENR,\ RCC\_APB1ENR\_LPTIM1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00834\ }
+\DoxyCodeLine{00835\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L071xx\ \ ||\ \ STM32L081xx\ \ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00836\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L072xx\ \ ||\ \ STM32L082xx\ \ ||\ */}}
+\DoxyCodeLine{00837\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L073xx\ \ ||\ \ STM32L083xx\ \ \ \ \ */}}
+\DoxyCodeLine{00838\ }
+\DoxyCodeLine{00842\ }
+\DoxyCodeLine{00843\ \textcolor{preprocessor}{\#if\ defined(STM32L053xx)\ ||\ defined(STM32L063xx)\ ||\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)\ \(\backslash\)}}
+\DoxyCodeLine{00844\ \textcolor{preprocessor}{\ ||\ defined(STM32L052xx)\ ||\ defined(STM32L062xx)\ ||\ defined(STM32L072xx)\ ||\ defined(STM32L082xx)\ \(\backslash\)}}
+\DoxyCodeLine{00845\ \textcolor{preprocessor}{\ ||\ defined(STM32L051xx)\ ||\ defined(STM32L071xx)\ ||\ defined(STM32L081xx)\ ||\ defined(STM32L031xx)\ \(\backslash\)}}
+\DoxyCodeLine{00846\ \textcolor{preprocessor}{\ ||\ defined(STM32L041xx)\ ||\ defined(STM32L011xx)\ ||\ defined(STM32L021xx)\ ||\ defined(STM32L010xB)\ \(\backslash\)}}
+\DoxyCodeLine{00847\ \textcolor{preprocessor}{\ ||\ defined(STM32L010x8)\ ||\ defined(STM32L010x6)\ ||\ defined(STM32L010x4)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00855\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB2ENR,\ (RCC\_APB2ENR\_TIM21EN))}}
+\DoxyCodeLine{00856\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)}}
+\DoxyCodeLine{00857\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_CLK\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB2ENR,\ (RCC\_APB2ENR\_TIM22EN))}}
+\DoxyCodeLine{00858\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00859\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_CLK\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB2ENR,\ (RCC\_APB2ENR\_ADC1EN))}}
+\DoxyCodeLine{00860\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_CLK\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB2ENR,\ (RCC\_APB2ENR\_SPI1EN))}}
+\DoxyCodeLine{00861\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_CLK\_ENABLE()\ \ \ SET\_BIT(RCC-\/>APB2ENR,\ (RCC\_APB2ENR\_USART1EN))}}
+\DoxyCodeLine{00862\ }
+\DoxyCodeLine{00863\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_TIM21EN))}}
+\DoxyCodeLine{00864\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)}}
+\DoxyCodeLine{00865\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_CLK\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_TIM22EN))}}
+\DoxyCodeLine{00866\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00867\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_CLK\_DISABLE()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_ADC1EN))}}
+\DoxyCodeLine{00868\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_CLK\_DISABLE()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_SPI1EN))}}
+\DoxyCodeLine{00869\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_CLK\_DISABLE()\ \ \ CLEAR\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_USART1EN))}}
+\DoxyCodeLine{00870\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L010xB)\ \&\&\ !defined(STM32L011xx)\ \&\&\ !defined(STM32L021xx)\ \&\&\ !defined(STM32L031xx)\ \&\&\ !defined(STM32L041xx)}}
+\DoxyCodeLine{00871\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_FIREWALL\_CLK\_ENABLE()\ \ SET\_BIT(RCC-\/>APB2ENR,\ (RCC\_APB2ENR\_MIFIEN))}}
+\DoxyCodeLine{00872\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_FIREWALL\_CLK\_DISABLE()\ CLEAR\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_MIFIEN))}}
+\DoxyCodeLine{00873\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !(STM32L010x4)\ \&\&\ !(STM32L010x6)\ \&\&\ !(STM32L010x8)\ \&\&\ !(STM32L010xB)\ \&\&\ !(STM32L011xx)\ \&\&\ !(STM32L021xx)\ \&\&\ !STM32L031xx\ \&\&\ !STM32L041xx\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00874\ }
+\DoxyCodeLine{00875\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_IS\_CLK\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB2ENR,\ RCC\_APB2ENR\_TIM21EN)\ !=\ 0U)}}
+\DoxyCodeLine{00876\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)}}
+\DoxyCodeLine{00877\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_IS\_CLK\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB2ENR,\ RCC\_APB2ENR\_TIM22EN)\ !=\ 0U)}}
+\DoxyCodeLine{00878\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00879\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_IS\_CLK\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB2ENR,\ RCC\_APB2ENR\_ADC1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00880\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_IS\_CLK\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB2ENR,\ RCC\_APB2ENR\_SPI1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00881\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_IS\_CLK\_ENABLED()\ \ \ (READ\_BIT(RCC-\/>APB2ENR,\ RCC\_APB2ENR\_USART1EN)\ !=\ 0U)}}
+\DoxyCodeLine{00882\ }
+\DoxyCodeLine{00883\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_TIM21EN)\ ==\ 0U)}}
+\DoxyCodeLine{00884\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)}}
+\DoxyCodeLine{00885\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_IS\_CLK\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_TIM22EN)\ ==\ 0U)}}
+\DoxyCodeLine{00886\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00887\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_IS\_CLK\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_ADC1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00888\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_IS\_CLK\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_SPI1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00889\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_IS\_CLK\_DISABLED()\ \ \ (READ\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_USART1EN)\ ==\ 0U)}}
+\DoxyCodeLine{00890\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L010xB)\ \&\&\ !defined(STM32L011xx)\ \&\&\ !defined(STM32L021xx)\ \&\&\ !defined(STM32L031xx)\ \&\&\ !defined(STM32L041xx)}}
+\DoxyCodeLine{00891\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_FIREWALL\_IS\_CLK\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB2ENR,\ RCC\_APB2ENR\_MIFIEN)\ !=\ 0U)}}
+\DoxyCodeLine{00892\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_FIREWALL\_IS\_CLK\_DISABLED()\ (READ\_BIT(RCC-\/>APB2ENR,\ \ (RCC\_APB2ENR\_MIFIEN)\ ==\ 0U)}}
+\DoxyCodeLine{00893\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !(STM32L010x4)\ \&\&\ !(STM32L010x6)\ \&\&\ !(STM32L010x8)\ \&\&\ !(STM32L010xB)\ \&\&\ !(STM32L011xx)\ \&\&\ !(STM32L021xx)\ \&\&\ !STM32L031xx\ \&\&\ !STM32L041xx\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00894\ }
+\DoxyCodeLine{00895\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L053xx\ \ ||\ STM32L063xx\ \ ||\ STM32L073xx\ \ ||\ \ STM32L083xx\ \ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00896\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L052xx\ \ ||\ STM32L062xx\ \ ||\ STM32L072xx\ \ ||\ \ STM32L082xx\ \ ||\ */}}
+\DoxyCodeLine{00897\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L051xx\ \ ||\ STM32L071xx\ \ ||\ STM32L081xx\ \ ||\ \ STM32L031xx\ \ ||\ */}}
+\DoxyCodeLine{00898\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L041xx\ \ ||\ STM32L011xx\ \ ||\ STM32L021xx\ \ ||\ STM32L010xB\ \ \ ||\ */}}
+\DoxyCodeLine{00899\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L010x8\ \ ||\ STM32L010x6\ \ ||\ STM32L010x4\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00903\ }
+\DoxyCodeLine{00908\ \textcolor{preprocessor}{\#if\ defined(STM32L062xx)\ ||\ defined(STM32L063xx)\ ||\ defined(STM32L081xx)\ ||\ defined(STM32L082xx)\ ||\ defined(STM32L083xx)\ ||\ defined(STM32L041xx)\ ||\ defined(STM32L021xx)}}
+\DoxyCodeLine{00909\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_AES\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>AHBRSTR,\ (RCC\_AHBRSTR\_CRYPRST))}}
+\DoxyCodeLine{00910\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_AES\_RELEASE\_RESET()\ \ \ CLEAR\_BIT(RCC-\/>AHBRSTR,\ (RCC\_AHBRSTR\_CRYPRST))}}
+\DoxyCodeLine{00911\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L062xx\ ||\ STM32L063xx\ ||\ STM32L072xx\ ||\ STM32L073xx\ ||\ STM32L081xx\ ||\ STM32L082xx\ \ ||\ STM32L083xx\ ||\ STM32L041xx\ ||\ STM32L021xx*/}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00912\ }
+\DoxyCodeLine{00913\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L010xB)\ \&\&\ !defined(STM32L011xx)\ \&\&\ !defined(STM32L021xx)\ \&\&\ !defined(STM32L031xx)\ \&\&\ !defined(STM32L041xx)\ \&\&\ !defined(STM32L051xx)\ \&\&\ !defined(STM32L071xx)\ \&\&\ !defined(STM32L081xx)}}
+\DoxyCodeLine{00914\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TSC\_FORCE\_RESET()\ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>AHBRSTR,\ (RCC\_AHBRSTR\_TSCRST))}}
+\DoxyCodeLine{00915\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TSC\_RELEASE\_RESET()\ \ \ \ \ \ CLEAR\_BIT(RCC-\/>AHBRSTR,\ (RCC\_AHBRSTR\_TSCRST))}}
+\DoxyCodeLine{00916\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_FORCE\_RESET()\ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>AHBRSTR,\ (RCC\_AHBRSTR\_RNGRST))}}
+\DoxyCodeLine{00917\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_RELEASE\_RESET()\ \ \ \ \ \ CLEAR\_BIT(RCC-\/>AHBRSTR,\ (RCC\_AHBRSTR\_RNGRST))}}
+\DoxyCodeLine{00918\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !(STM32L010x4)\ \&\&\ !(STM32L010x6)\ \&\&\ !(STM32L010x8)\ \&\&\ !(STM32L010xB)\ \&\&\ !(STM32L011xx)\ \&\&\ !(STM32L021xx)\ \&\&\ !(STM32L031xx\ )\ \&\&\ !(STM32L041xx\ )\ \&\&\ !(STM32L051xx\ )\ \&\&\ !(STM32L071xx\ )\ \&\&\ !(STM32L081xx\ )\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00919\ }
+\DoxyCodeLine{00923\ }
+\DoxyCodeLine{00928\ \textcolor{preprocessor}{\#if\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)\ \(\backslash\)}}
+\DoxyCodeLine{00929\ \textcolor{preprocessor}{\ ||\ defined(STM32L072xx)\ ||\ defined(STM32L082xx)\ \(\backslash\)}}
+\DoxyCodeLine{00930\ \textcolor{preprocessor}{\ ||\ defined(STM32L071xx)\ ||\ defined(STM32L081xx)\ \(\backslash\)}}
+\DoxyCodeLine{00931\ \textcolor{preprocessor}{\ ||\ defined(STM32L010xB)}}
+\DoxyCodeLine{00932\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOE\_FORCE\_RESET()\ \ \ SET\_BIT(RCC-\/>IOPRSTR,\ (RCC\_IOPRSTR\_GPIOERST))}}
+\DoxyCodeLine{00933\ }
+\DoxyCodeLine{00934\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOE\_RELEASE\_RESET()\ CLEAR\_BIT(RCC-\/>IOPRSTR,(RCC\_IOPRSTR\_GPIOERST))}}
+\DoxyCodeLine{00935\ }
+\DoxyCodeLine{00936\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L071xx\ \ ||\ \ STM32L081xx\ \ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00937\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L072xx\ \ ||\ \ STM32L082xx\ \ ||\ */}}
+\DoxyCodeLine{00938\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L073xx\ \ ||\ \ STM32L083xx\ \ ||\ */}}
+\DoxyCodeLine{00939\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L010xB\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00940\ \textcolor{preprocessor}{\#if\ !defined(STM32L010x4)\ \&\&\ !defined(STM32L010x6)\ \&\&\ !defined(STM32L011xx)\ \&\&\ !defined(STM32L021xx)\ \&\&\ !defined(STM32L031xx)\ \&\&\ !defined(STM32L041xx)}}
+\DoxyCodeLine{00941\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOD\_FORCE\_RESET()\ \ \ SET\_BIT(RCC-\/>IOPRSTR,\ (RCC\_IOPRSTR\_GPIODRST))}}
+\DoxyCodeLine{00942\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOD\_RELEASE\_RESET()\ CLEAR\_BIT(RCC-\/>IOPRSTR,(RCC\_IOPRSTR\_GPIODRST))}}
+\DoxyCodeLine{00943\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{/*\ !(STM32L010x4)\ \&\&\ !(STM32L010x6)\ \&\&\ !(STM32L011xx)\ \&\&\ !(STM32L021xx)\ \&\&\ !(STM32L031xx\ )\ \&\&\ !(STM32L041xx\ )\ */}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00947\ }
+\DoxyCodeLine{00952\ }
+\DoxyCodeLine{00953\ \textcolor{preprocessor}{\#if\ defined(STM32L053xx)\ ||\ defined(STM32L063xx)\ \(\backslash\)}}
+\DoxyCodeLine{00954\ \textcolor{preprocessor}{\ ||\ defined(STM32L052xx)\ ||\ defined(STM32L062xx)\ \(\backslash\)}}
+\DoxyCodeLine{00955\ \textcolor{preprocessor}{\ ||\ defined(STM32L051xx)}}
+\DoxyCodeLine{00956\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM2RST))}}
+\DoxyCodeLine{00957\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM6RST))}}
+\DoxyCodeLine{00958\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_FORCE\_RESET()\ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPTIM1RST))}}
+\DoxyCodeLine{00959\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C1RST))}}
+\DoxyCodeLine{00960\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C2RST))}}
+\DoxyCodeLine{00961\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_FORCE\_RESET()\ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USART2RST))}}
+\DoxyCodeLine{00962\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_FORCE\_RESET()\ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPUART1RST))}}
+\DoxyCodeLine{00963\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_SPI2RST))}}
+\DoxyCodeLine{00964\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_FORCE\_RESET()\ \ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_DACRST))}}
+\DoxyCodeLine{00965\ }
+\DoxyCodeLine{00966\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM2RST))}}
+\DoxyCodeLine{00967\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM6RST))}}
+\DoxyCodeLine{00968\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_RELEASE\_RESET()\ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPTIM1RST))}}
+\DoxyCodeLine{00969\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C1RST))}}
+\DoxyCodeLine{00970\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C2RST))}}
+\DoxyCodeLine{00971\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_RELEASE\_RESET()\ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USART2RST))}}
+\DoxyCodeLine{00972\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_RELEASE\_RESET()\ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPUART1RST))}}
+\DoxyCodeLine{00973\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_SPI2RST))}}
+\DoxyCodeLine{00974\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_RELEASE\_RESET()\ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_DACRST))}}
+\DoxyCodeLine{00975\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L053xx\ \ ||\ STM32L063xx\ \ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00976\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L052xx\ \ ||\ STM32L062xx\ \ ||\ */}}
+\DoxyCodeLine{00977\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L051xx\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00978\ \textcolor{preprocessor}{\#if\ defined(STM32L011xx)\ ||\ defined(STM32L021xx)\ ||\ defined(STM32L031xx)\ ||\ defined(STM32L041xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00979\ \textcolor{preprocessor}{\ \ \ \ defined(STM32L010xB)\ ||\ defined(STM32L010x8)\ ||\ defined(STM32L010x6)\ ||\ defined(STM32L010x4)}}
+\DoxyCodeLine{00980\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM2RST))}}
+\DoxyCodeLine{00981\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_FORCE\_RESET()\ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPTIM1RST))}}
+\DoxyCodeLine{00982\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C1RST))}}
+\DoxyCodeLine{00983\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_FORCE\_RESET()\ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USART2RST))}}
+\DoxyCodeLine{00984\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_FORCE\_RESET()\ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPUART1RST))}}
+\DoxyCodeLine{00985\ }
+\DoxyCodeLine{00986\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM2RST))}}
+\DoxyCodeLine{00987\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_RELEASE\_RESET()\ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPTIM1RST))}}
+\DoxyCodeLine{00988\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C1RST))}}
+\DoxyCodeLine{00989\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_RELEASE\_RESET()\ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USART2RST))}}
+\DoxyCodeLine{00990\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_RELEASE\_RESET()\ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPUART1RST))}}
+\DoxyCodeLine{00991\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L031xx\ ||\ STM32L041xx\ ||\ STM32L011xx\ ||\ STM32L021xx\ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00992\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L010xB\ ||\ STM32L010x8\ ||\ STM32L010x6\ ||\ STM32L010x4\ \ \ \ */}}
+\DoxyCodeLine{00993\ }
+\DoxyCodeLine{00994\ \textcolor{preprocessor}{\#if\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)\ \(\backslash\)}}
+\DoxyCodeLine{00995\ \textcolor{preprocessor}{\ ||\ defined(STM32L072xx)\ ||\ defined(STM32L082xx)\ \(\backslash\)}}
+\DoxyCodeLine{00996\ \textcolor{preprocessor}{\ ||\ defined(STM32L071xx)\ ||\ defined(STM32L081xx)}}
+\DoxyCodeLine{00997\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM2RST))}}
+\DoxyCodeLine{00998\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM3\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM3RST))}}
+\DoxyCodeLine{00999\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM6RST))}}
+\DoxyCodeLine{01000\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM7\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM7RST))}}
+\DoxyCodeLine{01001\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_FORCE\_RESET()\ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPTIM1RST))}}
+\DoxyCodeLine{01002\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C1RST))}}
+\DoxyCodeLine{01003\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C2RST))}}
+\DoxyCodeLine{01004\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C3RST))}}
+\DoxyCodeLine{01005\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_FORCE\_RESET()\ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USART2RST))}}
+\DoxyCodeLine{01006\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART4\_FORCE\_RESET()\ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USART4RST))}}
+\DoxyCodeLine{01007\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART5\_FORCE\_RESET()\ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USART5RST))}}
+\DoxyCodeLine{01008\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_FORCE\_RESET()\ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPUART1RST))}}
+\DoxyCodeLine{01009\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_SPI2RST))}}
+\DoxyCodeLine{01010\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_FORCE\_RESET()\ \ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_DACRST))}}
+\DoxyCodeLine{01011\ }
+\DoxyCodeLine{01012\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM2RST))}}
+\DoxyCodeLine{01013\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM3\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM3RST))}}
+\DoxyCodeLine{01014\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM6RST))}}
+\DoxyCodeLine{01015\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM7\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_TIM7RST))}}
+\DoxyCodeLine{01016\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_RELEASE\_RESET()\ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPTIM1RST))}}
+\DoxyCodeLine{01017\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C1RST))}}
+\DoxyCodeLine{01018\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C2RST))}}
+\DoxyCodeLine{01019\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_I2C3RST))}}
+\DoxyCodeLine{01020\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_RELEASE\_RESET()\ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USART2RST))}}
+\DoxyCodeLine{01021\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART4\_RELEASE\_RESET()\ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USART4RST))}}
+\DoxyCodeLine{01022\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART5\_RELEASE\_RESET()\ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USART5RST))}}
+\DoxyCodeLine{01023\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_RELEASE\_RESET()\ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LPUART1RST))}}
+\DoxyCodeLine{01024\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_SPI2RST))}}
+\DoxyCodeLine{01025\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_RELEASE\_RESET()\ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_DACRST))}}
+\DoxyCodeLine{01026\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L071xx\ \ ||\ \ STM32L081xx\ \ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01027\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L072xx\ \ ||\ \ STM32L082xx\ \ ||\ */}}
+\DoxyCodeLine{01028\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L073xx\ \ ||\ \ STM32L083xx\ \ ||\ */}}
+\DoxyCodeLine{01029\ }
+\DoxyCodeLine{01030\ \textcolor{preprocessor}{\#if\ !defined(STM32L011xx)\ \&\&\ !defined(STM32L021xx)\ \&\&\ !defined(STM32L031xx)\ \&\&\ !defined(STM32L041xx)\ \&\&\ \(\backslash\)}}
+\DoxyCodeLine{01031\ \textcolor{preprocessor}{\ \ \ \ !defined(STM32L051xx)\ \&\&\ !defined(STM32L071xx)\ \&\&\ !defined(STM32L081xx)\ \&\&\ \(\backslash\)}}
+\DoxyCodeLine{01032\ \textcolor{preprocessor}{\ \ \ \ !defined(STM32L010xB)\ \&\&\ !defined(STM32L010x8)\ \&\&\ !defined(STM32L010x6)\ \&\&\ !defined(STM32L010x4)}}
+\DoxyCodeLine{01033\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_FORCE\_RESET()\ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USBRST))}}
+\DoxyCodeLine{01034\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_RELEASE\_RESET()\ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_USBRST))}}
+\DoxyCodeLine{01035\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_FORCE\_RESET()\ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_CRSRST))}}
+\DoxyCodeLine{01036\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_RELEASE\_RESET()\ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,(RCC\_APB1RSTR\_CRSRST))}}
+\DoxyCodeLine{01037\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !(STM32L011xx)\ \&\&\ !(STM32L021xx)\ \&\&\ !(STM32L031xx)\ \&\&\ !(STM32L041xx)\ \&\&\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01038\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ !(STM32L051xx)\ \&\&\ !(STM32L071xx)\ \&\&\ !(STM32L081xx)\ \&\&\ !(STM32L010xB)\ \&\&\ */}}
+\DoxyCodeLine{01039\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ !(STM32L010x8)\ \&\&\ !(STM32L010x6)\ \&\&\ !(STM32L010x4)\ \&\&\ */}}
+\DoxyCodeLine{01040\ }
+\DoxyCodeLine{01041\ \textcolor{preprocessor}{\#if\ defined(STM32L053xx)\ ||\ defined(STM32L063xx)\ ||\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)}}
+\DoxyCodeLine{01042\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_FORCE\_RESET()\ \ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LCDRST))}}
+\DoxyCodeLine{01043\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_RELEASE\_RESET()\ \ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1RSTR,\ (RCC\_APB1RSTR\_LCDRST))}}
+\DoxyCodeLine{01044\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L053xx\ ||\ STM32L063xx\ ||\ STM32L073xx\ \ ||\ STM32L083xx\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01045\ }
+\DoxyCodeLine{01049\ }
+\DoxyCodeLine{01050\ \textcolor{preprocessor}{\#if\ defined(STM32L053xx)\ ||\ defined(STM32L063xx)\ ||\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)\ \(\backslash\)}}
+\DoxyCodeLine{01051\ \textcolor{preprocessor}{\ ||\ defined(STM32L052xx)\ ||\ defined(STM32L062xx)\ ||\ defined(STM32L072xx)\ ||\ defined(STM32L082xx)\ \(\backslash\)}}
+\DoxyCodeLine{01052\ \textcolor{preprocessor}{\ ||\ defined(STM32L051xx)\ ||\ defined(STM32L071xx)\ ||\ defined(STM32L081xx)}}
+\DoxyCodeLine{01053\ }
+\DoxyCodeLine{01058\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_FORCE\_RESET()\ \ \ \ \ SET\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_USART1RST))}}
+\DoxyCodeLine{01059\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_FORCE\_RESET()\ \ \ \ \ \ \ SET\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_ADC1RST))}}
+\DoxyCodeLine{01060\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_FORCE\_RESET()\ \ \ \ \ \ \ SET\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_SPI1RST))}}
+\DoxyCodeLine{01061\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_FORCE\_RESET()\ \ \ \ \ \ SET\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_TIM21RST))}}
+\DoxyCodeLine{01062\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_FORCE\_RESET()\ \ \ \ \ \ SET\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_TIM22RST))}}
+\DoxyCodeLine{01063\ }
+\DoxyCodeLine{01064\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_RELEASE\_RESET()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_USART1RST))}}
+\DoxyCodeLine{01065\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_RELEASE\_RESET()\ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_ADC1RST))}}
+\DoxyCodeLine{01066\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_RELEASE\_RESET()\ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_SPI1RST))}}
+\DoxyCodeLine{01067\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_RELEASE\_RESET()\ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_TIM21RST))}}
+\DoxyCodeLine{01068\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_RELEASE\_RESET()\ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_TIM22RST))}}
+\DoxyCodeLine{01069\ }
+\DoxyCodeLine{01070\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L051xx\ \ ||\ STM32L071xx\ \ ||\ \ STM32L081xx\ ||\ \ STM32L052xx\ \ ||\ \ \ \ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01071\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L062xx\ \ ||\ STM32L072xx\ \ ||\ \ STM32L082xx\ ||\ \ STM32L053xx\ \ ||\ \ \ \ */}}
+\DoxyCodeLine{01072\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L063xx\ \ ||\ STM32L073xx\ \ ||\ \ STM32L083xx\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{01073\ }
+\DoxyCodeLine{01074\ \textcolor{preprocessor}{\#if\ defined(STM32L011xx)\ ||\ defined(STM32L021xx)\ ||\ defined(STM32L031xx)\ ||\ defined(STM32L041xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01075\ \textcolor{preprocessor}{\ \ \ \ defined(STM32L010xB)\ ||\ defined(STM32L010x8)\ ||\ defined(STM32L010x6)\ ||\ defined(STM32L010x4)}}
+\DoxyCodeLine{01076\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_FORCE\_RESET()\ \ \ \ \ \ \ SET\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_ADC1RST))}}
+\DoxyCodeLine{01077\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_FORCE\_RESET()\ \ \ \ \ \ \ SET\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_SPI1RST))}}
+\DoxyCodeLine{01078\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_FORCE\_RESET()\ \ \ \ \ \ SET\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_TIM21RST))}}
+\DoxyCodeLine{01079\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)}}
+\DoxyCodeLine{01080\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_FORCE\_RESET()\ \ \ \ \ \ SET\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_TIM22RST))}}
+\DoxyCodeLine{01081\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{01082\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_RELEASE\_RESET()\ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_ADC1RST))}}
+\DoxyCodeLine{01083\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_RELEASE\_RESET()\ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_SPI1RST))}}
+\DoxyCodeLine{01084\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_RELEASE\_RESET()\ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_TIM21RST))}}
+\DoxyCodeLine{01085\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)}}
+\DoxyCodeLine{01086\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_RELEASE\_RESET()\ \ \ \ \ \ CLEAR\_BIT(RCC-\/>APB2RSTR,\ (RCC\_APB2RSTR\_TIM22RST))}}
+\DoxyCodeLine{01087\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{01088\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L031xx\ ||\ STM32L041xx\ ||\ STM32L011xx\ ||\ STM32L021xx\ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01089\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L010xB\ ||\ STM32L010x8\ ||\ STM32L010x6\ ||\ STM32L010x4\ \ \ \ */}}
+\DoxyCodeLine{01090\ }
+\DoxyCodeLine{01094\ }
+\DoxyCodeLine{01103\ }
+\DoxyCodeLine{01104\ \textcolor{preprocessor}{\#if\ !defined(STM32L011xx)\ \&\&\ !defined(STM32L021xx)\ \&\&\ !defined(STM32L031xx)\ \&\&\ !defined(STM32L041xx)\ \&\&\ \(\backslash\)}}
+\DoxyCodeLine{01105\ \textcolor{preprocessor}{\ \ \ \ !defined(STM32L051xx)\ \&\&\ !defined(STM32L071xx)\ \&\&\ !defined(STM32L081xx)\ \&\&\ !defined(STM32L010xB)\ \&\&\ \(\backslash\)}}
+\DoxyCodeLine{01106\ \textcolor{preprocessor}{\ \ \ \ !defined(STM32L010x8)\ \&\&\ !defined(STM32L010x6)\ \&\&\ !defined(STM32L010x4)}}
+\DoxyCodeLine{01107\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_ENABLE()\ \ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>AHBSMENR,\ (RCC\_AHBSMENR\_TSCSMEN))}}
+\DoxyCodeLine{01108\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_ENABLE()\ \ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>AHBSMENR,\ (RCC\_AHBSMENR\_RNGSMEN))}}
+\DoxyCodeLine{01109\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TSC\_CLK\_SLEEP\_DISABLE()\ \ \ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>AHBSMENR,\ (RCC\_AHBSMENR\_TSCSMEN))}}
+\DoxyCodeLine{01110\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_CLK\_SLEEP\_DISABLE()\ \ \ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>AHBSMENR,\ (RCC\_AHBSMENR\_RNGSMEN))}}
+\DoxyCodeLine{01111\ }
+\DoxyCodeLine{01112\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ \ (READ\_BIT(RCC-\/>AHBSMENR,\ RCC\_AHBSMENR\_TSCSMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01113\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ \ (READ\_BIT(RCC-\/>AHBSMENR,\ RCC\_AHBSMENR\_RNGSMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01114\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TSC\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>AHBSMENR,\ RCC\_AHBSMENR\_TSCSMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01115\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>AHBSMENR,\ RCC\_AHBSMENR\_RNGSMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01116\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !(STM32L011xx)\ \&\&\ !(STM32L021xx)\ \&\&\ !(STM32L031xx)\ \&\&\ !(STM32L041xx)\ \&\&\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01117\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ !(STM32L051xx)\ \&\&\ !(STM32L071xx)\ \&\&\ !(STM32L081xx)\ \&\&!(STM32L010xB)\ \ \&\&\ */}}
+\DoxyCodeLine{01118\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ !(STM32L010x8)\ \&\&\ !(STM32L010x6)\ \&\&\ !(STM32L010x4)\ \&\&\ */}}
+\DoxyCodeLine{01119\ }
+\DoxyCodeLine{01120\ \textcolor{preprocessor}{\#if\ defined(STM32L062xx)\ ||\ defined(STM32L063xx)\ ||\ defined(STM32L081xx)\ ||\ defined(STM32L082xx)\ ||\ defined(STM32L083xx)\ ||\ defined(STM32L041xx)}}
+\DoxyCodeLine{01121\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_AES\_CLK\_SLEEP\_ENABLE()\ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>AHBLPENR,\ (RCC\_AHBSMENR\_CRYPSMEN))}}
+\DoxyCodeLine{01122\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_AES\_CLK\_SLEEP\_DISABLE()\ \ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>AHBLPENR,\ (RCC\_AHBSMENR\_CRYPSMEN))}}
+\DoxyCodeLine{01123\ }
+\DoxyCodeLine{01124\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_AES\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ \ (READ\_BIT(RCC-\/>AHBLPENR,\ RCC\_AHBSMENR\_CRYPSMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01125\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_AES\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>AHBLPENR,\ RCC\_AHBSMENR\_CRYPSMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01126\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L062xx\ ||\ STM32L063xx\ ||\ STM32L072xx\ ||\ STM32L073xx\ ||\ STM32L081xx\ ||\ STM32L082xx\ ||\ STM32L083xx\ ||\ STM32L041xx\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01127\ }
+\DoxyCodeLine{01131\ }
+\DoxyCodeLine{01140\ \textcolor{preprocessor}{\#if\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)\ \(\backslash\)}}
+\DoxyCodeLine{01141\ \textcolor{preprocessor}{\ ||\ defined(STM32L072xx)\ ||\ defined(STM32L082xx)\ \(\backslash\)}}
+\DoxyCodeLine{01142\ \textcolor{preprocessor}{\ ||\ defined(STM32L071xx)\ ||\ defined(STM32L081xx)\ \(\backslash\)}}
+\DoxyCodeLine{01143\ \textcolor{preprocessor}{\ ||\ defined(STM32L010xB)}}
+\DoxyCodeLine{01144\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOE\_CLK\_SLEEP\_ENABLE()\ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>IOPSMENR,\ (RCC\_IOPSMENR\_GPIOESMEN))}}
+\DoxyCodeLine{01145\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOE\_CLK\_SLEEP\_DISABLE()\ \ \ \ \ \ \ \ CLEAR\_BIT(RCC-\/>IOPSMENR,(RCC\_IOPSMENR\_GPIOESMEN))}}
+\DoxyCodeLine{01146\ }
+\DoxyCodeLine{01147\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOE\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>IOPSMENR,\ RCC\_IOPSMENR\_GPIOESMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01148\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOE\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>IOPSMENR,\ RCC\_IOPSMENR\_GPIOESMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01149\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L071xx\ \ ||\ \ STM32L081xx\ \ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01150\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L072xx\ \ ||\ \ STM32L082xx\ \ ||\ */}}
+\DoxyCodeLine{01151\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L073xx\ \ ||\ \ STM32L083xx\ \ ||\ */}}
+\DoxyCodeLine{01152\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L010xB\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{01153\ \textcolor{preprocessor}{\#if\ !defined(STM32L010x4)\ \&\&\ !defined(STM32L010x6)\ \&\&\ !defined(STM32L011xx)\ \&\&\ !defined(STM32L021xx)\ \&\&\ !defined(STM32L031xx)\ \&\&\ !defined(STM32L041xx)}}
+\DoxyCodeLine{01154\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOD\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>IOPSMENR,\ (RCC\_IOPSMENR\_GPIODSMEN))}}
+\DoxyCodeLine{01155\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOD\_CLK\_SLEEP\_DISABLE()\ \ \ CLEAR\_BIT(RCC-\/>IOPSMENR,(RCC\_IOPSMENR\_GPIODSMEN))}}
+\DoxyCodeLine{01156\ }
+\DoxyCodeLine{01157\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOD\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>IOPSMENR,\ RCC\_IOPSMENR\_GPIODSMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01158\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GPIOD\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>IOPSMENR,\ RCC\_IOPSMENR\_GPIODSMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01159\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{/*\ !(STM32L010x4)\ \&\&\ !(STM32L010x6)\ \&\&\ !(STM32L011xx)\ \&\&\ !(STM32L021xx)\ \&\&\ !(STM32L031xx\ )\ \&\&\ !(STM32L041xx\ )\ */}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01163\ }
+\DoxyCodeLine{01164\ }
+\DoxyCodeLine{01173\ }
+\DoxyCodeLine{01174\ \textcolor{preprocessor}{\#if\ defined(STM32L053xx)\ ||\ defined(STM32L063xx)\ \(\backslash\)}}
+\DoxyCodeLine{01175\ \textcolor{preprocessor}{\ ||\ defined(STM32L052xx)\ ||\ defined(STM32L062xx)\ \(\backslash\)}}
+\DoxyCodeLine{01176\ \textcolor{preprocessor}{\ ||\ defined(STM32L051xx)}}
+\DoxyCodeLine{01177\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM2SMEN))}}
+\DoxyCodeLine{01178\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM6SMEN))}}
+\DoxyCodeLine{01179\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_SPI2SMEN))}}
+\DoxyCodeLine{01180\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_SLEEP\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USART2SMEN))}}
+\DoxyCodeLine{01181\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_SLEEP\_ENABLE()\ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPUART1SMEN))}}
+\DoxyCodeLine{01182\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C1SMEN))}}
+\DoxyCodeLine{01183\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C2SMEN))}}
+\DoxyCodeLine{01184\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_CLK\_SLEEP\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_DACSMEN))}}
+\DoxyCodeLine{01185\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_SLEEP\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPTIM1SMEN))}}
+\DoxyCodeLine{01186\ }
+\DoxyCodeLine{01187\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM2SMEN))}}
+\DoxyCodeLine{01188\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM6SMEN))}}
+\DoxyCodeLine{01189\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_SPI2SMEN))}}
+\DoxyCodeLine{01190\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_SLEEP\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USART2SMEN))}}
+\DoxyCodeLine{01191\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_SLEEP\_DISABLE()\ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPUART1SMEN))}}
+\DoxyCodeLine{01192\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C1SMEN))}}
+\DoxyCodeLine{01193\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C2SMEN))}}
+\DoxyCodeLine{01194\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_CLK\_SLEEP\_DISABLE()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_DACSMEN))}}
+\DoxyCodeLine{01195\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_SLEEP\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPTIM1SMEN))}}
+\DoxyCodeLine{01196\ }
+\DoxyCodeLine{01197\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM2SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01198\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM6SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01199\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_SPI2SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01200\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USART2SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01201\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_SLEEP\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPUART1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01202\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01203\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C2SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01204\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_DACSMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01205\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPTIM1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01206\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM2SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01207\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM6SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01208\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_SPI2SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01209\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_SLEEP\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USART2SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01210\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_SLEEP\_DISABLED()\ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPUART1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01211\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01212\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C2SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01213\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_DACSMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01214\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_SLEEP\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPTIM1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01215\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L053xx\ \ ||\ \ STM32L063xx\ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01216\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L052xx\ \ ||\ STM32L062xx\ \ ||\ */}}
+\DoxyCodeLine{01217\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L051xx\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{01218\ }
+\DoxyCodeLine{01219\ \textcolor{preprocessor}{\#if\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)\ \(\backslash\)}}
+\DoxyCodeLine{01220\ \textcolor{preprocessor}{\ ||\ defined(STM32L072xx)\ ||\ defined(STM32L082xx)\ \(\backslash\)}}
+\DoxyCodeLine{01221\ \textcolor{preprocessor}{\ ||\ defined(STM32L071xx)\ ||\ defined(STM32L081xx)}}
+\DoxyCodeLine{01222\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM2SMEN))}}
+\DoxyCodeLine{01223\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM3\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM3SMEN))}}
+\DoxyCodeLine{01224\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM6SMEN))}}
+\DoxyCodeLine{01225\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM7\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM7SMEN))}}
+\DoxyCodeLine{01226\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_SPI2SMEN))}}
+\DoxyCodeLine{01227\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_SLEEP\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USART2SMEN))}}
+\DoxyCodeLine{01228\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART4\_CLK\_SLEEP\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USART4SMEN))}}
+\DoxyCodeLine{01229\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART5\_CLK\_SLEEP\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USART5SMEN))}}
+\DoxyCodeLine{01230\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_SLEEP\_ENABLE()\ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPUART1SMEN))}}
+\DoxyCodeLine{01231\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C1SMEN))}}
+\DoxyCodeLine{01232\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C2SMEN))}}
+\DoxyCodeLine{01233\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C3SMEN))}}
+\DoxyCodeLine{01234\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_CLK\_SLEEP\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_DACSMEN))}}
+\DoxyCodeLine{01235\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_SLEEP\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPTIM1SMEN))}}
+\DoxyCodeLine{01236\ }
+\DoxyCodeLine{01237\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM2SMEN))}}
+\DoxyCodeLine{01238\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM3\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM3SMEN))}}
+\DoxyCodeLine{01239\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM6SMEN))}}
+\DoxyCodeLine{01240\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM7\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM7SMEN))}}
+\DoxyCodeLine{01241\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_SPI2SMEN))}}
+\DoxyCodeLine{01242\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_SLEEP\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USART2SMEN))}}
+\DoxyCodeLine{01243\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART4\_CLK\_SLEEP\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USART4SMEN))}}
+\DoxyCodeLine{01244\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART5\_CLK\_SLEEP\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USART5SMEN))}}
+\DoxyCodeLine{01245\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_SLEEP\_DISABLE()\ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPUART1SMEN))}}
+\DoxyCodeLine{01246\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C1SMEN))}}
+\DoxyCodeLine{01247\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C2SMEN))}}
+\DoxyCodeLine{01248\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C3SMEN))}}
+\DoxyCodeLine{01249\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_CLK\_SLEEP\_DISABLE()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_DACSMEN))}}
+\DoxyCodeLine{01250\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_SLEEP\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPTIM1SMEN))}}
+\DoxyCodeLine{01251\ }
+\DoxyCodeLine{01252\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM2SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01253\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM3\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM3SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01254\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM6SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01255\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM7\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM7SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01256\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_SPI2SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01257\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_SLEEP\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USART2SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01258\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART4\_IS\_CLK\_SLEEP\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USART4SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01259\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART5\_IS\_CLK\_SLEEP\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USART5SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01260\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_SLEEP\_ENABLED()\ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPUART1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01261\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01262\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C2SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01263\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C3SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01264\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_DACSMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01265\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_SLEEP\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPTIM1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01266\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM2SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01267\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM3\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM3SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01268\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM6\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM6SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01269\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM7\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM7SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01270\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI2\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_SPI2SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01271\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_SLEEP\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USART2SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01272\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART4\_IS\_CLK\_SLEEP\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USART4SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01273\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART5\_IS\_CLK\_SLEEP\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USART5SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01274\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_SLEEP\_DISABLED()\ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPUART1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01275\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01276\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C2\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C2SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01277\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C3SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01278\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_DAC\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_DACSMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01279\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_SLEEP\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPTIM1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01280\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ \ STM32L071xx\ \ ||\ \ STM32L081xx\ \ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01281\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ \ STM32L072xx\ \ ||\ \ STM32L082xx\ \ ||\ */}}
+\DoxyCodeLine{01282\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ \ STM32L073xx\ \ ||\ \ STM32L083xx\ \ \ \ \ */}}
+\DoxyCodeLine{01283\ }
+\DoxyCodeLine{01284\ \textcolor{preprocessor}{\#if\ defined(STM32L011xx)\ ||\ defined(STM32L021xx)\ ||\ defined(STM32L031xx)\ ||\ defined(STM32L041xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01285\ \textcolor{preprocessor}{\ \ \ \ defined(STM32L010xB)\ ||\ defined(STM32L010x8)\ ||\ defined(STM32L010x6)\ ||\ defined(STM32L010x4)}}
+\DoxyCodeLine{01286\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_SLEEP\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM2SMEN))}}
+\DoxyCodeLine{01287\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_SLEEP\_ENABLE()\ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USART2SMEN))}}
+\DoxyCodeLine{01288\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_SLEEP\_ENABLE()\ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPUART1SMEN))}}
+\DoxyCodeLine{01289\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_SLEEP\_ENABLE()\ \ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C1SMEN))}}
+\DoxyCodeLine{01290\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_SLEEP\_ENABLE()\ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPTIM1SMEN))}}
+\DoxyCodeLine{01291\ }
+\DoxyCodeLine{01292\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_TIM2SMEN))}}
+\DoxyCodeLine{01293\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CLK\_SLEEP\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USART2SMEN))}}
+\DoxyCodeLine{01294\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CLK\_SLEEP\_DISABLE()\ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPUART1SMEN))}}
+\DoxyCodeLine{01295\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_I2C1SMEN))}}
+\DoxyCodeLine{01296\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CLK\_SLEEP\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LPTIM1SMEN))}}
+\DoxyCodeLine{01297\ }
+\DoxyCodeLine{01298\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM2SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01299\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USART2SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01300\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_SLEEP\_ENABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPUART1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01301\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01302\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPTIM1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01303\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM2\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_TIM2SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01304\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USART2SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01305\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_IS\_CLK\_SLEEP\_DISABLED()\ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPUART1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01306\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_I2C1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01307\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LPTIM1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01308\ }
+\DoxyCodeLine{01309\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L031xx\ ||\ STM32L041xx\ ||\ STM32L011xx\ ||\ STM32L021xx\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01310\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L010xB\ ||\ STM32L010x8\ ||\ STM32L010x6\ ||\ STM32L010x4\ */}}
+\DoxyCodeLine{01311\ }
+\DoxyCodeLine{01312\ \textcolor{preprocessor}{\#if\ !defined(STM32L011xx)\ \&\&\ !defined(STM32L021xx)\ \&\&\ !defined(STM32L031xx)\ \&\&\ !defined(STM32L041xx)\ \&\&\ \(\backslash\)}}
+\DoxyCodeLine{01313\ \textcolor{preprocessor}{\ \ \ \ !defined(STM32L051xx)\ \&\&\ !defined(STM32L071xx)\ \&\&\ !defined(STM32L081xx)\ \ \&\&\ \(\backslash\)}}
+\DoxyCodeLine{01314\ \textcolor{preprocessor}{\ \ \ \ !defined(STM32L010xB)\ \&\&\ !defined(STM32L010x8)\ \&\&\ !defined(STM32L010x6)\ \&\&\ !defined(STM32L010x4)}}
+\DoxyCodeLine{01315\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USBSMEN))}}
+\DoxyCodeLine{01316\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_CLK\_SLEEP\_DISABLE()\ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_USBSMEN))}}
+\DoxyCodeLine{01317\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_CRSSMEN))}}
+\DoxyCodeLine{01318\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_CLK\_SLEEP\_DISABLE()\ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_CRSSMEN))}}
+\DoxyCodeLine{01319\ }
+\DoxyCodeLine{01320\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USBSMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01321\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_USBSMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01322\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_CRSSMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01323\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_CRSSMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01324\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !(STM32L011xx)\ \&\&\ !(STM32L021xx)\ \&\&\ !(STM32L031xx)\ \&\&\ !(STM32L041xx)\ \&\&\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01325\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ !(STM32L051xx)\ \&\&\ !(STM32L071xx)\ \&\&\ !(STM32L081xx)\ \&\&\ !(STM32L010xB)\ \&\&\ */}}
+\DoxyCodeLine{01326\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ !(STM32L010x8)\ \&\&\ !(STM32L010x6)\ \&\&\ !(STM32L010x4)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{01327\ }
+\DoxyCodeLine{01328\ \textcolor{preprocessor}{\#if\ defined(STM32L053xx)\ ||\ defined(STM32L063xx)\ ||\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)}}
+\DoxyCodeLine{01329\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_CLK\_SLEEP\_ENABLE()\ \ \ \ \ \ SET\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LCDSMEN))}}
+\DoxyCodeLine{01330\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_CLK\_SLEEP\_DISABLE()\ \ \ \ \ CLEAR\_BIT(RCC-\/>APB1SMENR,\ (RCC\_APB1SMENR\_LCDSMEN))}}
+\DoxyCodeLine{01331\ }
+\DoxyCodeLine{01332\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LCDSMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01333\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ \ \ (READ\_BIT(RCC-\/>APB1SMENR,\ RCC\_APB1SMENR\_LCDSMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01334\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L053xx\ ||\ STM32L063xx\ ||\ STM32L073xx\ \ ||\ STM32L083xx\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01335\ }
+\DoxyCodeLine{01339\ }
+\DoxyCodeLine{01340\ \textcolor{preprocessor}{\#if\ defined(STM32L053xx)\ ||\ defined(STM32L063xx)\ ||\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)\ \(\backslash\)}}
+\DoxyCodeLine{01341\ \textcolor{preprocessor}{\ ||\ defined(STM32L052xx)\ ||\ defined(STM32L062xx)\ ||\ defined(STM32L072xx)\ ||\ defined(STM32L082xx)\ \(\backslash\)}}
+\DoxyCodeLine{01342\ \textcolor{preprocessor}{\ ||\ defined(STM32L051xx)\ ||\ defined(STM32L071xx)\ ||\ defined(STM32L081xx)\ ||\ defined(STM32L031xx)\ \(\backslash\)}}
+\DoxyCodeLine{01343\ \textcolor{preprocessor}{\ ||\ defined(STM32L041xx)\ ||\ defined(STM32L011xx)\ ||\ defined(STM32L021xx)\ ||\ defined(STM32L010xB)\ \(\backslash\)}}
+\DoxyCodeLine{01344\ \textcolor{preprocessor}{\ ||\ defined(STM32L010x8)\ ||\ defined(STM32L010x6)\ ||\ defined(STM32L010x4)}}
+\DoxyCodeLine{01345\ }
+\DoxyCodeLine{01354\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_CLK\_SLEEP\_ENABLE()\ \ \ SET\_BIT(RCC-\/>APB2SMENR,\ (RCC\_APB2SMENR\_TIM21SMEN))}}
+\DoxyCodeLine{01355\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)}}
+\DoxyCodeLine{01356\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_CLK\_SLEEP\_ENABLE()\ \ \ SET\_BIT(RCC-\/>APB2SMENR,\ (RCC\_APB2SMENR\_TIM22SMEN))}}
+\DoxyCodeLine{01357\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{01358\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB2SMENR,\ (RCC\_APB2SMENR\_ADC1SMEN))}}
+\DoxyCodeLine{01359\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_CLK\_SLEEP\_ENABLE()\ \ \ \ SET\_BIT(RCC-\/>APB2SMENR,\ (RCC\_APB2SMENR\_SPI1SMEN))}}
+\DoxyCodeLine{01360\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_CLK\_SLEEP\_ENABLE()\ \ SET\_BIT(RCC-\/>APB2SMENR,\ (RCC\_APB2SMENR\_USART1SMEN))}}
+\DoxyCodeLine{01361\ }
+\DoxyCodeLine{01362\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_CLK\_SLEEP\_DISABLE()\ \ \ CLEAR\_BIT(RCC-\/>APB2SMENR,\ \ (RCC\_APB2SMENR\_TIM21SMEN))}}
+\DoxyCodeLine{01363\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)}}
+\DoxyCodeLine{01364\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_CLK\_SLEEP\_DISABLE()\ \ \ CLEAR\_BIT(RCC-\/>APB2SMENR,\ \ (RCC\_APB2SMENR\_TIM22SMEN))}}
+\DoxyCodeLine{01365\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{01366\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB2SMENR,\ \ (RCC\_APB2SMENR\_ADC1SMEN))}}
+\DoxyCodeLine{01367\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_CLK\_SLEEP\_DISABLE()\ \ \ \ CLEAR\_BIT(RCC-\/>APB2SMENR,\ \ (RCC\_APB2SMENR\_SPI1SMEN))}}
+\DoxyCodeLine{01368\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_CLK\_SLEEP\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>APB2SMENR,\ \ (RCC\_APB2SMENR\_USART1SMEN))}}
+\DoxyCodeLine{01369\ }
+\DoxyCodeLine{01370\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB2SMENR,\ RCC\_APB2SMENR\_TIM21SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01371\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)}}
+\DoxyCodeLine{01372\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB2SMENR,\ RCC\_APB2SMENR\_TIM22SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01373\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{01374\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB2SMENR,\ RCC\_APB2SMENR\_ADC1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01375\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB2SMENR,\ RCC\_APB2SMENR\_SPI1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01376\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_IS\_CLK\_SLEEP\_ENABLED()\ \ \ (READ\_BIT(RCC-\/>APB2SMENR,\ RCC\_APB2SMENR\_USART1SMEN)\ !=\ 0U)}}
+\DoxyCodeLine{01377\ }
+\DoxyCodeLine{01378\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM21\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB2SMENR,\ \ (RCC\_APB2SMENR\_TIM21SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01379\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)}}
+\DoxyCodeLine{01380\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_TIM22\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ (READ\_BIT(RCC-\/>APB2SMENR,\ \ (RCC\_APB2SMENR\_TIM22SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01381\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{01382\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_ADC1\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB2SMENR,\ \ (RCC\_APB2SMENR\_ADC1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01383\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_SPI1\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ \ \ (READ\_BIT(RCC-\/>APB2SMENR,\ \ (RCC\_APB2SMENR\_SPI1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01384\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_IS\_CLK\_SLEEP\_DISABLED()\ \ \ (READ\_BIT(RCC-\/>APB2SMENR,\ \ (RCC\_APB2SMENR\_USART1SMEN)\ ==\ 0U)}}
+\DoxyCodeLine{01385\ }
+\DoxyCodeLine{01389\ }
+\DoxyCodeLine{01390\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L053xx\ \ ||\ STM32L063xx\ \ ||\ \ STM32L073xx\ \ ||\ \ STM32L083xx\ \ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01391\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L052xx\ \ ||\ STM32L062xx\ \ ||\ \ STM32L072xx\ \ ||\ \ STM32L082xx\ \ ||\ */}}
+\DoxyCodeLine{01392\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L051xx\ \ ||\ STM32L071xx\ \ ||\ \ STM32L081xx\ \ ||\ \ STM32L031xx\ \ ||\ */}}
+\DoxyCodeLine{01393\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L041xx\ \ ||\ STM32L011xx\ \ ||\ \ STM32L021xx\ \ ||\ \ STM32L010xB\ \ ||\ */}}
+\DoxyCodeLine{01394\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L010x8\ \ ||\ STM32L010x6\ \ ||\ \ STM32L010x4\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{01395\ }
+\DoxyCodeLine{01396\ }
+\DoxyCodeLine{01401\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_IT()\ \ \ \ \ \ SET\_BIT(EXTI-\/>IMR,\ RCC\_EXTI\_LINE\_LSECSS)}}
+\DoxyCodeLine{01402\ }
+\DoxyCodeLine{01407\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_IT()\ \ \ \ \ CLEAR\_BIT(EXTI-\/>IMR,\ RCC\_EXTI\_LINE\_LSECSS)}}
+\DoxyCodeLine{01408\ }
+\DoxyCodeLine{01413\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_EVENT()\ \ \ SET\_BIT(EXTI-\/>EMR,\ RCC\_EXTI\_LINE\_LSECSS)}}
+\DoxyCodeLine{01414\ }
+\DoxyCodeLine{01419\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_EVENT()\ \ CLEAR\_BIT(EXTI-\/>EMR,\ RCC\_EXTI\_LINE\_LSECSS)}}
+\DoxyCodeLine{01420\ }
+\DoxyCodeLine{01421\ }
+\DoxyCodeLine{01426\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_FALLING\_EDGE()\ \ SET\_BIT(EXTI-\/>FTSR,\ RCC\_EXTI\_LINE\_LSECSS)}}
+\DoxyCodeLine{01427\ }
+\DoxyCodeLine{01428\ }
+\DoxyCodeLine{01433\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_FALLING\_EDGE()\ \ CLEAR\_BIT(EXTI-\/>FTSR,\ RCC\_EXTI\_LINE\_LSECSS)}}
+\DoxyCodeLine{01434\ }
+\DoxyCodeLine{01435\ }
+\DoxyCodeLine{01440\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_EDGE()\ \ \ SET\_BIT(EXTI-\/>RTSR,\ RCC\_EXTI\_LINE\_LSECSS)}}
+\DoxyCodeLine{01441\ }
+\DoxyCodeLine{01446\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_EDGE()\ \ CLEAR\_BIT(EXTI-\/>RTSR,\ RCC\_EXTI\_LINE\_LSECSS)}}
+\DoxyCodeLine{01447\ }
+\DoxyCodeLine{01452\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_FALLING\_EDGE()\ \ \(\backslash\)}}
+\DoxyCodeLine{01453\ \textcolor{preprocessor}{\ \ do\ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{01454\ \textcolor{preprocessor}{\ \ \ \ \_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_EDGE();\ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{01455\ \textcolor{preprocessor}{\ \ \ \ \_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_FALLING\_EDGE();\ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{01456\ \textcolor{preprocessor}{\ \ \}\ while(0)}}
+\DoxyCodeLine{01457\ }
+\DoxyCodeLine{01462\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_FALLING\_EDGE()\ \ \(\backslash\)}}
+\DoxyCodeLine{01463\ \textcolor{preprocessor}{\ \ do\ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{01464\ \textcolor{preprocessor}{\ \ \ \ \_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_EDGE();\ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{01465\ \textcolor{preprocessor}{\ \ \ \ \_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_FALLING\_EDGE();\ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{01466\ \textcolor{preprocessor}{\ \ \}\ while(0)}}
+\DoxyCodeLine{01467\ }
+\DoxyCodeLine{01472\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_GET\_FLAG()\ \ \ \ \ \ \ (EXTI-\/>PR\ \&\ (RCC\_EXTI\_LINE\_LSECSS))}}
+\DoxyCodeLine{01473\ }
+\DoxyCodeLine{01478\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_CLEAR\_FLAG()\ \ \ \ \ (EXTI-\/>PR\ =\ (RCC\_EXTI\_LINE\_LSECSS))}}
+\DoxyCodeLine{01479\ }
+\DoxyCodeLine{01484\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSECSS\_EXTI\_GENERATE\_SWIT()\ \ SET\_BIT(EXTI-\/>SWIER,\ RCC\_EXTI\_LINE\_LSECSS)}}
+\DoxyCodeLine{01485\ }
+\DoxyCodeLine{01486\ }
+\DoxyCodeLine{01487\ \textcolor{preprocessor}{\#if\ defined(LCD)}}
+\DoxyCodeLine{01488\ }
+\DoxyCodeLine{01493\ }
+\DoxyCodeLine{01508\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LCD\_CONFIG(\_\_LCD\_CLKSOURCE\_\_)\ \_\_HAL\_RCC\_RTC\_CONFIG(\_\_LCD\_CLKSOURCE\_\_)}}
+\DoxyCodeLine{01509\ }
+\DoxyCodeLine{01512\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_LCD\_SOURCE()\ \ \ \ \ \ \ \ \ \ \ \ \ \ \_\_HAL\_RCC\_GET\_RTC\_SOURCE()}}
+\DoxyCodeLine{01513\ }
+\DoxyCodeLine{01516\ \textcolor{preprocessor}{\#define\ \ \_\_HAL\_RCC\_GET\_LCD\_HSE\_PRESCALER()\ \ \ \ \ \ \_\_HAL\_RCC\_GET\_RTC\_HSE\_PRESCALER()}}
+\DoxyCodeLine{01517\ }
+\DoxyCodeLine{01521\ }
+\DoxyCodeLine{01522\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ LCD\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01523\ }
+\DoxyCodeLine{01532\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C1\_CONFIG(\_\_I2C1\_CLKSOURCE\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{01533\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(RCC-\/>CCIPR,\ RCC\_CCIPR\_I2C1SEL,\ (uint32\_t)(\_\_I2C1\_CLKSOURCE\_\_))}}
+\DoxyCodeLine{01534\ }
+\DoxyCodeLine{01541\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_I2C1\_SOURCE()\ ((uint32\_t)(READ\_BIT(RCC-\/>CCIPR,\ RCC\_CCIPR\_I2C1SEL)))}}
+\DoxyCodeLine{01542\ }
+\DoxyCodeLine{01543\ \textcolor{preprocessor}{\#if\ defined(RCC\_CCIPR\_I2C3SEL)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01552\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_I2C3\_CONFIG(\_\_I2C3\_CLKSOURCE\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{01553\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(RCC-\/>CCIPR,\ RCC\_CCIPR\_I2C3SEL,\ (uint32\_t)(\_\_I2C3\_CLKSOURCE\_\_))}}
+\DoxyCodeLine{01554\ }
+\DoxyCodeLine{01561\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_I2C3\_SOURCE()\ ((uint32\_t)(READ\_BIT(RCC-\/>CCIPR,\ RCC\_CCIPR\_I2C3SEL)))}}
+\DoxyCodeLine{01562\ }
+\DoxyCodeLine{01563\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_I2C3SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01564\ }
+\DoxyCodeLine{01565\ \textcolor{preprocessor}{\#if\ defined\ (RCC\_CCIPR\_USART1SEL)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01575\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART1\_CONFIG(\_\_USART1\_CLKSOURCE\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{01576\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(RCC-\/>CCIPR,\ RCC\_CCIPR\_USART1SEL,\ (uint32\_t)(\_\_USART1\_CLKSOURCE\_\_))}}
+\DoxyCodeLine{01577\ }
+\DoxyCodeLine{01585\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_USART1\_SOURCE()\ ((uint32\_t)(READ\_BIT(RCC-\/>CCIPR,\ RCC\_CCIPR\_USART1SEL)))}}
+\DoxyCodeLine{01586\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_USART1SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01587\ }
+\DoxyCodeLine{01597\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USART2\_CONFIG(\_\_USART2\_CLKSOURCE\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{01598\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(RCC-\/>CCIPR,\ RCC\_CCIPR\_USART2SEL,\ (uint32\_t)(\_\_USART2\_CLKSOURCE\_\_))}}
+\DoxyCodeLine{01599\ }
+\DoxyCodeLine{01607\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_USART2\_SOURCE()\ ((uint32\_t)(READ\_BIT(RCC-\/>CCIPR,\ RCC\_CCIPR\_USART2SEL)))}}
+\DoxyCodeLine{01608\ }
+\DoxyCodeLine{01618\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPUART1\_CONFIG(\_\_LPUART1\_CLKSOURCE\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{01619\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(RCC-\/>CCIPR,\ RCC\_CCIPR\_LPUART1SEL,\ (uint32\_t)(\_\_LPUART1\_CLKSOURCE\_\_))}}
+\DoxyCodeLine{01620\ }
+\DoxyCodeLine{01628\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_LPUART1\_SOURCE()\ ((uint32\_t)(READ\_BIT(RCC-\/>CCIPR,\ RCC\_CCIPR\_LPUART1SEL)))}}
+\DoxyCodeLine{01629\ }
+\DoxyCodeLine{01639\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LPTIM1\_CONFIG(\_\_LPTIM1\_CLKSOURCE\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{01640\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(RCC-\/>CCIPR,\ RCC\_CCIPR\_LPTIM1SEL,\ (uint32\_t)(\_\_LPTIM1\_CLKSOURCE\_\_))}}
+\DoxyCodeLine{01641\ }
+\DoxyCodeLine{01649\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_LPTIM1\_SOURCE()\ ((uint32\_t)(READ\_BIT(RCC-\/>CCIPR,\ RCC\_CCIPR\_LPTIM1SEL)))}}
+\DoxyCodeLine{01650\ }
+\DoxyCodeLine{01651\ \textcolor{preprocessor}{\#if\ defined(USB)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01658\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_USB\_CONFIG(\_\_USB\_CLKSOURCE\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{01659\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(RCC-\/>CCIPR,\ RCC\_CCIPR\_HSI48SEL,\ (uint32\_t)(\_\_USB\_CLKSOURCE\_\_))}}
+\DoxyCodeLine{01660\ }
+\DoxyCodeLine{01666\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_USB\_SOURCE()\ ((uint32\_t)(READ\_BIT(RCC-\/>CCIPR,\ RCC\_CCIPR\_HSI48SEL)))}}
+\DoxyCodeLine{01667\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USB\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01668\ }
+\DoxyCodeLine{01669\ \textcolor{preprocessor}{\#if\ defined(RNG)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01676\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_RNG\_CONFIG(\_\_RNG\_CLKSOURCE\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{01677\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(RCC-\/>CCIPR,\ RCC\_CCIPR\_HSI48SEL,\ (uint32\_t)(\_\_RNG\_CLKSOURCE\_\_))}}
+\DoxyCodeLine{01678\ }
+\DoxyCodeLine{01684\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_RNG\_SOURCE()\ ((uint32\_t)(READ\_BIT(RCC-\/>CCIPR,\ RCC\_CCIPR\_HSI48SEL)))}}
+\DoxyCodeLine{01685\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RNG\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01686\ }
+\DoxyCodeLine{01687\ \textcolor{preprocessor}{\#if\ defined(RCC\_CCIPR\_HSI48SEL)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01698\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_HSI48M\_CONFIG(\_\_HSI48M\_CLKSOURCE\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{01699\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(RCC-\/>CCIPR,\ RCC\_CCIPR\_HSI48SEL,\ (uint32\_t)(\_\_HSI48M\_CLKSOURCE\_\_))}}
+\DoxyCodeLine{01700\ }
+\DoxyCodeLine{01708\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_HSI48M\_SOURCE()\ ((uint32\_t)(READ\_BIT(RCC-\/>CCIPR,\ RCC\_CCIPR\_HSI48SEL)))}}
+\DoxyCodeLine{01709\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CCIPR\_HSI48SEL\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01710\ }
+\DoxyCodeLine{01716\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_HSISTOP\_ENABLE()\ \ SET\_BIT(RCC-\/>CR,\ RCC\_CR\_HSIKERON)}}
+\DoxyCodeLine{01717\ }
+\DoxyCodeLine{01723\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_HSISTOP\_DISABLE()\ CLEAR\_BIT(RCC-\/>CR,\ RCC\_CR\_HSIKERON)}}
+\DoxyCodeLine{01724\ }
+\DoxyCodeLine{01735\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_LSEDRIVE\_CONFIG(\_\_RCC\_LSEDRIVE\_\_)\ (MODIFY\_REG(RCC-\/>CSR,\(\backslash\)}}
+\DoxyCodeLine{01736\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ RCC\_CSR\_LSEDRV,\ (uint32\_t)(\_\_RCC\_LSEDRIVE\_\_)\ ))}}
+\DoxyCodeLine{01737\ }
+\DoxyCodeLine{01746\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_WAKEUPSTOP\_CLK\_CONFIG(\_\_RCC\_STOPWUCLK\_\_)\ (MODIFY\_REG(RCC-\/>CFGR,\(\backslash\)}}
+\DoxyCodeLine{01747\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ RCC\_CFGR\_STOPWUCK,\ (uint32\_t)(\_\_RCC\_STOPWUCLK\_\_)\ ))}}
+\DoxyCodeLine{01748\ }
+\DoxyCodeLine{01749\ \textcolor{preprocessor}{\#if\ defined(CRS)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01760\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_ENABLE\_IT(\_\_INTERRUPT\_\_)\ \ \ SET\_BIT(CRS-\/>CR,\ (\_\_INTERRUPT\_\_))}}
+\DoxyCodeLine{01761\ }
+\DoxyCodeLine{01772\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_DISABLE\_IT(\_\_INTERRUPT\_\_)\ \ CLEAR\_BIT(CRS-\/>CR,(\_\_INTERRUPT\_\_))}}
+\DoxyCodeLine{01773\ }
+\DoxyCodeLine{01783\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_GET\_IT\_SOURCE(\_\_INTERRUPT\_\_)\ \ \ \ \ ((CRS-\/>CR\ \&\ (\_\_INTERRUPT\_\_))?\ SET\ :\ RESET)}}
+\DoxyCodeLine{01784\ }
+\DoxyCodeLine{01797\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_CLEAR\_IT(\_\_INTERRUPT\_\_)\ \ do\ \{\ \(\backslash\)}}
+\DoxyCodeLine{01798\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ if(((\_\_INTERRUPT\_\_)\ \&\ RCC\_CRS\_IT\_ERROR\_MASK)\ !=\ 0U)\ \(\backslash\)}}
+\DoxyCodeLine{01799\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}}
+\DoxyCodeLine{01800\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ WRITE\_REG(CRS-\/>ICR,\ CRS\_ICR\_ERRC\ |\ ((\_\_INTERRUPT\_\_)\ \&\ \string~RCC\_CRS\_IT\_ERROR\_MASK));\ \(\backslash\)}}
+\DoxyCodeLine{01801\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}}
+\DoxyCodeLine{01802\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ else\ \(\backslash\)}}
+\DoxyCodeLine{01803\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}}
+\DoxyCodeLine{01804\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ WRITE\_REG(CRS-\/>ICR,\ (\_\_INTERRUPT\_\_));\ \(\backslash\)}}
+\DoxyCodeLine{01805\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}}
+\DoxyCodeLine{01806\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while(0)}}
+\DoxyCodeLine{01807\ }
+\DoxyCodeLine{01821\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_GET\_FLAG(\_\_FLAG\_\_)\ \ ((CRS-\/>ISR\ \&\ (\_\_FLAG\_\_))\ ==\ (\_\_FLAG\_\_))}}
+\DoxyCodeLine{01822\ }
+\DoxyCodeLine{01836\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_CLEAR\_FLAG(\_\_FLAG\_\_)\ \ \ \ \ do\ \{\ \(\backslash\)}}
+\DoxyCodeLine{01837\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ if(((\_\_FLAG\_\_)\ \&\ RCC\_CRS\_FLAG\_ERROR\_MASK)\ !=\ 0U)\ \(\backslash\)}}
+\DoxyCodeLine{01838\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}}
+\DoxyCodeLine{01839\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ WRITE\_REG(CRS-\/>ICR,\ CRS\_ICR\_ERRC\ |\ ((\_\_FLAG\_\_)\ \&\ \string~RCC\_CRS\_FLAG\_ERROR\_MASK));\ \(\backslash\)}}
+\DoxyCodeLine{01840\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}}
+\DoxyCodeLine{01841\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ else\ \(\backslash\)}}
+\DoxyCodeLine{01842\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}}
+\DoxyCodeLine{01843\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ WRITE\_REG(CRS-\/>ICR,\ (\_\_FLAG\_\_));\ \(\backslash\)}}
+\DoxyCodeLine{01844\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}}
+\DoxyCodeLine{01845\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while(0)}}
+\DoxyCodeLine{01846\ }
+\DoxyCodeLine{01852\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_FREQ\_ERROR\_COUNTER\_ENABLE()\ SET\_BIT(CRS-\/>CR,\ CRS\_CR\_CEN)}}
+\DoxyCodeLine{01853\ }
+\DoxyCodeLine{01858\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_FREQ\_ERROR\_COUNTER\_DISABLE()\ \ CLEAR\_BIT(CRS-\/>CR,\ CRS\_CR\_CEN)}}
+\DoxyCodeLine{01859\ }
+\DoxyCodeLine{01865\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_AUTOMATIC\_CALIB\_ENABLE()\ \ SET\_BIT(CRS-\/>CR,\ CRS\_CR\_AUTOTRIMEN)}}
+\DoxyCodeLine{01866\ }
+\DoxyCodeLine{01871\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_AUTOMATIC\_CALIB\_DISABLE()\ \ CLEAR\_BIT(CRS-\/>CR,\ CRS\_CR\_AUTOTRIMEN)}}
+\DoxyCodeLine{01872\ }
+\DoxyCodeLine{01883\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_CRS\_RELOADVALUE\_CALCULATE(\_\_FTARGET\_\_,\ \_\_FSYNC\_\_)\ \ (((\_\_FTARGET\_\_)\ /\ (\_\_FSYNC\_\_))\ -\/\ 1)}}
+\DoxyCodeLine{01884\ }
+\DoxyCodeLine{01885\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ CRS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01886\ }
+\DoxyCodeLine{01887\ }
+\DoxyCodeLine{01888\ \textcolor{preprocessor}{\#if\ defined(RCC\_CR\_HSIOUTEN)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01892\ }
+\DoxyCodeLine{01893\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_HSI\_OUT\_ENABLE()\ \ \ SET\_BIT(RCC-\/>CR,\ RCC\_CR\_HSIOUTEN)}}
+\DoxyCodeLine{01894\ }
+\DoxyCodeLine{01898\ }
+\DoxyCodeLine{01899\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_HSI\_OUT\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>CR,\ RCC\_CR\_HSIOUTEN)}}
+\DoxyCodeLine{01900\ }
+\DoxyCodeLine{01901\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ RCC\_CR\_HSIOUTEN\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01902\ }
+\DoxyCodeLine{01903\ \textcolor{preprocessor}{\#if\ defined(STM32L053xx)\ ||\ defined(STM32L063xx)\ ||\ defined(STM32L073xx)\ ||\ defined(STM32L083xx)\(\backslash\)}}
+\DoxyCodeLine{01904\ \textcolor{preprocessor}{\ \ \ \ \ ||\ defined(STM32L052xx)\ ||\ defined(STM32L062xx)\ ||\ defined(STM32L072xx)\ ||\ defined(STM32L082xx)}}
+\DoxyCodeLine{01905\ }
+\DoxyCodeLine{01913\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_HSI48\_ENABLE()\ \ do\ \{\ SET\_BIT(RCC-\/>CRRCR,\ RCC\_CRRCR\_HSI48ON);\ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{01914\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SET\_BIT(RCC-\/>APB2ENR,\ RCC\_APB2ENR\_SYSCFGEN);\ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{01915\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SET\_BIT(SYSCFG-\/>CFGR3,\ SYSCFG\_CFGR3\_ENREF\_HSI48);\ \ \(\backslash\)}}
+\DoxyCodeLine{01916\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while\ (0)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01920\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_HSI48\_DISABLE()\ \ do\ \{\ CLEAR\_BIT(RCC-\/>CRRCR,\ RCC\_CRRCR\_HSI48ON);\ \ \ \(\backslash\)}}
+\DoxyCodeLine{01921\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CLEAR\_BIT(SYSCFG-\/>CFGR3,\ SYSCFG\_CFGR3\_ENREF\_HSI48);\ \ \(\backslash\)}}
+\DoxyCodeLine{01922\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while\ (0)}}
+\DoxyCodeLine{01923\ }
+\DoxyCodeLine{01929\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_GET\_HSI48\_STATE()\ \(\backslash\)}}
+\DoxyCodeLine{01930\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (((uint32\_t)(READ\_BIT(RCC-\/>CRRCR,\ RCC\_CRRCR\_HSI48ON))\ !=\ 0U)\ ?\ RCC\_HSI48\_ON\ :\ RCC\_HSI48\_OFF)}}
+\DoxyCodeLine{01931\ }
+\DoxyCodeLine{01935\ }
+\DoxyCodeLine{01936\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_HSI48M\_DIV6\_OUT\_ENABLE()\ \ \ SET\_BIT(RCC-\/>CR,\ RCC\_CRRCR\_HSI48DIV6OUTEN)}}
+\DoxyCodeLine{01937\ \textcolor{preprocessor}{\#define\ \_\_HAL\_RCC\_HSI48M\_DIV6\_OUT\_DISABLE()\ \ CLEAR\_BIT(RCC-\/>CR,\ RCC\_CRRCR\_HSI48DIV6OUTEN)}}
+\DoxyCodeLine{01938\ }
+\DoxyCodeLine{01939\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ STM32L071xx\ \ ||\ \ STM32L081xx\ \ ||\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01940\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L072xx\ \ ||\ \ STM32L082xx\ \ ||\ */}}
+\DoxyCodeLine{01941\ \ \ \ \ \ \ \ \textcolor{comment}{/*\ STM32L073xx\ \ ||\ \ STM32L083xx\ \ \ \ \ */}}
+\DoxyCodeLine{01942\ }
+\DoxyCodeLine{01943\ }
+\DoxyCodeLine{01947\ }
+\DoxyCodeLine{01948\ \textcolor{comment}{/*\ Exported\ functions\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{01952\ }
+\DoxyCodeLine{01956\ }
+\DoxyCodeLine{01957\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___r_c_c_ex___exported___functions___group1_ga0c0f61a1e2f47cc81bc43d83ba3e0d95}{HAL\_RCCEx\_PeriphCLKConfig}}(\doxymbox{\hyperlink{struct_r_c_c___periph_c_l_k_init_type_def}{RCC\_PeriphCLKInitTypeDef}}\ \ *PeriphClkInit);}
+\DoxyCodeLine{01958\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___r_c_c_ex___exported___functions___group1_ga754fc5136c63ad52b7c459aafc8a3927}{HAL\_RCCEx\_GetPeriphCLKConfig}}(\doxymbox{\hyperlink{struct_r_c_c___periph_c_l_k_init_type_def}{RCC\_PeriphCLKInitTypeDef}}\ \ *PeriphClkInit);}
+\DoxyCodeLine{01959\ uint32\_t\ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___r_c_c_ex___exported___functions___group1_ga14acaeb88163a6bb0839470b753ba1bd}{HAL\_RCCEx\_GetPeriphCLKFreq}}(uint32\_t\ PeriphClk);}
+\DoxyCodeLine{01960\ }
+\DoxyCodeLine{01961\ }
+\DoxyCodeLine{01962\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___r_c_c_ex___exported___functions___group1_ga7d237da5647613e86a997794b864f0fa}{HAL\_RCCEx\_EnableLSECSS}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01963\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___r_c_c_ex___exported___functions___group1_gae5959cd3a8acfbed2c967f7b2336151c}{HAL\_RCCEx\_DisableLSECSS}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01964\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___r_c_c_ex___exported___functions___group1_ga8ddfc54f96412cceafa11f4a6389e261}{HAL\_RCCEx\_EnableLSECSS\_IT}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01965\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___r_c_c_ex___exported___functions___group1_ga88a422344cd65e2eda4107252c1fc749}{HAL\_RCCEx\_LSECSS\_IRQHandler}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01966\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___r_c_c_ex___exported___functions___group1_ga6a0c850cc08b2788116cf0c2bf993778}{HAL\_RCCEx\_LSECSS\_Callback}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01967\ }
+\DoxyCodeLine{01968\ }
+\DoxyCodeLine{01969\ \textcolor{preprocessor}{\#if\ defined(SYSCFG\_CFGR3\_ENREF\_HSI48)}}
+\DoxyCodeLine{01970\ \textcolor{keywordtype}{void}\ HAL\_RCCEx\_EnableHSI48\_VREFINT(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01971\ \textcolor{keywordtype}{void}\ HAL\_RCCEx\_DisableHSI48\_VREFINT(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01972\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ SYSCFG\_CFGR3\_ENREF\_HSI48\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01973\ }
+\DoxyCodeLine{01977\ }
+\DoxyCodeLine{01978\ \textcolor{preprocessor}{\#if\ defined(CRS)}}
+\DoxyCodeLine{01979\ }
+\DoxyCodeLine{01983\ }
+\DoxyCodeLine{01984\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ HAL\_RCCEx\_CRSConfig(RCC\_CRSInitTypeDef\ *pInit);}
+\DoxyCodeLine{01985\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ HAL\_RCCEx\_CRSSoftwareSynchronizationGenerate(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01986\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ HAL\_RCCEx\_CRSGetSynchronizationInfo(RCC\_CRSSynchroInfoTypeDef\ *pSynchroInfo);}
+\DoxyCodeLine{01987\ uint32\_t\ \ \ \ \ \ \ \ \ \ HAL\_RCCEx\_CRSWaitSynchronization(uint32\_t\ Timeout);}
+\DoxyCodeLine{01988\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ HAL\_RCCEx\_CRS\_IRQHandler(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01989\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ HAL\_RCCEx\_CRS\_SyncOkCallback(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01990\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ HAL\_RCCEx\_CRS\_SyncWarnCallback(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01991\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ HAL\_RCCEx\_CRS\_ExpectedSyncCallback(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{01992\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ HAL\_RCCEx\_CRS\_ErrorCallback(uint32\_t\ Error);}
+\DoxyCodeLine{01993\ }
+\DoxyCodeLine{01997\ }
+\DoxyCodeLine{01998\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ CRS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01999\ }
+\DoxyCodeLine{02003\ }
+\DoxyCodeLine{02007\ }
+\DoxyCodeLine{02011\ }
+\DoxyCodeLine{02012\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{02013\ \}}
+\DoxyCodeLine{02014\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{02015\ }
+\DoxyCodeLine{02016\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ \_\_STM32L0xx\_HAL\_RCC\_EX\_H\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{02017\ }
+\DoxyCodeLine{02018\ }
+
+\end{DoxyCode}

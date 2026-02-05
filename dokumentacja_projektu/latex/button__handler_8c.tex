@@ -1,0 +1,32 @@
+\doxysection{signals\+\_\+generator/\+core/\+\+Src/\+button\+\_\+handler.c File Reference}
+\hypertarget{button__handler_8c}{}\label{button__handler_8c}\index{signals\_generator/core/Src/button\_handler.c@{signals\_generator/core/Src/button\_handler.c}}
+
+
+Obsługa przycisków interfejsu.  
+
+
+{\ttfamily \+\#include "{}button\+\_\+handler.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{button__handler_8c_a7407fdb8383362aabd0aafa5c6703944}{Button\+\_\+\+On\+Interrupt}} (\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \texorpdfstring{$\ast$}{*}btn)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Obsługa przycisków interfejsu. 
+
+\begin{DoxyAuthor}{Authors}
+:\+ Kacper Konopacki
+\end{DoxyAuthor}
+Moduł przetwarza sygnały z przerwań zewnętrznych (EXTI). Wykorzystuje pomiar czasu systemowego (Systick), aby odfiltrować drgania styków oraz rozróżnić krótkie kliknięcie od długiego przytrzymania przycisku. 
+
+\label{doc-func-members}
+\Hypertarget{button__handler_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{button__handler_8c_a7407fdb8383362aabd0aafa5c6703944}\index{button\_handler.c@{button\_handler.c}!Button\_OnInterrupt@{Button\_OnInterrupt}}
+\index{Button\_OnInterrupt@{Button\_OnInterrupt}!button\_handler.c@{button\_handler.c}}
+\doxysubsubsection{\texorpdfstring{Button\_OnInterrupt()}{Button\_OnInterrupt()}}
+{\footnotesize\ttfamily \label{button__handler_8c_a7407fdb8383362aabd0aafa5c6703944} 
+void Button\+\_\+\+On\+Interrupt (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{struct_button__t}{Button\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{btn}{}\end{DoxyParamCaption})}
+

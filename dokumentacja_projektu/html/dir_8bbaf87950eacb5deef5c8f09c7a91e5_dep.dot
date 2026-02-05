@@ -1,0 +1,14 @@
+digraph "signals_generator/Drivers/CMSIS/Device/ST/STM32L0xx/Include"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  compound=true
+  subgraph clusterdir_597484ac65db6e44cf721743f0c29e49 {
+    graph [ bgcolor="#edf0f7", pencolor="grey50", label="STM32L0xx", fontname=Helvetica,fontsize=10 style="filled,dashed", URL="dir_597484ac65db6e44cf721743f0c29e49.html",tooltip=""]
+  dir_8bbaf87950eacb5deef5c8f09c7a91e5 [label="Include", fillcolor="#edf0f7", color="grey25", style="filled,bold", URL="dir_8bbaf87950eacb5deef5c8f09c7a91e5.html",tooltip=""];
+  }
+  dir_2cba3f72fcb44da3a62fe1add8ad0340 [label="Include", fillcolor="#edf0f7", color="grey50", style="filled", URL="dir_2cba3f72fcb44da3a62fe1add8ad0340.html",tooltip=""];
+  dir_8bbaf87950eacb5deef5c8f09c7a91e5->dir_2cba3f72fcb44da3a62fe1add8ad0340 [headlabel="1", labeldistance=1.5 headhref="dir_000009_000010.html" href="dir_000009_000010.html" color="steelblue1" fontcolor="steelblue1"];
+}

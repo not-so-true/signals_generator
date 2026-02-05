@@ -1,0 +1,68 @@
+\doxysection{signals\+\_\+generator/\+\+Drivers/\+\+STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver/\+\+Inc/\+stm32l0xx\+\_\+hal\+\_\+tim\+\_\+ex.h File Reference}
+\hypertarget{stm32l0xx__hal__tim__ex_8h}{}\label{stm32l0xx__hal__tim__ex_8h}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_tim\_ex.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_tim\_ex.h}}
+
+
+Header file of TIM HAL Extended module.  
+
+
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal\+\_\+def.\+h"{}}\newline
+Include dependency graph for stm32l0xx\+\_\+hal\+\_\+tim\+\_\+ex.\+h:\+
+% FIG 0
+This graph shows which files directly or indirectly include this file:\+
+% FIG 1
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_gaea1ae9fa7c8f17fb952333d22291cd66}{TIM2\+\_\+\+ETR\+\_\+\+GPIO}}~0x00000000U
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_ga9735d5ce0f4731ee826e8a6ca2163f91}{TIM2\+\_\+\+ETR\+\_\+\+HSI16}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga2a26dddb973a996c4ebe85cf0f91e759}{TIM2\+\_\+\+OR\+\_\+\+ETR\+\_\+\+RMP\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga38f0ab01507fec6fbc3c6879ba7bdecb}{TIM2\+\_\+\+OR\+\_\+\+ETR\+\_\+\+RMP\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_ga3394dbaf3b1f8efa93616ffa8a82a1a1}{TIM2\+\_\+\+ETR\+\_\+\+LSE}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaf80e400e6d0651220a22e5948de5c36f}{TIM2\+\_\+\+OR\+\_\+\+ETR\+\_\+\+RMP\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga38f0ab01507fec6fbc3c6879ba7bdecb}{TIM2\+\_\+\+OR\+\_\+\+ETR\+\_\+\+RMP\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_gaee405a2b4ca264e8c570d7b58a05875a}{TIM2\+\_\+\+TI4\+\_\+\+GPIO}}~0x00000000U
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_ga332dd3f16c7df2710b2be74d41402ece}{TIM21\+\_\+\+ETR\+\_\+\+GPIO}}~0x00000000U
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_ga3b4d9f1191e392b6bc3b53db5aaf9b94}{TIM21\+\_\+\+ETR\+\_\+\+LSE}}~\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gae7846af64a6436f5fc9844fe3f7eec74}{TIM21\+\_\+\+OR\+\_\+\+ETR\+\_\+\+RMP}}
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_ga739d492b11844bc9a6297fddb58dec4f}{TIM21\+\_\+\+TI1\+\_\+\+GPIO}}~0x00000000U
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_ga11d54c87c6db2277d228923807ef1c3a}{TIM21\+\_\+\+TI1\+\_\+\+MCO}}~\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gae47355d37433be539be0edc989631238}{TIM21\+\_\+\+OR\+\_\+\+TI1\+\_\+\+RMP}}
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_gac9a4627162f5883944ec9f7ad9f5c30a}{TIM21\+\_\+\+TI1\+\_\+\+RTC\+\_\+\+WKUT\+\_\+\+IT}}~\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0e390415b3fa3c9e147f6e34a09b875b}{TIM21\+\_\+\+OR\+\_\+\+TI1\+\_\+\+RMP\+\_\+0}}
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_gac687f79b011cbf315c80c3e82ea4595a}{TIM21\+\_\+\+TI1\+\_\+\+HSE\+\_\+\+RTC}}~\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga9bc768d540e6e0c8654f6e593f3ca340}{TIM21\+\_\+\+OR\+\_\+\+TI1\+\_\+\+RMP\+\_\+1}}
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_ga787e4ef4c08cbd1706dabb07a672ed4c}{TIM21\+\_\+\+TI1\+\_\+\+MSI}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0e390415b3fa3c9e147f6e34a09b875b}{TIM21\+\_\+\+OR\+\_\+\+TI1\+\_\+\+RMP\+\_\+0}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga9bc768d540e6e0c8654f6e593f3ca340}{TIM21\+\_\+\+OR\+\_\+\+TI1\+\_\+\+RMP\+\_\+1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_ga782a0b97a6360903216ef19762f5c9c2}{TIM21\+\_\+\+TI1\+\_\+\+LSE}}~\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0f457ff60eeda6ce10c9e21b42e1f0df}{TIM21\+\_\+\+OR\+\_\+\+TI1\+\_\+\+RMP\+\_\+2}}
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_gaffdb37165d616c6ce8b0ce874e6d6008}{TIM21\+\_\+\+TI1\+\_\+\+LSI}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0f457ff60eeda6ce10c9e21b42e1f0df}{TIM21\+\_\+\+OR\+\_\+\+TI1\+\_\+\+RMP\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0e390415b3fa3c9e147f6e34a09b875b}{TIM21\+\_\+\+OR\+\_\+\+TI1\+\_\+\+RMP\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___remap_ga52276cd608e6542a7235690cf6e2c09c}{TIM21\+\_\+\+TI2\+\_\+\+GPIO}}~0x00000000U
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___private___macros_ga6be09fe63ef6e6b471948138fb2e6832}{IS\+\_\+\+TIM\+\_\+\+REMAP}}(\+\_\+\+\_\+\+INSTANCE\+\_\+\+\_\+,  \+\_\+\+\_\+\+TIM\+\_\+\+REMAP\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___t_i_m_ex___private___macros_ga080e96375cab8d30b2cf5e238fa8df8c}{IS\+\_\+\+CHANNEL\+\_\+\+AVAILABLE}}(\+\_\+\+\_\+\+INSTANCE\+\_\+\+\_\+,  \+\_\+\+\_\+\+CHANNEL\+\_\+\+\_\+)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___t_i_m_ex___exported___functions___group5_ga772129e4fa76d4af34b9b6913698d3c8}{HAL\+\_\+\+TIMEx\+\_\+\+Master\+Config\+Synchronization}} (\doxymbox{\hyperlink{struct_t_i_m___handle_type_def}{TIM\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}htim, const \doxymbox{\hyperlink{struct_t_i_m___master_config_type_def}{TIM\+\_\+\+Master\+Config\+Type\+Def}} \texorpdfstring{$\ast$}{*}s\+Master\+Config)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___t_i_m_ex___exported___functions___group5_ga683118282daf3aa2e319eb8eea93af31}{HAL\+\_\+\+TIMEx\+\_\+\+Remap\+Config}} (\doxymbox{\hyperlink{struct_t_i_m___handle_type_def}{TIM\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}htim, uint32\+\_\+t Remap)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Header file of TIM HAL Extended module. 
+
+\begin{DoxyAuthor}{Author}
+MCD Application Team 
+\end{DoxyAuthor}
+\begin{DoxyAttention}{Attention}
+
+\end{DoxyAttention}
+Copyright (c) 2016 STMicroelectronics. All rights reserved.
+
+This software is licensed under terms that can be found in the LICENSE file in the root directory of this software component. If no LICENSE file comes with this software, it is provided AS-\/\+IS. 

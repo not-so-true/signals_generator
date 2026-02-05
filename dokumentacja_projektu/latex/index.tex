@@ -1,0 +1,33 @@
+\chapter{Strona główna dokumentacji }
+\hypertarget{index}{}\label{index}\index{Strona główna dokumentacji@{Strona główna dokumentacji}}
+\hypertarget{index_intro_sec}{}\doxysection{\texorpdfstring{Wstęp}{Wstęp}}\label{index_intro_sec}
+Projekt realizuje cyfrowy generator sygnałów z wykorzystaniem mikrokontrolera STM32\+L073\+RZ (Nucleo-\/\+L073\+RZ). Urządzenie pozwala na generowanie podstawowych przebiegów okresowych oraz sygnałów arbitralnych definiowanych przez użytkownika. \hypertarget{index_features_sec}{}\doxysection{\texorpdfstring{Kluczowe funkcjonalności}{Kluczowe funkcjonalności}}\label{index_features_sec}
+
+\begin{DoxyItemize}
+\item {\bfseries{Generowanie sygnałów:\+}} sinus, trójkąt (z regulacją wypełnienia), prostokąt (sprzętowy PWM) oraz arbitralny.
+\item {\bfseries{Interfejs użytkownika:\+}} Obsługa wyświetlacza LCD 16x2 (I2C) oraz enkoderaz przyciskami nawigacyjnymi.
+\item {\bfseries{Pamięć:\+}} Zapis i odczyt konfiguracji trzech slotów użytkownika w zewnętrznej pamięci EEPROM.
+\item {\bfseries{Komunikacja z PC:\+}} Możliwość przesyłania danych dla sygnału arbitralnego poprzez interfejs UART.
+\item Optymalizacja jakości sygnału poprzez dynamiczną zmianę częstotliwości próbkowania (ARR) lub liczby próbek.
+\end{DoxyItemize}\hypertarget{index_hardware_sec}{}\doxysection{\texorpdfstring{Wykorzystane peryferia:\+}{Wykorzystane peryferia:\+}}\label{index_hardware_sec}
+
+\begin{DoxyItemize}
+\item {\bfseries{DAC + DMA:\+}} Bezobsługowe wystawianie próbek sygnału na wyjście analogowe.
+\item {\bfseries{TIM2 \& TIM6:\+}} Precyzyjne taktowanie generacji oraz sprzętowy PWM.
+\item {\bfseries{TIM3}} Odczyt enkodera.
+\item {\bfseries{ADC:\+}} Pomiar napięcia referencyjnego VREF w celu kalibracji wyjścia.
+\item {\bfseries{I2C:\+}} Komunikacja z wyświetlaczem oraz pamięcią nieulotną.
+\item {\bfseries{UART}} Komunikacja z PC w celu przesyłania przebiegów arbitralnych.
+\item {\bfseries{GPIO}} Obsługa przycisków interfejsu na zasadzie przerwań. 
+\end{DoxyItemize}\hypertarget{index_authors_sec}{}\doxysection{\texorpdfstring{Autorzy}{Autorzy}}\label{index_authors_sec}
+
+\begin{DoxyItemize}
+\item Kacper Konopacki
+\item Kamil Tokarski
+\end{DoxyItemize}\hypertarget{index_Wersja}{}\doxysection{\texorpdfstring{Wersja}{Wersja}}\label{index_Wersja}
+\begin{DoxyVersion}{Version}
+1.\+10 -\/ Wersja finalna 
+\end{DoxyVersion}
+\begin{DoxyDate}{Date}
+2026-\/01-\/28 
+\end{DoxyDate}

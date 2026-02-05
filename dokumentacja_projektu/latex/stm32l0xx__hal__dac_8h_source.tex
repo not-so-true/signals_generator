@@ -1,0 +1,289 @@
+\doxysection{stm32l0xx\+\_\+hal\+\_\+dac.\+h}
+\hypertarget{stm32l0xx__hal__dac_8h_source}{}\label{stm32l0xx__hal__dac_8h_source}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_dac.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_dac.h}}
+\doxymbox{\hyperlink{stm32l0xx__hal__dac_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{comment}{/*\ Define\ to\ prevent\ recursive\ inclusion\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#ifndef\ \_\_STM32L0xx\_HAL\_DAC\_H}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#define\ \_\_STM32L0xx\_HAL\_DAC\_H}}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{00024\ \ \textcolor{keyword}{extern}\ \textcolor{stringliteral}{"{}C"{}}\ \{}
+\DoxyCodeLine{00025\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00026\ \ \ \ }
+\DoxyCodeLine{00027\ \textcolor{preprocessor}{\#if\ !defined\ (STM32L010xB)\ \&\&\ !defined\ (STM32L010x8)\ \&\&\ !defined\ (STM32L010x6)\ \&\&\ !defined\ (STM32L010x4)\ \&\&\ !defined\ (STM32L011xx)\ \&\&\ !defined\ (STM32L021xx)\ \&\&\ !defined\ (STM32L031xx)\ \&\&\ !defined\ (STM32L041xx)\ \&\&\ !defined\ (STM32L051xx)\ \&\&\ !defined\ (STM32L071xx)\ \&\&\ !defined\ (STM32L081xx)}}
+\DoxyCodeLine{00028\ \ \ \ }
+\DoxyCodeLine{00029\ \textcolor{comment}{/*\ Includes\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00030\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{stm32l0xx__hal__def_8h}{stm32l0xx\_hal\_def.h}}"{}}}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \textcolor{comment}{/*\ Exported\ types\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00045\ \ }
+\DoxyCodeLine{00049\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}}
+\DoxyCodeLine{00050\ \{}
+\DoxyCodeLine{00051\ \ \ \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a225221a33734e3bfaf96837205e9284a}{HAL\_DAC\_STATE\_RESET}}\ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x00U,\ \ }
+\DoxyCodeLine{00052\ \ \ \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a1aa309188f7914d5f784844845e2fea1}{HAL\_DAC\_STATE\_READY}}\ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x01U,\ \ }
+\DoxyCodeLine{00053\ \ \ \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5affada80e942967574be53057d5605972}{HAL\_DAC\_STATE\_BUSY}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x02U,\ \ }
+\DoxyCodeLine{00054\ \ \ \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a3c2698f346b203536a01b437f52e4215}{HAL\_DAC\_STATE\_TIMEOUT}}\ \ \ \ \ \ \ \ \ \ \ =\ 0x03U,\ \ }
+\DoxyCodeLine{00055\ \ \ \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a83347a132e56df40341053a475360d9f}{HAL\_DAC\_STATE\_ERROR}}\ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x04U\ \ \ }
+\DoxyCodeLine{00056\ \ }
+\DoxyCodeLine{00057\ \}\doxymbox{\hyperlink{group___d_a_c___exported___types_ga4e917340aba1cc3afd4e9a7fef15e4a5}{HAL\_DAC\_StateTypeDef}};}
+\DoxyCodeLine{00058\ \ \ }
+\DoxyCodeLine{00062\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ ==\ 1)}}
+\DoxyCodeLine{00063\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef}
+\DoxyCodeLine{00064\ \#else}
+\DoxyCodeLine{00065\ typedef\ struct}
+\DoxyCodeLine{00066\ \#endif}
+\DoxyCodeLine{00067\ \{}
+\DoxyCodeLine{00068\ \ \ \doxymbox{\hyperlink{struct_d_a_c___type_def}{DAC\_TypeDef}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ *\doxymbox{\hyperlink{struct_d_a_c___handle_type_def_ac25a3f9270f3e98c4104361209ed1a49}{Instance}};\ \ \ \ \ }
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00070\ \ \ \doxymbox{\hyperlink{core__armv8mbl_8h_aec43007d9998a0a0e01faede4133d6be}{\_\_IO}}\ \doxymbox{\hyperlink{group___d_a_c___exported___types_ga4e917340aba1cc3afd4e9a7fef15e4a5}{HAL\_DAC\_StateTypeDef}}\ \ \ \doxymbox{\hyperlink{struct_d_a_c___handle_type_def_a3e25489ceea69107572037728e9ac5f3}{State}};\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00072\ \ \ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_ab367482e943333a1299294eadaad284b}{HAL\_LockTypeDef}}\ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{struct_d_a_c___handle_type_def_a6a7c2021d574c0e6a0aba35be03cf572}{Lock}};\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00074\ \ \ \doxymbox{\hyperlink{group___d_m_a___exported___types_ga41b754a906b86bce54dc79938970138b}{DMA\_HandleTypeDef}}\ \ \ \ \ \ \ \ \ \ \ *\doxymbox{\hyperlink{struct_d_a_c___handle_type_def_afaf7fe475f68a08ab6d832c871c5dc10}{DMA\_Handle1}};\ \ }
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \textcolor{preprocessor}{\#if\ defined\ (DAC\_CHANNEL2\_SUPPORT)}}
+\DoxyCodeLine{00077\ \ \ \doxymbox{\hyperlink{group___d_m_a___exported___types_ga41b754a906b86bce54dc79938970138b}{DMA\_HandleTypeDef}}\ \ \ \ \ \ \ \ \ \ \ *DMA\_Handle2;\ \ \ }
+\DoxyCodeLine{00078\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00080\ \ \ \doxymbox{\hyperlink{core__armv8mbl_8h_aec43007d9998a0a0e01faede4133d6be}{\_\_IO}}\ uint32\_t\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{struct_d_a_c___handle_type_def_ae0b1350155ba53babd8797c4e0c8bd0b}{ErrorCode}};\ \ \ \ \ }
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00082\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ ==\ 1)}}
+\DoxyCodeLine{00083\ \ \ void\ (*\ ConvCpltCallbackCh1)\ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00084\ \ \ void\ (*\ ConvHalfCpltCallbackCh1)\ \ \ \ \ \ \ \ (\textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00085\ \ \ void\ (*\ ErrorCallbackCh1)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00086\ \ \ void\ (*\ DMAUnderrunCallbackCh1)\ \ \ \ \ \ \ \ \ (\textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00087\ \ \ void\ (*\ ConvCpltCallbackCh2)\ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00088\ \ \ void\ (*\ ConvHalfCpltCallbackCh2)\ \ \ \ \ \ \ \ (\textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00089\ \ \ void\ (*\ ErrorCallbackCh2)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00090\ \ \ void\ (*\ DMAUnderrunCallbackCh2)\ \ \ \ \ \ \ \ \ (\textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});\ }
+\DoxyCodeLine{00091\ }
+\DoxyCodeLine{00092\ \ \ void\ (*\ MspInitCallback)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00093\ \ \ void\ (*\ MspDeInitCallback\ )\ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{keyword}{struct\ }\_\_DAC\_HandleTypeDef\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});\ }
+\DoxyCodeLine{00094\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ */}\textcolor{preprocessor}{\ }}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00096\ \}\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}};}
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00101\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00102\ \{}
+\DoxyCodeLine{00103\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_d_a_c___channel_conf_type_def_afe5fa571464a45c9e1cc3315ad8afd83}{DAC\_Trigger}};\ \ \ \ \ \ \ }
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00106\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_d_a_c___channel_conf_type_def_ac60479c6788d3c4c527ff3e719516c91}{DAC\_OutputBuffer}};\ \ }
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00109\ \}\doxymbox{\hyperlink{struct_d_a_c___channel_conf_type_def}{DAC\_ChannelConfTypeDef}};}
+\DoxyCodeLine{00110\ }
+\DoxyCodeLine{00111\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ ==\ 1)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00115\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}}
+\DoxyCodeLine{00116\ \{}
+\DoxyCodeLine{00117\ \ \ HAL\_DAC\_CH1\_COMPLETE\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x00U,\ \ }
+\DoxyCodeLine{00118\ \ \ HAL\_DAC\_CH1\_HALF\_COMPLETE\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ =\ 0x01U,\ \ }
+\DoxyCodeLine{00119\ \ \ HAL\_DAC\_CH1\_ERROR\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x02U,\ \ }
+\DoxyCodeLine{00120\ \ \ HAL\_DAC\_CH1\_UNDERRUN\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x03U,\ \ }
+\DoxyCodeLine{00121\ \ \ HAL\_DAC\_CH2\_COMPLETE\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x04U,\ \ }
+\DoxyCodeLine{00122\ \ \ HAL\_DAC\_CH2\_HALF\_COMPLETE\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ =\ 0x05U,\ \ }
+\DoxyCodeLine{00123\ \ \ HAL\_DAC\_CH2\_ERROR\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x06U,\ \ }
+\DoxyCodeLine{00124\ \ \ HAL\_DAC\_CH2\_UNDERRUN\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x07U,\ \ }
+\DoxyCodeLine{00125\ \ \ HAL\_DAC\_MSP\_INIT\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x08U,\ \ }
+\DoxyCodeLine{00126\ \ \ HAL\_DAC\_MSP\_DEINIT\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x09U,\ \ }
+\DoxyCodeLine{00127\ \ \ HAL\_DAC\_ALL\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x0AU\ \ \ }
+\DoxyCodeLine{00128\ \}HAL\_DAC\_CallbackIDTypeDef;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00129\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00133\ \textcolor{keyword}{typedef}\ void\ (*pDAC\_CallbackTypeDef)(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00134\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00135\ }
+\DoxyCodeLine{00139\ }
+\DoxyCodeLine{00140\ \textcolor{comment}{/*\ Exported\ constants\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00141\ \ \ }
+\DoxyCodeLine{00145\ }
+\DoxyCodeLine{00149\ \textcolor{preprocessor}{\#define\ \ HAL\_DAC\_ERROR\_NONE\ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00U\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00150\ \textcolor{preprocessor}{\#define\ \ HAL\_DAC\_ERROR\_DMAUNDERRUNCH1\ \ \ \ 0x01U\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00151\ \textcolor{preprocessor}{\#if\ defined\ (DAC\_CHANNEL2\_SUPPORT)}}
+\DoxyCodeLine{00152\ \textcolor{preprocessor}{\#define\ \ HAL\_DAC\_ERROR\_DMAUNDERRUNCH2\ \ \ \ 0x02U\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00153\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00154\ \textcolor{preprocessor}{\#define\ \ HAL\_DAC\_ERROR\_DMA\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x04U\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00155\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ ==\ 1)}}
+\DoxyCodeLine{00156\ \textcolor{preprocessor}{\#define\ HAL\_DAC\_ERROR\_INVALID\_CALLBACK\ \ \ 0x10U\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00157\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00158\ }
+\DoxyCodeLine{00162\ }
+\DoxyCodeLine{00166\ \textcolor{preprocessor}{\#define\ DAC\_TRIGGER\_NONE\ \ \ \ \ \ \ (0x00000000U)\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00167\ \textcolor{preprocessor}{\#define\ DAC\_TRIGGER\_T6\_TRGO\ \ \ \ (\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DAC\_CR\_TEN1)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00168\ \textcolor{preprocessor}{\#define\ DAC\_TRIGGER\_T21\_TRGO\ \ \ ((uint32\_t)(\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DAC\_CR\_TSEL1\_1\ |\ DAC\_CR\_TSEL1\_0\ |\ DAC\_CR\_TEN1))\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00169\ \textcolor{preprocessor}{\#define\ DAC\_TRIGGER\_T2\_TRGO\ \ \ \ ((uint32\_t)(DAC\_CR\_TSEL1\_2\ |\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DAC\_CR\_TEN1))\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00170\ \textcolor{preprocessor}{\#define\ DAC\_TRIGGER\_EXT\_IT9\ \ \ \ ((uint32\_t)(DAC\_CR\_TSEL1\_2\ |\ DAC\_CR\_TSEL1\_1\ |\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DAC\_CR\_TEN1))\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00171\ \textcolor{preprocessor}{\#define\ DAC\_TRIGGER\_SOFTWARE\ \ \ ((uint32\_t)(DAC\_CR\_TSEL1\_2\ |\ DAC\_CR\_TSEL1\_1\ |\ DAC\_CR\_TSEL1\_0\ |\ DAC\_CR\_TEN1))\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00172\ }
+\DoxyCodeLine{00173\ \textcolor{preprocessor}{\#if\ defined\ (DAC\_CHANNEL2\_SUPPORT)}}
+\DoxyCodeLine{00174\ \textcolor{preprocessor}{\#define\ DAC\_TRIGGER\_T3\_TRGO\ \ \ \ ((uint32\_t)(\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DAC\_CR\_TSEL1\_0\ |\ DAC\_CR\_TEN1))\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00175\ \textcolor{preprocessor}{\#define\ DAC\_TRIGGER\_T3\_CH3\ \ \ \ \ ((uint32\_t)(\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DAC\_CR\_TSEL1\_1\ |\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DAC\_CR\_TEN1))\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00176\ \textcolor{preprocessor}{\#define\ DAC\_TRIGGER\_T7\_TRGO\ \ \ \ ((uint32\_t)(DAC\_CR\_TSEL1\_2\ |\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DAC\_CR\_TSEL1\_0\ |\ DAC\_CR\_TEN1))\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00177\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00178\ }
+\DoxyCodeLine{00179\ \textcolor{preprocessor}{\#if\ defined\ (DAC\_CHANNEL2\_SUPPORT)}}
+\DoxyCodeLine{00180\ \textcolor{preprocessor}{\#define\ IS\_DAC\_TRIGGER(TRIGGER)\ (((TRIGGER)\ ==\ DAC\_TRIGGER\_NONE)\ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00181\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_T6\_TRGO)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00182\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_T3\_TRGO)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00183\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_T3\_CH3)\ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00184\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_T7\_TRGO)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00185\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_T21\_TRGO)\ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00186\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_T2\_TRGO)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00187\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_EXT\_IT9)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00188\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_SOFTWARE))}}
+\DoxyCodeLine{00189\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00190\ \textcolor{preprocessor}{\#define\ IS\_DAC\_TRIGGER(TRIGGER)\ (((TRIGGER)\ ==\ DAC\_TRIGGER\_NONE)\ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00191\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_T6\_TRGO)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00192\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_T21\_TRGO)\ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00193\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_T2\_TRGO)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00194\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_EXT\_IT9)\ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00195\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TRIGGER)\ ==\ DAC\_TRIGGER\_SOFTWARE))}}
+\DoxyCodeLine{00196\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ DAC\_CHANNEL2\_SUPPORT\ */}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00200\ }
+\DoxyCodeLine{00204\ \textcolor{preprocessor}{\#define\ DAC\_OUTPUTBUFFER\_ENABLE\ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00205\ \textcolor{preprocessor}{\#define\ DAC\_OUTPUTBUFFER\_DISABLE\ \ \ \ \ \ \ \ \ \ \ (DAC\_CR\_BOFF1)}}
+\DoxyCodeLine{00206\ }
+\DoxyCodeLine{00207\ \textcolor{preprocessor}{\#define\ IS\_DAC\_OUTPUT\_BUFFER\_STATE(STATE)\ (((STATE)\ ==\ DAC\_OUTPUTBUFFER\_ENABLE)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00208\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((STATE)\ ==\ DAC\_OUTPUTBUFFER\_DISABLE))}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00212\ }
+\DoxyCodeLine{00216\ \textcolor{preprocessor}{\#define\ DAC\_CHANNEL\_1\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00217\ \textcolor{preprocessor}{\#if\ defined\ (DAC\_CHANNEL2\_SUPPORT)}}
+\DoxyCodeLine{00218\ \textcolor{preprocessor}{\#define\ DAC\_CHANNEL\_2\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000010U)}}
+\DoxyCodeLine{00219\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00220\ }
+\DoxyCodeLine{00221\ \textcolor{preprocessor}{\#if\ defined\ (DAC\_CHANNEL2\_SUPPORT)}}
+\DoxyCodeLine{00222\ \textcolor{preprocessor}{\#define\ IS\_DAC\_CHANNEL(CHANNEL)\ (((CHANNEL)\ ==\ DAC\_CHANNEL\_1)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00223\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ DAC\_CHANNEL\_2))}}
+\DoxyCodeLine{00224\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00225\ \textcolor{preprocessor}{\#define\ IS\_DAC\_CHANNEL(CHANNEL)\ ((CHANNEL)\ ==\ DAC\_CHANNEL\_1)}}
+\DoxyCodeLine{00226\ \textcolor{preprocessor}{\#endif}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00230\ }
+\DoxyCodeLine{00234\ \textcolor{preprocessor}{\#define\ DAC\_ALIGN\_12B\_R\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00235\ \textcolor{preprocessor}{\#define\ DAC\_ALIGN\_12B\_L\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000004U)}}
+\DoxyCodeLine{00236\ \textcolor{preprocessor}{\#define\ DAC\_ALIGN\_8B\_R\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000008U)}}
+\DoxyCodeLine{00237\ }
+\DoxyCodeLine{00238\ \textcolor{preprocessor}{\#define\ IS\_DAC\_ALIGN(ALIGN)\ (((ALIGN)\ ==\ DAC\_ALIGN\_12B\_R)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00239\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ALIGN)\ ==\ DAC\_ALIGN\_12B\_L)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00240\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ALIGN)\ ==\ DAC\_ALIGN\_8B\_R))}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00244\ }
+\DoxyCodeLine{00248\ \textcolor{preprocessor}{\#define\ IS\_DAC\_DATA(DATA)\ ((DATA)\ <=\ 0xFFF0U)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00252\ \ }
+\DoxyCodeLine{00256\ \textcolor{preprocessor}{\#define\ DAC\_FLAG\_DMAUDR1\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (DAC\_SR\_DMAUDR1)}}
+\DoxyCodeLine{00257\ \textcolor{preprocessor}{\#if\ defined\ (DAC\_CHANNEL2\_SUPPORT)}}
+\DoxyCodeLine{00258\ \textcolor{preprocessor}{\#define\ DAC\_FLAG\_DMAUDR2\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (DAC\_SR\_DMAUDR2)\ \ \ }}
+\DoxyCodeLine{00259\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00260\ }
+\DoxyCodeLine{00264\ \ }
+\DoxyCodeLine{00268\ \textcolor{preprocessor}{\#define\ DAC\_IT\_DMAUDR1\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (DAC\_SR\_DMAUDR1)}}
+\DoxyCodeLine{00269\ \textcolor{preprocessor}{\#if\ defined\ (DAC\_CHANNEL2\_SUPPORT)}}
+\DoxyCodeLine{00270\ \textcolor{preprocessor}{\#define\ DAC\_IT\_DMAUDR2\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (DAC\_SR\_DMAUDR2)\ \ \ }}
+\DoxyCodeLine{00271\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00272\ }
+\DoxyCodeLine{00276\ }
+\DoxyCodeLine{00280\ }
+\DoxyCodeLine{00281\ \textcolor{comment}{/*\ Exported\ macro\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00282\ }
+\DoxyCodeLine{00286\ }
+\DoxyCodeLine{00291\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ ==\ 1)}}
+\DoxyCodeLine{00292\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DAC\_RESET\_HANDLE\_STATE(\_\_HANDLE\_\_)\ \ \ \ \ \ \ \ \ \ \ do\ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00293\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>State\ =\ HAL\_DAC\_STATE\_RESET;\ \(\backslash\)}}
+\DoxyCodeLine{00294\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>MspInitCallback\ =\ NULL;\ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00295\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>MspDeInitCallback\ =\ NULL;\ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00296\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while(0)}}
+\DoxyCodeLine{00297\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00298\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DAC\_RESET\_HANDLE\_STATE(\_\_HANDLE\_\_)\ ((\_\_HANDLE\_\_)-\/>State\ =\ HAL\_DAC\_STATE\_RESET)}}
+\DoxyCodeLine{00299\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00300\ }
+\DoxyCodeLine{00306\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DAC\_ENABLE(\_\_HANDLE\_\_,\ \_\_DAC\_CHANNEL\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{00307\ \textcolor{preprocessor}{SET\_BIT((\_\_HANDLE\_\_)-\/>Instance-\/>CR,\ (DAC\_CR\_EN1\ <<\ (\_\_DAC\_CHANNEL\_\_)))}}
+\DoxyCodeLine{00308\ }
+\DoxyCodeLine{00314\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DAC\_DISABLE(\_\_HANDLE\_\_,\ \_\_DAC\_CHANNEL\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{00315\ \textcolor{preprocessor}{CLEAR\_BIT((\_\_HANDLE\_\_)-\/>Instance-\/>CR,\ (DAC\_CR\_EN1\ <<\ (\_\_DAC\_CHANNEL\_\_)))}}
+\DoxyCodeLine{00316\ }
+\DoxyCodeLine{00317\ \ \ }
+\DoxyCodeLine{00318\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DAC\_ENABLE\_IT(\_\_HANDLE\_\_,\ \_\_INTERRUPT\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{00319\ \textcolor{preprocessor}{SET\_BIT((\_\_HANDLE\_\_)-\/>Instance-\/>CR,\ (\_\_INTERRUPT\_\_))}}
+\DoxyCodeLine{00320\ }
+\DoxyCodeLine{00321\ }
+\DoxyCodeLine{00327\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DAC\_DISABLE\_IT(\_\_HANDLE\_\_,\ \_\_INTERRUPT\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{00328\ \textcolor{preprocessor}{CLEAR\_BIT((\_\_HANDLE\_\_)-\/>Instance-\/>CR,\ (\_\_INTERRUPT\_\_))}}
+\DoxyCodeLine{00329\ }
+\DoxyCodeLine{00338\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DAC\_GET\_IT\_SOURCE(\_\_HANDLE\_\_,\ \_\_INTERRUPT\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{00339\ \textcolor{preprocessor}{(((\_\_HANDLE\_\_)-\/>Instance-\/>CR\ \&\ (\_\_INTERRUPT\_\_))\ ==\ (\_\_INTERRUPT\_\_))}}
+\DoxyCodeLine{00340\ }
+\DoxyCodeLine{00346\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DAC\_GET\_FLAG(\_\_HANDLE\_\_,\ \_\_FLAG\_\_)\ \ \(\backslash\)}}
+\DoxyCodeLine{00347\ \textcolor{preprocessor}{((((\_\_HANDLE\_\_)-\/>Instance-\/>SR)\ \&\ (\_\_FLAG\_\_))\ ==\ (\_\_FLAG\_\_))}}
+\DoxyCodeLine{00348\ }
+\DoxyCodeLine{00354\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DAC\_CLEAR\_FLAG(\_\_HANDLE\_\_,\ \_\_FLAG\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{00355\ \textcolor{preprocessor}{(((\_\_HANDLE\_\_)-\/>Instance-\/>SR)\ =\ (\_\_FLAG\_\_))}}
+\DoxyCodeLine{00356\ \ }
+\DoxyCodeLine{00360\ }
+\DoxyCodeLine{00361\ \textcolor{comment}{/*\ Private\ macro\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00362\ }
+\DoxyCodeLine{00366\ }
+\DoxyCodeLine{00371\ \textcolor{preprocessor}{\#define\ DAC\_DHR12R1\_ALIGNMENT(\_\_ALIGNMENT\_\_)\ ((0x00000008U)\ +\ (\_\_ALIGNMENT\_\_))}}
+\DoxyCodeLine{00372\ }
+\DoxyCodeLine{00377\ \textcolor{preprocessor}{\#define\ DAC\_DHR12R2\_ALIGNMENT(\_\_ALIGNMENT\_\_)\ ((0x00000014U)\ +\ (\_\_ALIGNMENT\_\_))}}
+\DoxyCodeLine{00378\ }
+\DoxyCodeLine{00383\ \textcolor{preprocessor}{\#define\ DAC\_DHR12RD\_ALIGNMENT(\_\_ALIGNMENT\_\_)\ ((0x00000020U)\ +\ (\_\_ALIGNMENT\_\_))}}
+\DoxyCodeLine{00384\ }
+\DoxyCodeLine{00390\ \ \ \ }
+\DoxyCodeLine{00394\ }
+\DoxyCodeLine{00395\ }
+\DoxyCodeLine{00396\ \textcolor{comment}{/*\ Include\ DAC\ HAL\ Extension\ module\ */}}
+\DoxyCodeLine{00397\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{stm32l0xx__hal__dac__ex_8h}{stm32l0xx\_hal\_dac\_ex.h}}"{}}}
+\DoxyCodeLine{00398\ }
+\DoxyCodeLine{00399\ \textcolor{comment}{/*\ Exported\ functions\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00400\ }
+\DoxyCodeLine{00404\ \ }
+\DoxyCodeLine{00408\ \textcolor{comment}{/*\ Initialization\ and\ de-\/initialization\ functions\ *****************************/}}
+\DoxyCodeLine{00409\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group1_ga6be386704db79d8df98e631fac3348c3}{HAL\_DAC\_Init}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00410\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group1_gaa4594a7fa91599afeb846ec016194662}{HAL\_DAC\_DeInit}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00411\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group1_gacd409f887681168e93817e8a5485d74b}{HAL\_DAC\_MspInit}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00412\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group1_ga4caf761f179e82f99674ef63643340f3}{HAL\_DAC\_MspDeInit}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00413\ }
+\DoxyCodeLine{00417\ }
+\DoxyCodeLine{00421\ \textcolor{comment}{/*\ IO\ operation\ functions\ *****************************************************/}}
+\DoxyCodeLine{00422\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga140e6969466fdda2bfe32611ab695a8e}{HAL\_DAC\_Start}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}},\ uint32\_t\ Channel);}
+\DoxyCodeLine{00423\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga03f38e4427521c68828fa61d45e0a756}{HAL\_DAC\_Stop}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}},\ uint32\_t\ Channel);}
+\DoxyCodeLine{00424\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga97d37142050fb1c15006a170ecc47042}{HAL\_DAC\_Start\_DMA}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}},\ uint32\_t\ Channel,\ uint32\_t*\ pData,\ uint32\_t\ Length,\ uint32\_t\ Alignment);}
+\DoxyCodeLine{00425\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga24e8a2a971fab50eafea143ceeea1e92}{HAL\_DAC\_Stop\_DMA}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}},\ uint32\_t\ Channel);}
+\DoxyCodeLine{00426\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga5a5a57f36316e094f0a5d6721690a67e}{HAL\_DAC\_SetValue}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}},\ uint32\_t\ Channel,\ uint32\_t\ Alignment,\ uint32\_t\ Data);}
+\DoxyCodeLine{00427\ uint32\_t\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_gad7a8f3c76cdb5bdb19d633bef147e8d0}{HAL\_DAC\_GetValue}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}},\ uint32\_t\ Channel);}
+\DoxyCodeLine{00428\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_gace33df9eb40ac0447bc16bd8baa95db4}{HAL\_DAC\_IRQHandler}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00429\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga4c31d3d27f982c04b9a2a59973b35d23}{HAL\_DAC\_ConvCpltCallbackCh1}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00430\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga60555b471a64d0a7f9603ca4ee23520d}{HAL\_DAC\_ConvHalfCpltCallbackCh1}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00431\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_gad0600b00c0db84b0f77839860aa6e89d}{HAL\_DAC\_ErrorCallbackCh1}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00432\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group2_ga9fcdd9a69872883ea186dfe189495bf9}{HAL\_DAC\_DMAUnderrunCallbackCh1}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00433\ }
+\DoxyCodeLine{00434\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ ==\ 1)}}
+\DoxyCodeLine{00435\ \textcolor{comment}{/*\ DAC\ callback\ registering/unregistering\ */}}
+\DoxyCodeLine{00436\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \ HAL\_DAC\_RegisterCallback\ (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}},\ HAL\_DAC\_CallbackIDTypeDef\ CallbackId,\ pDAC\_CallbackTypeDef\ pCallback);}
+\DoxyCodeLine{00437\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \ HAL\_DAC\_UnRegisterCallback\ (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}},\ HAL\_DAC\_CallbackIDTypeDef\ CallbackId);}
+\DoxyCodeLine{00438\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USE\_HAL\_DAC\_REGISTER\_CALLBACKS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00439\ }
+\DoxyCodeLine{00443\ }
+\DoxyCodeLine{00447\ \textcolor{comment}{/*\ Peripheral\ Control\ functions\ ***********************************************/}}
+\DoxyCodeLine{00448\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group3_gad03e7bc4c7ab31da9d2812e403348c49}{HAL\_DAC\_ConfigChannel}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}},\ \doxymbox{\hyperlink{struct_d_a_c___channel_conf_type_def}{DAC\_ChannelConfTypeDef}}*\ sConfig,\ uint32\_t\ Channel);}
+\DoxyCodeLine{00449\ }
+\DoxyCodeLine{00453\ }
+\DoxyCodeLine{00457\ \textcolor{comment}{/*\ Peripheral\ State\ functions\ ***************************************************/}}
+\DoxyCodeLine{00458\ \doxymbox{\hyperlink{group___d_a_c___exported___types_ga4e917340aba1cc3afd4e9a7fef15e4a5}{HAL\_DAC\_StateTypeDef}}\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group4_ga2b7002cf7396d79d7bcba0f0243dfec6}{HAL\_DAC\_GetState}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}*\ \doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00459\ uint32\_t\ \doxymbox{\hyperlink{group___d_a_c___exported___functions___group4_gac1b4903d6e80c1c0ec48c8fabaf968c2}{HAL\_DAC\_GetError}}(\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}});}
+\DoxyCodeLine{00460\ }
+\DoxyCodeLine{00464\ }
+\DoxyCodeLine{00468\ }
+\DoxyCodeLine{00472\ }
+\DoxyCodeLine{00476\ }
+\DoxyCodeLine{00477\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ !STM32L010xB\ \&\&\ !STM32L010x8\ \&\&\ !STM32L010x6\ \&\&\ !STM32L010x4\ \&\&\ !STM32L011xx\ \&\&\ !STM32L021xx\ \&\&\ !STM32L031xx\ \&\&\ !STM32L041xx\ \&\&\ !STM32L071xx\ \&\&\ !STM32L081xx*/}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00478\ \ \ }
+\DoxyCodeLine{00479\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{00480\ \}}
+\DoxyCodeLine{00481\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00482\ }
+\DoxyCodeLine{00483\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\_\_STM32L0xx\_HAL\_DAC\_H\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00484\ }
+
+\end{DoxyCode}

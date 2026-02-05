@@ -1,0 +1,255 @@
+\doxysection{stm32l0xx\+\_\+hal.\+h}
+\hypertarget{stm32l0xx__hal_8h_source}{}\label{stm32l0xx__hal_8h_source}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal.h}}
+\doxymbox{\hyperlink{stm32l0xx__hal_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{comment}{/*\ Define\ to\ prevent\ recursive\ inclusion\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#ifndef\ \_\_STM32L0xx\_HAL\_H}}
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#define\ \_\_STM32L0xx\_HAL\_H}}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{00025\ \ \textcolor{keyword}{extern}\ \textcolor{stringliteral}{"{}C"{}}\ \{}
+\DoxyCodeLine{00026\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \textcolor{comment}{/*\ Includes\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00029\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{stm32l0xx__hal__conf_8h}{stm32l0xx\_hal\_conf.h}}"{}}}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \textcolor{comment}{/*\ Exported\ types\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00040\ \textcolor{comment}{/*\ Exported\ constants\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00049\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}}
+\DoxyCodeLine{00050\ \{}
+\DoxyCodeLine{00051\ \ \ \doxymbox{\hyperlink{group___h_a_l___t_i_c_k___f_r_e_q_ggab36ec81674817249c46734772ff3b73aabf4d022d85adb437a57c1f45d6345092}{HAL\_TICK\_FREQ\_10HZ}}\ \ \ \ \ \ \ \ \ =\ 100U,}
+\DoxyCodeLine{00052\ \ \ \doxymbox{\hyperlink{group___h_a_l___t_i_c_k___f_r_e_q_ggab36ec81674817249c46734772ff3b73aacb1ef3a0e9632aafe0fd162e2cd88408}{HAL\_TICK\_FREQ\_100HZ}}\ \ \ \ \ \ \ \ =\ 10U,}
+\DoxyCodeLine{00053\ \ \ \doxymbox{\hyperlink{group___h_a_l___t_i_c_k___f_r_e_q_ggab36ec81674817249c46734772ff3b73aabef41c8ee13ca1d48eb49dac912f9689}{HAL\_TICK\_FREQ\_1KHZ}}\ \ \ \ \ \ \ \ \ =\ 1U,}
+\DoxyCodeLine{00054\ \ \ \doxymbox{\hyperlink{group___h_a_l___t_i_c_k___f_r_e_q_ggab36ec81674817249c46734772ff3b73aa94e043d780eb1c36291338f6d6314e42}{HAL\_TICK\_FREQ\_DEFAULT}}\ \ \ \ \ \ =\ \doxymbox{\hyperlink{group___h_a_l___t_i_c_k___f_r_e_q_ggab36ec81674817249c46734772ff3b73aabef41c8ee13ca1d48eb49dac912f9689}{HAL\_TICK\_FREQ\_1KHZ}}}
+\DoxyCodeLine{00055\ \}\ \doxymbox{\hyperlink{group___h_a_l___t_i_c_k___f_r_e_q_gab36ec81674817249c46734772ff3b73a}{HAL\_TickFreqTypeDef}};}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00063\ \textcolor{preprocessor}{\#define\ SYSCFG\_BOOT\_MAINFLASH\ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00064\ \textcolor{preprocessor}{\#define\ SYSCFG\_BOOT\_SYSTEMFLASH\ \ \ \ \ \ \ \ SYSCFG\_CFGR1\_BOOT\_MODE\_0}}
+\DoxyCodeLine{00065\ \textcolor{preprocessor}{\#define\ SYSCFG\_BOOT\_SRAM\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SYSCFG\_CFGR1\_BOOT\_MODE}}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00074\ \textcolor{preprocessor}{\#define\ DBGMCU\_SLEEP\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DBGMCU\_CR\_DBG\_SLEEP}}
+\DoxyCodeLine{00075\ \textcolor{preprocessor}{\#define\ DBGMCU\_STOP\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DBGMCU\_CR\_DBG\_STOP}}
+\DoxyCodeLine{00076\ \textcolor{preprocessor}{\#define\ DBGMCU\_STANDBY\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ DBGMCU\_CR\_DBG\_STANDBY}}
+\DoxyCodeLine{00077\ \textcolor{preprocessor}{\#define\ IS\_DBGMCU\_PERIPH(\_\_PERIPH\_\_)\ ((((\_\_PERIPH\_\_)\ \&\ (\string~(DBGMCU\_CR\_DBG)))\ ==\ 0x00U)\ \&\&\ ((\_\_PERIPH\_\_)\ !=\ 0x00U))}}
+\DoxyCodeLine{00078\ }
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00084\ \textcolor{preprocessor}{\#if\ defined\ (LCD\_BASE)\ }\textcolor{comment}{/*\ STM32L0x3xx\ only\ */}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00088\ \textcolor{preprocessor}{\#define\ SYSCFG\_LCD\_EXT\_CAPA\ \ \ \ \ \ \ \ \ \ \ \ \ SYSCFG\_CFGR2\_CAPA\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00089\ \textcolor{preprocessor}{\#define\ SYSCFG\_VLCD\_PB2\_EXT\_CAPA\_ON\ \ \ \ \ SYSCFG\_CFGR2\_CAPA\_0\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00090\ \textcolor{preprocessor}{\#define\ SYSCFG\_VLCD\_PB12\_EXT\_CAPA\_ON\ \ \ \ SYSCFG\_CFGR2\_CAPA\_1\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00091\ \textcolor{preprocessor}{\#define\ SYSCFG\_VLCD\_PB0\_EXT\_CAPA\_ON\ \ \ \ \ SYSCFG\_CFGR2\_CAPA\_2\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00092\ \textcolor{preprocessor}{\#if\ defined\ (SYSCFG\_CFGR2\_CAPA\_3)}}
+\DoxyCodeLine{00093\ \textcolor{preprocessor}{\#define\ SYSCFG\_VLCD\_PE11\_EXT\_CAPA\_ON\ \ \ \ SYSCFG\_CFGR2\_CAPA\_3\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00094\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00095\ \textcolor{preprocessor}{\#if\ defined\ (SYSCFG\_CFGR2\_CAPA\_4)}}
+\DoxyCodeLine{00096\ \textcolor{preprocessor}{\#define\ SYSCFG\_VLCD\_PE12\_EXT\_CAPA\_ON\ \ \ \ SYSCFG\_CFGR2\_CAPA\_4\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00097\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00102\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00103\ }
+\DoxyCodeLine{00107\ \textcolor{preprocessor}{\#define\ SYSCFG\_VREFINT\_OUT\_NONE\ \ \ \ \ \ \ \ \ \ (0x00000000U)\ \ \ \ \ \ \ \ \ \ \ }\textcolor{comment}{/*\ no\ pad\ connected\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00108\ \textcolor{preprocessor}{\#define\ SYSCFG\_VREFINT\_OUT\_PB0\ \ \ \ \ \ \ \ \ \ \ SYSCFG\_CFGR3\_VREF\_OUT\_0\ }\textcolor{comment}{/*\ Selects\ PBO\ as\ output\ for\ the\ Vrefint\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00109\ \textcolor{preprocessor}{\#define\ SYSCFG\_VREFINT\_OUT\_PB1\ \ \ \ \ \ \ \ \ \ \ SYSCFG\_CFGR3\_VREF\_OUT\_1\ }\textcolor{comment}{/*\ Selects\ PB1\ as\ output\ for\ the\ Vrefint\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00110\ \textcolor{preprocessor}{\#define\ SYSCFG\_VREFINT\_OUT\_PB0\_PB1\ \ \ \ \ \ \ SYSCFG\_CFGR3\_VREF\_OUT\ \ \ }\textcolor{comment}{/*\ Selects\ PBO\ and\ PB1\ as\ output\ for\ the\ Vrefint\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00112\ \textcolor{preprocessor}{\#define\ IS\_SYSCFG\_VREFINT\_OUT\_SELECT(OUTPUT)\ \ \ (((OUTPUT)\ ==\ SYSCFG\_VREFINT\_OUT\_NONE)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00113\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((OUTPUT)\ ==\ SYSCFG\_VREFINT\_OUT\_PB0)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00114\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((OUTPUT)\ ==\ SYSCFG\_VREFINT\_OUT\_PB1)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00115\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((OUTPUT)\ ==\ SYSCFG\_VREFINT\_OUT\_PB0\_PB1))}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00119\ }
+\DoxyCodeLine{00123\ \textcolor{preprocessor}{\#define\ SYSCFG\_FLAG\_VREFINT\_READY\ \ \ \ \ \ SYSCFG\_CFGR3\_VREFINT\_RDYF}}
+\DoxyCodeLine{00124\ }
+\DoxyCodeLine{00125\ \textcolor{preprocessor}{\#define\ IS\_SYSCFG\_FLAG(FLAG)\ \ \ \ \ \ \ \ \ \ \ ((FLAG)\ ==\ SYSCFG\_FLAG\_VREFINT\_READY))}}
+\DoxyCodeLine{00126\ }
+\DoxyCodeLine{00130\ }
+\DoxyCodeLine{00136\ \textcolor{preprocessor}{\#if\ defined\ (SYSCFG\_CFGR2\_I2C\_PB6\_FMP)}}
+\DoxyCodeLine{00137\ \textcolor{preprocessor}{\#define\ SYSCFG\_FASTMODEPLUS\_PB6\ \ \ \ \ \ \ SYSCFG\_CFGR2\_I2C\_PB6\_FMP\ \ }\textcolor{comment}{/*\ Enable\ Fast\ Mode\ Plus\ on\ PB6\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00138\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00139\ \textcolor{preprocessor}{\#if\ defined\ (SYSCFG\_CFGR2\_I2C\_PB7\_FMP)}}
+\DoxyCodeLine{00140\ \textcolor{preprocessor}{\#define\ SYSCFG\_FASTMODEPLUS\_PB7\ \ \ \ \ \ \ SYSCFG\_CFGR2\_I2C\_PB7\_FMP\ \ }\textcolor{comment}{/*\ Enable\ Fast\ Mode\ Plus\ on\ PB7\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00141\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00142\ \textcolor{preprocessor}{\#if\ defined\ (SYSCFG\_CFGR2\_I2C\_PB8\_FMP)}}
+\DoxyCodeLine{00143\ \textcolor{preprocessor}{\#define\ SYSCFG\_FASTMODEPLUS\_PB8\ \ \ \ \ \ \ SYSCFG\_CFGR2\_I2C\_PB8\_FMP\ \ }\textcolor{comment}{/*\ Enable\ Fast\ Mode\ Plus\ on\ PB8\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00144\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00145\ \textcolor{preprocessor}{\#if\ defined\ (SYSCFG\_CFGR2\_I2C\_PB9\_FMP)}}
+\DoxyCodeLine{00146\ \textcolor{preprocessor}{\#define\ SYSCFG\_FASTMODEPLUS\_PB9\ \ \ \ \ \ \ SYSCFG\_CFGR2\_I2C\_PB9\_FMP\ \ }\textcolor{comment}{/*\ Enable\ Fast\ Mode\ Plus\ on\ PB9\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00147\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00148\ }
+\DoxyCodeLine{00149\ \textcolor{preprocessor}{\#define\ IS\_SYSCFG\_FASTMODEPLUS(PIN)\ ((((PIN)\ \&\ (SYSCFG\_FASTMODEPLUS\_PB6))\ ==\ SYSCFG\_FASTMODEPLUS\_PB6)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00150\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (((PIN)\ \&\ (SYSCFG\_FASTMODEPLUS\_PB7))\ ==\ SYSCFG\_FASTMODEPLUS\_PB7)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00151\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (((PIN)\ \&\ (SYSCFG\_FASTMODEPLUS\_PB8))\ ==\ SYSCFG\_FASTMODEPLUS\_PB8)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00152\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (((PIN)\ \&\ (SYSCFG\_FASTMODEPLUS\_PB9))\ ==\ SYSCFG\_FASTMODEPLUS\_PB9)\ \ )}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00159\ }
+\DoxyCodeLine{00160\ \textcolor{comment}{/*\ Exported\ macros\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00164\ }
+\DoxyCodeLine{00167\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_TIM2\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00171\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_TIM2()\ \ \ \ \ SET\_BIT(DBGMCU-\/>APB1FZ,DBGMCU\_APB1\_FZ\_DBG\_TIM2\_STOP)}}
+\DoxyCodeLine{00172\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_TIM2()\ \ \ CLEAR\_BIT(DBGMCU-\/>APB1FZ,DBGMCU\_APB1\_FZ\_DBG\_TIM2\_STOP)}}
+\DoxyCodeLine{00173\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00174\ }
+\DoxyCodeLine{00175\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_TIM3\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00179\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_TIM3()\ \ \ \ \ SET\_BIT(DBGMCU-\/>APB1FZ,DBGMCU\_APB1\_FZ\_DBG\_TIM3\_STOP)}}
+\DoxyCodeLine{00180\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_TIM3()\ \ \ CLEAR\_BIT(DBGMCU-\/>APB1FZ,DBGMCU\_APB1\_FZ\_DBG\_TIM3\_STOP)}}
+\DoxyCodeLine{00181\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00182\ }
+\DoxyCodeLine{00183\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_TIM6\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00187\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_TIM6()\ \ \ \ \ SET\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_TIM6\_STOP)}}
+\DoxyCodeLine{00188\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_TIM6()\ \ \ CLEAR\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_TIM6\_STOP)}}
+\DoxyCodeLine{00189\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00190\ }
+\DoxyCodeLine{00191\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_TIM7\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00195\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_TIM7()\ \ \ \ \ SET\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_TIM7\_STOP)}}
+\DoxyCodeLine{00196\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_TIM7()\ \ \ CLEAR\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_TIM7\_STOP)}}
+\DoxyCodeLine{00197\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00198\ }
+\DoxyCodeLine{00199\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_RTC\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00203\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_RTC()\ \ \ \ \ \ SET\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_RTC\_STOP)}}
+\DoxyCodeLine{00204\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_RTC()\ \ \ \ CLEAR\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_RTC\_STOP)}}
+\DoxyCodeLine{00205\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00206\ }
+\DoxyCodeLine{00207\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_WWDG\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00211\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_WWDG()\ \ \ \ \ SET\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_WWDG\_STOP)}}
+\DoxyCodeLine{00212\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_WWDG()\ \ \ CLEAR\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_WWDG\_STOP)}}
+\DoxyCodeLine{00213\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00214\ }
+\DoxyCodeLine{00215\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_IWDG\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00219\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_IWDG()\ \ \ \ \ SET\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_IWDG\_STOP)}}
+\DoxyCodeLine{00220\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_IWDG()\ \ \ CLEAR\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_IWDG\_STOP)}}
+\DoxyCodeLine{00221\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00222\ }
+\DoxyCodeLine{00223\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_I2C1\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00227\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_I2C1\_TIMEOUT()\ \ \ SET\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_I2C1\_STOP)}}
+\DoxyCodeLine{00228\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_I2C1\_TIMEOUT\_DBGMCU()\ CLEAR\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_I2C1\_STOP)}}
+\DoxyCodeLine{00229\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00230\ }
+\DoxyCodeLine{00231\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_I2C2\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00235\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_I2C2\_TIMEOUT\_DBGMCU()\ \ \ SET\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_I2C2\_STOP)}}
+\DoxyCodeLine{00236\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_I2C2\_TIMEOUT\_DBGMCU()\ CLEAR\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_I2C2\_STOP)}}
+\DoxyCodeLine{00237\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00238\ }
+\DoxyCodeLine{00239\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_I2C3\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00243\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_I2C3\_TIMEOUT()\ \ \ SET\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_I2C3\_STOP)}}
+\DoxyCodeLine{00244\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_I2C3\_TIMEOUT()\ CLEAR\_BIT(DBGMCU-\/>APB1FZ,\ DBGMCU\_APB1\_FZ\_DBG\_I2C3\_STOP)}}
+\DoxyCodeLine{00245\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00246\ }
+\DoxyCodeLine{00247\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB1\_FZ\_DBG\_LPTIMER\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00251\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_LPTIMER()\ \ \ \ \ \ \ \ SET\_BIT(DBGMCU-\/>APB1FZ\ ,DBGMCU\_APB1\_FZ\_DBG\_LPTIMER\_STOP)}}
+\DoxyCodeLine{00252\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_LPTIMER()\ \ \ \ \ \ CLEAR\_BIT(DBGMCU-\/>APB1FZ\ ,DBGMCU\_APB1\_FZ\_DBG\_LPTIMER\_STOP)}}
+\DoxyCodeLine{00253\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00254\ }
+\DoxyCodeLine{00255\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB2\_FZ\_DBG\_TIM22\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00259\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_TIM22()\ \ \ \ \ \ \ \ \ \ SET\_BIT(DBGMCU-\/>APB2FZ,\ DBGMCU\_APB2\_FZ\_DBG\_TIM22\_STOP)}}
+\DoxyCodeLine{00260\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_TIM22()\ \ \ \ \ \ \ \ CLEAR\_BIT(DBGMCU-\/>APB2FZ,\ DBGMCU\_APB2\_FZ\_DBG\_TIM22\_STOP)}}
+\DoxyCodeLine{00261\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00262\ }
+\DoxyCodeLine{00263\ \textcolor{preprocessor}{\#if\ defined\ (DBGMCU\_APB2\_FZ\_DBG\_TIM21\_STOP)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00267\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_FREEZE\_TIM21()\ \ \ \ \ \ \ \ \ \ SET\_BIT(DBGMCU-\/>APB2FZ,\ DBGMCU\_APB2\_FZ\_DBG\_TIM21\_STOP)}}
+\DoxyCodeLine{00268\ \textcolor{preprocessor}{\#define\ \_\_HAL\_DBGMCU\_UNFREEZE\_TIM21()\ \ \ \ \ \ \ \ CLEAR\_BIT(DBGMCU-\/>APB2FZ,\ DBGMCU\_APB2\_FZ\_DBG\_TIM21\_STOP)}}
+\DoxyCodeLine{00269\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00270\ }
+\DoxyCodeLine{00273\ \textcolor{preprocessor}{\#define\ \_\_HAL\_SYSCFG\_REMAPMEMORY\_FLASH()\ \ \ \ \ CLEAR\_BIT(SYSCFG-\/>CFGR1,\ SYSCFG\_CFGR1\_MEM\_MODE)}}
+\DoxyCodeLine{00274\ }
+\DoxyCodeLine{00277\ \textcolor{preprocessor}{\#define\ \_\_HAL\_SYSCFG\_REMAPMEMORY\_SYSTEMFLASH()\ \ \ \ \ \ MODIFY\_REG(SYSCFG-\/>CFGR1,\ SYSCFG\_CFGR1\_MEM\_MODE,\ SYSCFG\_CFGR1\_MEM\_MODE\_0)}}
+\DoxyCodeLine{00278\ }
+\DoxyCodeLine{00279\ }
+\DoxyCodeLine{00282\ \textcolor{preprocessor}{\#define\ \_\_HAL\_SYSCFG\_REMAPMEMORY\_SRAM()\ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(SYSCFG-\/>CFGR1,\ SYSCFG\_CFGR1\_MEM\_MODE,\ SYSCFG\_CFGR1\_MEM\_MODE\_0\ |\ SYSCFG\_CFGR1\_MEM\_MODE\_1)}}
+\DoxyCodeLine{00283\ }
+\DoxyCodeLine{00291\ \textcolor{preprocessor}{\#define\ \_\_HAL\_SYSCFG\_DBG\_LP\_CONFIG(\_\_DBGLPMODE\_\_)\ \ \ \ do\ \{assert\_param(IS\_DBGMCU\_PERIPH(\_\_DBGLPMODE\_\_));\ \(\backslash\)}}
+\DoxyCodeLine{00292\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(DBGMCU-\/>CR,\ DBGMCU\_CR\_DBG,\ (\_\_DBGLPMODE\_\_));\ \(\backslash\)}}
+\DoxyCodeLine{00293\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ while\ (0)}}
+\DoxyCodeLine{00294\ }
+\DoxyCodeLine{00295\ \textcolor{preprocessor}{\#if\ defined\ (LCD\_BASE)\ }\textcolor{comment}{/*\ STM32L0x3xx\ only\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00296\ }
+\DoxyCodeLine{00308\ \textcolor{preprocessor}{\#define\ \_\_HAL\_SYSCFG\_VLCD\_CAPA\_CONFIG(\_\_SYSCFG\_VLCD\_CAPA\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{00309\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MODIFY\_REG(SYSCFG-\/>CFGR2,\ SYSCFG\_LCD\_EXT\_CAPA,\ (uint32\_t)(\_\_SYSCFG\_VLCD\_CAPA\_\_))}}
+\DoxyCodeLine{00310\ }
+\DoxyCodeLine{00320\ \textcolor{preprocessor}{\#define\ \_\_HAL\_SYSCFG\_GET\_VLCD\_CAPA\_CONFIG()\ \ \ \ \ \ \ \ \ \ READ\_BIT(SYSCFG-\/>CFGR2,\ SYSCFG\_LCD\_EXT\_CAPA)}}
+\DoxyCodeLine{00321\ }
+\DoxyCodeLine{00322\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00323\ }
+\DoxyCodeLine{00331\ \textcolor{preprocessor}{\#define\ \_\_HAL\_SYSCFG\_GET\_BOOT\_MODE()\ \ \ \ \ \ \ \ \ \ READ\_BIT(SYSCFG-\/>CFGR1,\ SYSCFG\_CFGR1\_BOOT\_MODE)}}
+\DoxyCodeLine{00332\ }
+\DoxyCodeLine{00333\ }
+\DoxyCodeLine{00339\ \textcolor{preprocessor}{\#define\ \_\_HAL\_SYSCFG\_GET\_FLAG(\_\_FLAG\_\_)\ (((SYSCFG-\/>CFGR3)\ \&\ (\_\_FLAG\_\_))\ ==\ (\_\_FLAG\_\_))}}
+\DoxyCodeLine{00340\ }
+\DoxyCodeLine{00348\ \textcolor{preprocessor}{\#define\ \_\_HAL\_SYSCFG\_FASTMODEPLUS\_ENABLE(\_\_FASTMODEPLUS\_\_)\ \ do\ \{assert\_param(IS\_SYSCFG\_FASTMODEPLUS((\_\_FASTMODEPLUS\_\_)));\ \(\backslash\)}}
+\DoxyCodeLine{00349\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SET\_BIT(SYSCFG-\/>CFGR2,\ (\_\_FASTMODEPLUS\_\_));\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00350\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}while(0)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00358\ \textcolor{preprocessor}{\#define\ \_\_HAL\_SYSCFG\_FASTMODEPLUS\_DISABLE(\_\_FASTMODEPLUS\_\_)\ do\ \{assert\_param(IS\_SYSCFG\_FASTMODEPLUS((\_\_FASTMODEPLUS\_\_)));\ \(\backslash\)}}
+\DoxyCodeLine{00359\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CLEAR\_BIT(SYSCFG-\/>CFGR2,\ (\_\_FASTMODEPLUS\_\_));\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00360\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}while(0)}}
+\DoxyCodeLine{00361\ }
+\DoxyCodeLine{00362\ }
+\DoxyCodeLine{00366\ }
+\DoxyCodeLine{00370\ \textcolor{preprocessor}{\#define\ IS\_TICKFREQ(FREQ)\ (((FREQ)\ ==\ HAL\_TICK\_FREQ\_10HZ)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00371\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((FREQ)\ ==\ HAL\_TICK\_FREQ\_100HZ)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00372\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((FREQ)\ ==\ HAL\_TICK\_FREQ\_1KHZ))}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00376\ }
+\DoxyCodeLine{00377\ \textcolor{comment}{/*\ Exported\ variables\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00381\ \textcolor{keyword}{extern}\ \doxymbox{\hyperlink{core__armv8mbl_8h_aec43007d9998a0a0e01faede4133d6be}{\_\_IO}}\ uint32\_t\ \doxymbox{\hyperlink{group___h_a_l___exported___variables_ga9d411ea525781e633bf7ea7ef2f90728}{uwTick}};}
+\DoxyCodeLine{00382\ \textcolor{keyword}{extern}\ uint32\_t\ \doxymbox{\hyperlink{group___h_a_l___exported___variables_ga3000c5e83924ed2debb1849c738d4be2}{uwTickPrio}};}
+\DoxyCodeLine{00383\ \textcolor{keyword}{extern}\ \doxymbox{\hyperlink{group___h_a_l___t_i_c_k___f_r_e_q_gab36ec81674817249c46734772ff3b73a}{HAL\_TickFreqTypeDef}}\ \doxymbox{\hyperlink{group___h_a_l___exported___variables_ga84a0c55c4d0bff06a085b4fcfd6531cd}{uwTickFreq}};}
+\DoxyCodeLine{00384\ }
+\DoxyCodeLine{00388\ }
+\DoxyCodeLine{00389\ \textcolor{comment}{/*\ Exported\ functions\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00397\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group1_gaecac54d350c3730e6831eb404e557dc4}{HAL\_Init}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00398\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group1_ga95911129a26afb05232caaaefa31956f}{HAL\_DeInit}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00399\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group1_gae4fb8e66865c87d0ebab74a726a6891f}{HAL\_MspInit}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00400\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group1_gadd10d026ef02d00e32e80c9eab9db830}{HAL\_MspDeInit}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00401\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group1_ga879cdb21ef051eb81ec51c18147397d5}{HAL\_InitTick}}(uint32\_t\ TickPriority);}
+\DoxyCodeLine{00402\ }
+\DoxyCodeLine{00406\ }
+\DoxyCodeLine{00411\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_gaa8361d44d76b7f6256834f828165837a}{HAL\_IncTick}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00412\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_gae63b34eea12780ca2e1100c2402da18e}{HAL\_Delay}}(uint32\_t\ Delay);}
+\DoxyCodeLine{00413\ uint32\_t\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_gaf2c4f03d53e997a54e1fd5e80daa55c4}{HAL\_GetTick}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00414\ uint32\_t\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_gacdcc8b5d33b9f97fe1b0abd6a86a3d4b}{HAL\_GetTickPrio}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00415\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_ga47f2dd240b2aed823a76b11496f37690}{HAL\_SetTickFreq}}(\doxymbox{\hyperlink{group___h_a_l___t_i_c_k___f_r_e_q_gab36ec81674817249c46734772ff3b73a}{HAL\_TickFreqTypeDef}}\ Freq);}
+\DoxyCodeLine{00416\ \doxymbox{\hyperlink{group___h_a_l___t_i_c_k___f_r_e_q_gab36ec81674817249c46734772ff3b73a}{HAL\_TickFreqTypeDef}}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_ga803cdbcc0883bcf5f5c98c50024c97e6}{HAL\_GetTickFreq}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00417\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_gaaf651af2afe688a991c657f64f8fa5f9}{HAL\_SuspendTick}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00418\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_ga24e0ee9dae1ec0f9d19200f5575ff790}{HAL\_ResumeTick}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00419\ uint32\_t\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_gafb139b375512ad2a234e4619b129b966}{HAL\_GetHalVersion}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00420\ uint32\_t\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_gae051ef9e932404b21f5877c7186406b8}{HAL\_GetREVID}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00421\ uint32\_t\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_gaff785f069ed650de77ff82ac407f7c84}{HAL\_GetDEVID}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00422\ uint32\_t\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_gaf982aa0a575eef3758c0840a24077506}{HAL\_GetUIDw0}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00423\ uint32\_t\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_ga52720dd92ed2bd4314a2a129855d766c}{HAL\_GetUIDw1}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00424\ uint32\_t\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group2_ga5785ae5ec8d4c5a7dadb1359f0778700}{HAL\_GetUIDw2}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00428\ }
+\DoxyCodeLine{00433\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group3_gaf031bcc71ebad9b7edf405547efd762b}{HAL\_DBGMCU\_EnableDBGSleepMode}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00434\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group3_gac7820d0561f19999a68d714655b901b5}{HAL\_DBGMCU\_DisableDBGSleepMode}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00435\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group3_gadf25043b17de4bef38a95a75fd03e5c4}{HAL\_DBGMCU\_EnableDBGStopMode}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00436\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group3_ga2c93dcee35e5983d74f1000de7c042d5}{HAL\_DBGMCU\_DisableDBGStopMode}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00437\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group3_ga28a1323b2eeb0a408c1cfdbfa0db5ead}{HAL\_DBGMCU\_EnableDBGStandbyMode}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00438\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group3_ga7faa58d8508ea3123b9f247a70379779}{HAL\_DBGMCU\_DisableDBGStandbyMode}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00439\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group3_ga23ae8a0b5e2ca316c18e990dce400084}{HAL\_DBGMCU\_DBG\_EnableLowPowerConfig}}(uint32\_t\ Periph);}
+\DoxyCodeLine{00440\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group3_gad7ab801247db2acfbe54e918a3d29c4f}{HAL\_DBGMCU\_DBG\_DisableLowPowerConfig}}(uint32\_t\ Periph);}
+\DoxyCodeLine{00444\ }
+\DoxyCodeLine{00449\ uint32\_t\ \ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group4_ga326ebd9b426c56cf8238665de5a12b84}{HAL\_SYSCFG\_GetBootMode}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00450\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group4_gad654ebb07acc9a353e21c6b93df1658f}{HAL\_SYSCFG\_Enable\_Lock\_VREFINT}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00451\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group4_ga519f100dc9e520246a103af8a9bf4c21}{HAL\_SYSCFG\_Disable\_Lock\_VREFINT}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00452\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{group___h_a_l___exported___functions___group4_ga82dca40de352ec3a68d37ab3f6e3778f}{HAL\_SYSCFG\_VREFINT\_OutputSelect}}(uint32\_t\ SYSCFG\_Vrefint\_OUTPUT);}
+\DoxyCodeLine{00459\ }
+\DoxyCodeLine{00460\ \textcolor{comment}{/*\ Define\ the\ private\ group\ ***********************************/}}
+\DoxyCodeLine{00461\ \textcolor{comment}{/**************************************************************/}}
+\DoxyCodeLine{00468\ \textcolor{comment}{/**************************************************************/}}
+\DoxyCodeLine{00469\ }
+\DoxyCodeLine{00470\ }
+\DoxyCodeLine{00474\ }
+\DoxyCodeLine{00478\ }
+\DoxyCodeLine{00479\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{00480\ \}}
+\DoxyCodeLine{00481\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00482\ }
+\DoxyCodeLine{00483\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ \_\_STM32L0xx\_HAL\_H\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00484\ }
+\DoxyCodeLine{00485\ }
+\DoxyCodeLine{00486\ }
+
+\end{DoxyCode}

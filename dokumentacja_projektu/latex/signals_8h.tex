@@ -1,0 +1,223 @@
+\doxysection{signals\+\_\+generator/\+core/\+\+Inc/\+signals.h File Reference}
+\hypertarget{signals_8h}{}\label{signals_8h}\index{signals\_generator/core/Inc/signals.h@{signals\_generator/core/Inc/signals.h}}
+
+
+:\+ Header for \doxylink{signals_8c}{signals.\+c} file.  
+
+
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal.\+h"{}}\newline
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_signal}{Signal}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_a6499e8bb5a50e75c79b8edc8bd151007}{DAC\+\_\+ku}}~1
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_ab8856ead374d98f2adf805caecb5a670}{DAC\+\_\+\+RES}}~4095
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_aeb157ab6595041d8fd9477b6a8d9dac3}{DAC\+\_\+\+MAX\+\_\+\+VOLT}}~3160
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_afeeaa20862b63857a89f4be6eae11442}{DAC\+\_\+\+MAX\+\_\+\+AMP}}~1200
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_a25d0aa0f5fd314a4c7f101d16350a617}{DAC\+\_\+\+OFFSET}}~1500.\+0f
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_ab94c1520935c267726177a745f6e5393}{DAC\+\_\+\+MAX\+\_\+\+FREQ}}~1000000
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_a0e9b7316c73cf410f578d835a2a28680}{TIM\+\_\+\+FREQ}}~32000000
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_a753133d147dce153cab682f0774426d3}{TIM6\+\_\+\+ARR}}~32
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_ad0c329adebc27917fc0a4f51079acf6a}{SAMPLES}}~2000
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_a28513349927a1118f1bc3a9ecd59628e}{ARB\+\_\+\+SAMPLES}}~100
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_a3ff435ff8937e2045dcd00a26064594c}{MIN\+\_\+\+FREQ}}~10
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_a200c6e3b7dca0d7d9aac094afcd5bf52}{HYBRID\+\_\+\+FREQ}}~500
+\item 
+\+\#define \doxymbox{\hyperlink{signals_8h_a9f1abe07c4d92ce70925be770153bb5d}{MAX\+\_\+\+FREQ}}~10000
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+enum \doxymbox{\hyperlink{signals_8h_a1b78756be64fdd650473ae33f22553c2}{\+\_\+\+\_\+attribute\+\_\+\+\_\+}} ((packed))
+\item 
+void \doxymbox{\hyperlink{signals_8h_ade44d314a1b060f8652b651a931f2feb}{Start\+Generator}} (void)
+\item 
+void \doxymbox{\hyperlink{signals_8h_a3033cae0077cfc123d66b4127415c84d}{Stop\+Generator}} (void)
+\item 
+void \doxymbox{\hyperlink{signals_8h_a4f129c77fd0c557b748ad2ea1c2e921c}{Calculate\+Samples}} (\doxymbox{\hyperlink{struct_signal}{Signal}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{signals_8c_a01a4a6acb00e82af5bd290402b2fafaf}{signal}})
+\item 
+void \doxymbox{\hyperlink{signals_8h_a7a7b365c0cad5bf807c06ca0724b736d}{calc\+Sinus}} (uint16\+\_\+t amp, uint16\+\_\+t freq)
+\item 
+void \doxymbox{\hyperlink{signals_8h_ac0edf67954b3458ae191a7f1f0af769a}{calc\+Triangle}} (uint16\+\_\+t amp, uint16\+\_\+t freq, uint8\+\_\+t duty)
+\item 
+void \doxymbox{\hyperlink{signals_8h_a0b6f4617a65b04b7c18b9710aaf41a10}{set\+Pulse}} (uint16\+\_\+t freq, uint8\+\_\+t duty)
+\item 
+void \doxymbox{\hyperlink{signals_8h_a279c84224051769e30ea7fd0a4342ecd}{set\+Arbitrary}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{signals_8h_aad6ca876084fe82fadbaf26d6e919ade}{Signal\+Type}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+:\+ Header for \doxylink{signals_8c}{signals.\+c} file. 
+
+\begin{DoxyAuthor}{Authors}
+:\+ Kamil Tokarski
+\end{DoxyAuthor}
+:\+ Definicja stałych związanych z sygnałami i ustawieniami sprzętu wykorzystywanego do generacji sygnałów.
+
+@add. info:\+ ... 
+
+\label{doc-define-members}
+\Hypertarget{signals_8h_doc-define-members}
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{signals_8h_a28513349927a1118f1bc3a9ecd59628e}\index{signals.h@{signals.h}!ARB\_SAMPLES@{ARB\_SAMPLES}}
+\index{ARB\_SAMPLES@{ARB\_SAMPLES}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{ARB\_SAMPLES}{ARB\_SAMPLES}}
+{\footnotesize\ttfamily \label{signals_8h_a28513349927a1118f1bc3a9ecd59628e} 
+\+\#define ARB\+\_\+\+SAMPLES~100}
+
+\Hypertarget{signals_8h_a6499e8bb5a50e75c79b8edc8bd151007}\index{signals.h@{signals.h}!DAC\_ku@{DAC\_ku}}
+\index{DAC\_ku@{DAC\_ku}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{DAC\_ku}{DAC\_ku}}
+{\footnotesize\ttfamily \label{signals_8h_a6499e8bb5a50e75c79b8edc8bd151007} 
+\+\#define DAC\+\_\+ku~1}
+
+\Hypertarget{signals_8h_afeeaa20862b63857a89f4be6eae11442}\index{signals.h@{signals.h}!DAC\_MAX\_AMP@{DAC\_MAX\_AMP}}
+\index{DAC\_MAX\_AMP@{DAC\_MAX\_AMP}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{DAC\_MAX\_AMP}{DAC\_MAX\_AMP}}
+{\footnotesize\ttfamily \label{signals_8h_afeeaa20862b63857a89f4be6eae11442} 
+\+\#define DAC\+\_\+\+MAX\+\_\+\+AMP~1200}
+
+\Hypertarget{signals_8h_ab94c1520935c267726177a745f6e5393}\index{signals.h@{signals.h}!DAC\_MAX\_FREQ@{DAC\_MAX\_FREQ}}
+\index{DAC\_MAX\_FREQ@{DAC\_MAX\_FREQ}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{DAC\_MAX\_FREQ}{DAC\_MAX\_FREQ}}
+{\footnotesize\ttfamily \label{signals_8h_ab94c1520935c267726177a745f6e5393} 
+\+\#define DAC\+\_\+\+MAX\+\_\+\+FREQ~1000000}
+
+\Hypertarget{signals_8h_aeb157ab6595041d8fd9477b6a8d9dac3}\index{signals.h@{signals.h}!DAC\_MAX\_VOLT@{DAC\_MAX\_VOLT}}
+\index{DAC\_MAX\_VOLT@{DAC\_MAX\_VOLT}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{DAC\_MAX\_VOLT}{DAC\_MAX\_VOLT}}
+{\footnotesize\ttfamily \label{signals_8h_aeb157ab6595041d8fd9477b6a8d9dac3} 
+\+\#define DAC\+\_\+\+MAX\+\_\+\+VOLT~3160}
+
+\Hypertarget{signals_8h_a25d0aa0f5fd314a4c7f101d16350a617}\index{signals.h@{signals.h}!DAC\_OFFSET@{DAC\_OFFSET}}
+\index{DAC\_OFFSET@{DAC\_OFFSET}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{DAC\_OFFSET}{DAC\_OFFSET}}
+{\footnotesize\ttfamily \label{signals_8h_a25d0aa0f5fd314a4c7f101d16350a617} 
+\+\#define DAC\+\_\+\+OFFSET~1500.\+0f}
+
+\Hypertarget{signals_8h_ab8856ead374d98f2adf805caecb5a670}\index{signals.h@{signals.h}!DAC\_RES@{DAC\_RES}}
+\index{DAC\_RES@{DAC\_RES}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{DAC\_RES}{DAC\_RES}}
+{\footnotesize\ttfamily \label{signals_8h_ab8856ead374d98f2adf805caecb5a670} 
+\+\#define DAC\+\_\+\+RES~4095}
+
+\Hypertarget{signals_8h_a200c6e3b7dca0d7d9aac094afcd5bf52}\index{signals.h@{signals.h}!HYBRID\_FREQ@{HYBRID\_FREQ}}
+\index{HYBRID\_FREQ@{HYBRID\_FREQ}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{HYBRID\_FREQ}{HYBRID\_FREQ}}
+{\footnotesize\ttfamily \label{signals_8h_a200c6e3b7dca0d7d9aac094afcd5bf52} 
+\+\#define HYBRID\+\_\+\+FREQ~500}
+
+\Hypertarget{signals_8h_a9f1abe07c4d92ce70925be770153bb5d}\index{signals.h@{signals.h}!MAX\_FREQ@{MAX\_FREQ}}
+\index{MAX\_FREQ@{MAX\_FREQ}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{MAX\_FREQ}{MAX\_FREQ}}
+{\footnotesize\ttfamily \label{signals_8h_a9f1abe07c4d92ce70925be770153bb5d} 
+\+\#define MAX\+\_\+\+FREQ~10000}
+
+\Hypertarget{signals_8h_a3ff435ff8937e2045dcd00a26064594c}\index{signals.h@{signals.h}!MIN\_FREQ@{MIN\_FREQ}}
+\index{MIN\_FREQ@{MIN\_FREQ}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{MIN\_FREQ}{MIN\_FREQ}}
+{\footnotesize\ttfamily \label{signals_8h_a3ff435ff8937e2045dcd00a26064594c} 
+\+\#define MIN\+\_\+\+FREQ~10}
+
+\Hypertarget{signals_8h_ad0c329adebc27917fc0a4f51079acf6a}\index{signals.h@{signals.h}!SAMPLES@{SAMPLES}}
+\index{SAMPLES@{SAMPLES}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{SAMPLES}{SAMPLES}}
+{\footnotesize\ttfamily \label{signals_8h_ad0c329adebc27917fc0a4f51079acf6a} 
+\+\#define SAMPLES~2000}
+
+\Hypertarget{signals_8h_a753133d147dce153cab682f0774426d3}\index{signals.h@{signals.h}!TIM6\_ARR@{TIM6\_ARR}}
+\index{TIM6\_ARR@{TIM6\_ARR}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{TIM6\_ARR}{TIM6\_ARR}}
+{\footnotesize\ttfamily \label{signals_8h_a753133d147dce153cab682f0774426d3} 
+\+\#define TIM6\+\_\+\+ARR~32}
+
+\Hypertarget{signals_8h_a0e9b7316c73cf410f578d835a2a28680}\index{signals.h@{signals.h}!TIM\_FREQ@{TIM\_FREQ}}
+\index{TIM\_FREQ@{TIM\_FREQ}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{TIM\_FREQ}{TIM\_FREQ}}
+{\footnotesize\ttfamily \label{signals_8h_a0e9b7316c73cf410f578d835a2a28680} 
+\+\#define TIM\+\_\+\+FREQ~32000000}
+
+
+
+\label{doc-func-members}
+\Hypertarget{signals_8h_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{signals_8h_a1b78756be64fdd650473ae33f22553c2}\index{signals.h@{signals.h}!\_\_attribute\_\_@{\_\_attribute\_\_}}
+\index{\_\_attribute\_\_@{\_\_attribute\_\_}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{\_\_attribute\_\_()}{\_\_attribute\_\_()}}
+{\footnotesize\ttfamily \label{signals_8h_a1b78756be64fdd650473ae33f22553c2} 
+enum \+\_\+\+\_\+attribute\+\_\+\+\_\+ (\begin{DoxyParamCaption}\item[{(packed)}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8h_a7a7b365c0cad5bf807c06ca0724b736d}\index{signals.h@{signals.h}!calcSinus@{calcSinus}}
+\index{calcSinus@{calcSinus}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{calcSinus()}{calcSinus()}}
+{\footnotesize\ttfamily \label{signals_8h_a7a7b365c0cad5bf807c06ca0724b736d} 
+void calc\+Sinus (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{amp}{, }\item[{uint16\+\_\+t}]{freq}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8h_ac0edf67954b3458ae191a7f1f0af769a}\index{signals.h@{signals.h}!calcTriangle@{calcTriangle}}
+\index{calcTriangle@{calcTriangle}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{calcTriangle()}{calcTriangle()}}
+{\footnotesize\ttfamily \label{signals_8h_ac0edf67954b3458ae191a7f1f0af769a} 
+void calc\+Triangle (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{amp}{, }\item[{uint16\+\_\+t}]{freq}{, }\item[{uint8\+\_\+t}]{duty}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8h_a4f129c77fd0c557b748ad2ea1c2e921c}\index{signals.h@{signals.h}!CalculateSamples@{CalculateSamples}}
+\index{CalculateSamples@{CalculateSamples}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{CalculateSamples()}{CalculateSamples()}}
+{\footnotesize\ttfamily \label{signals_8h_a4f129c77fd0c557b748ad2ea1c2e921c} 
+void Calculate\+Samples (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{struct_signal}{Signal}} \texorpdfstring{$\ast$}{*}}]{signal}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8h_a279c84224051769e30ea7fd0a4342ecd}\index{signals.h@{signals.h}!setArbitrary@{setArbitrary}}
+\index{setArbitrary@{setArbitrary}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{setArbitrary()}{setArbitrary()}}
+{\footnotesize\ttfamily \label{signals_8h_a279c84224051769e30ea7fd0a4342ecd} 
+void set\+Arbitrary (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8h_a0b6f4617a65b04b7c18b9710aaf41a10}\index{signals.h@{signals.h}!setPulse@{setPulse}}
+\index{setPulse@{setPulse}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{setPulse()}{setPulse()}}
+{\footnotesize\ttfamily \label{signals_8h_a0b6f4617a65b04b7c18b9710aaf41a10} 
+void set\+Pulse (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{freq}{, }\item[{uint8\+\_\+t}]{duty}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8h_ade44d314a1b060f8652b651a931f2feb}\index{signals.h@{signals.h}!StartGenerator@{StartGenerator}}
+\index{StartGenerator@{StartGenerator}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{StartGenerator()}{StartGenerator()}}
+{\footnotesize\ttfamily \label{signals_8h_ade44d314a1b060f8652b651a931f2feb} 
+void Start\+Generator (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8h_a3033cae0077cfc123d66b4127415c84d}\index{signals.h@{signals.h}!StopGenerator@{StopGenerator}}
+\index{StopGenerator@{StopGenerator}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{StopGenerator()}{StopGenerator()}}
+{\footnotesize\ttfamily \label{signals_8h_a3033cae0077cfc123d66b4127415c84d} 
+void Stop\+Generator (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+\label{doc-var-members}
+\Hypertarget{signals_8h_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{signals_8h_aad6ca876084fe82fadbaf26d6e919ade}\index{signals.h@{signals.h}!SignalType@{SignalType}}
+\index{SignalType@{SignalType}!signals.h@{signals.h}}
+\doxysubsubsection{\texorpdfstring{SignalType}{SignalType}}
+{\footnotesize\ttfamily \label{signals_8h_aad6ca876084fe82fadbaf26d6e919ade} 
+Signal\+Type}
+

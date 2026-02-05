@@ -1,0 +1,27 @@
+\doxysection{button\+\_\+handler.\+h}
+\hypertarget{button__handler_8h_source}{}\label{button__handler_8h_source}\index{signals\_generator/core/Inc/button\_handler.h@{signals\_generator/core/Inc/button\_handler.h}}
+\doxymbox{\hyperlink{button__handler_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}stm32l0xx\_hal.h"{}}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{comment}{/******************************\ Buttons\ Section\ *******************************/}}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#define\ DEBOUNCE\_MS\ 50}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#define\ LONG\_PRESS\_MS\ 1000}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00016\ \ \ \ \ GPIO\_TypeDef*\ \doxymbox{\hyperlink{struct_button__t_ad740c49bb274258553463f61731ed625}{GPIOx}};}
+\DoxyCodeLine{00017\ \ \ \ \ uint16\_t\ \doxymbox{\hyperlink{struct_button__t_a1f52de023dab625065a44473c985c48f}{GPIO\_Pin}};}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keyword}{volatile}\ uint32\_t\ \doxymbox{\hyperlink{struct_button__t_ac8e7069e48f11769379dbd18f6c41461}{last\_interrupt\_time}};}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keyword}{volatile}\ uint32\_t\ \doxymbox{\hyperlink{struct_button__t_a53028094a2cc34bed8ee430090bdf38d}{press\_start\_time}};}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keyword}{volatile}\ uint8\_t\ \doxymbox{\hyperlink{struct_button__t_aa983d9c1d6077a484adb0049eba6a842}{short\_press\_flag}};}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keyword}{volatile}\ uint8\_t\ \doxymbox{\hyperlink{struct_button__t_aca19956d13690e8c5c8319c1c5185b47}{long\_press\_flag}};}
+\DoxyCodeLine{00022\ \}\ \doxymbox{\hyperlink{struct_button__t}{Button\_t}};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \textcolor{comment}{/****************************\ Function\ Prototypes\ *****************************/}}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{button__handler_8h_a7407fdb8383362aabd0aafa5c6703944}{Button\_OnInterrupt}}(\doxymbox{\hyperlink{struct_button__t}{Button\_t}}*\ btn);}
+
+\end{DoxyCode}

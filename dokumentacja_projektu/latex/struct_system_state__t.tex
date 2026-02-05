@@ -1,0 +1,59 @@
+\doxysection{System\+State\+\_\+t Struct Reference}
+\hypertarget{struct_system_state__t}{}\label{struct_system_state__t}\index{SystemState\_t@{SystemState\_t}}
+
+
+Główna struktura zarządzająca diagnostyką i czasem systemowym.  
+
+
+
+
+{\ttfamily \+\#include $<$main.\+h$>$}
+
+\doxysubsubsection*{Data Fields}
+\begin{DoxyCompactItemize}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{struct_system_state__t_a52f223dbc82f89ccda07698378b033aa}{last\+\_\+health\+\_\+check}}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{struct_system_state__t_aa27c89b3cb17272ab3ca479a78ad725c}{health\+\_\+check\+\_\+interval}}
+\item 
+uint8\+\_\+t \doxymbox{\hyperlink{struct_system_state__t_ae9207af132087e85c6d3d675c97372bc}{is\+\_\+initialized}}
+\item 
+HAL\+\_\+\+Status\+Type\+Def \doxymbox{\hyperlink{struct_system_state__t_ae6bf7366177eee8a8b4b5d0714bbc3e6}{last\+\_\+i2c\+\_\+status}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Główna struktura zarządzająca diagnostyką i czasem systemowym. 
+
+\label{doc-variable-members}
+\Hypertarget{struct_system_state__t_doc-variable-members}
+\doxysubsection{Field Documentation}
+\Hypertarget{struct_system_state__t_aa27c89b3cb17272ab3ca479a78ad725c}\index{SystemState\_t@{SystemState\_t}!health\_check\_interval@{health\_check\_interval}}
+\index{health\_check\_interval@{health\_check\_interval}!SystemState\_t@{SystemState\_t}}
+\doxysubsubsection{\texorpdfstring{health\_check\_interval}{health\_check\_interval}}
+{\footnotesize\ttfamily \label{struct_system_state__t_aa27c89b3cb17272ab3ca479a78ad725c} 
+uint32\+\_\+t System\+State\+\_\+t::\+health\+\_\+check\+\_\+interval}
+
+czas ostatniego sprawdzenia I2C \+[ms]\+ \Hypertarget{struct_system_state__t_ae9207af132087e85c6d3d675c97372bc}\index{SystemState\_t@{SystemState\_t}!is\_initialized@{is\_initialized}}
+\index{is\_initialized@{is\_initialized}!SystemState\_t@{SystemState\_t}}
+\doxysubsubsection{\texorpdfstring{is\_initialized}{is\_initialized}}
+{\footnotesize\ttfamily \label{struct_system_state__t_ae9207af132087e85c6d3d675c97372bc} 
+uint8\+\_\+t System\+State\+\_\+t::\+is\+\_\+initialized}
+
+interwał diagnostyki (60000ms) \Hypertarget{struct_system_state__t_a52f223dbc82f89ccda07698378b033aa}\index{SystemState\_t@{SystemState\_t}!last\_health\_check@{last\_health\_check}}
+\index{last\_health\_check@{last\_health\_check}!SystemState\_t@{SystemState\_t}}
+\doxysubsubsection{\texorpdfstring{last\_health\_check}{last\_health\_check}}
+{\footnotesize\ttfamily \label{struct_system_state__t_a52f223dbc82f89ccda07698378b033aa} 
+uint32\+\_\+t System\+State\+\_\+t::\+last\+\_\+health\+\_\+check}
+
+\Hypertarget{struct_system_state__t_ae6bf7366177eee8a8b4b5d0714bbc3e6}\index{SystemState\_t@{SystemState\_t}!last\_i2c\_status@{last\_i2c\_status}}
+\index{last\_i2c\_status@{last\_i2c\_status}!SystemState\_t@{SystemState\_t}}
+\doxysubsubsection{\texorpdfstring{last\_i2c\_status}{last\_i2c\_status}}
+{\footnotesize\ttfamily \label{struct_system_state__t_ae6bf7366177eee8a8b4b5d0714bbc3e6} 
+HAL\+\_\+\+Status\+Type\+Def System\+State\+\_\+t::\+last\+\_\+i2c\+\_\+status}
+
+flaga potwierdzająca poprawne uruchomienie 
+
+The documentation for this struct was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+signals\+\_\+generator/\+core/\+\+Inc/\+\doxymbox{\hyperlink{main_8h}{main.\+h}}\end{DoxyCompactItemize}

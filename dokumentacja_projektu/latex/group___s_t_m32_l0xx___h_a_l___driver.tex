@@ -1,0 +1,770 @@
+\doxysection{STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver }
+\hypertarget{group___s_t_m32_l0xx___h_a_l___driver}{}\label{group___s_t_m32_l0xx___h_a_l___driver}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+Collaboration diagram for STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver:\+
+% FIG 0
+\doxysubsubsection*{Topics}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{group___h_a_l}{HAL}}
+\item 
+\doxymbox{\hyperlink{group___c_o_r_t_e_x}{CORTEX}}
+\item 
+\doxymbox{\hyperlink{group___d_a_c}{DAC}}
+\item 
+\doxymbox{\hyperlink{group___d_a_c_ex}{DACEx}}
+\item 
+\doxymbox{\hyperlink{group___e_x_t_i}{EXTI}}
+\begin{DoxyCompactList}\small\item\em EXTI HAL module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___g_p_i_o}{GPIO}}
+\item 
+\doxymbox{\hyperlink{group___g_p_i_o_ex}{GPIOEx}}
+\item 
+\doxymbox{\hyperlink{group___p_w_r}{PWR}}
+\item 
+\doxymbox{\hyperlink{group___p_w_r_ex}{PWREx}}
+\item 
+\doxymbox{\hyperlink{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable}{AHB Peripheral Clock Sleep Enable Disable}}
+\begin{DoxyCompactList}\small\item\em Enable or disable the AHB peripheral clock during Low Power (Sleep) mode. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___r_c_c_ex___i_o_p_o_r_t___clock___sleep___enable___disable}{IOPORT Peripheral Clock Sleep Enable Disable}}
+\begin{DoxyCompactList}\small\item\em Enable or disable the IOPORT peripheral clock during Low Power (Sleep) mode. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___r_c_c_ex___a_p_b1___clock___sleep___enable___disable}{APB1 Peripheral Clock Sleep Enable Disable}}
+\begin{DoxyCompactList}\small\item\em Enable or disable the APB1 peripheral clock during Low Power (Sleep) mode. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___a_d_c}{ADC}}
+\begin{DoxyCompactList}\small\item\em ADC HAL module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___a_d_c_ex}{ADCEx}}
+\begin{DoxyCompactList}\small\item\em ADC Extended HAL module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___d_m_a}{DMA}}
+\begin{DoxyCompactList}\small\item\em DMA HAL module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___i2_c}{I2C}}
+\begin{DoxyCompactList}\small\item\em I2C HAL module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___i2_c_ex}{I2\+CEx}}
+\begin{DoxyCompactList}\small\item\em I2C Extended HAL module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___r_c_c}{RCC}}
+\begin{DoxyCompactList}\small\item\em RCC HAL module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___t_i_m}{TIM}}
+\begin{DoxyCompactList}\small\item\em TIM HAL module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___t_i_m_ex}{TIMEx}}
+\begin{DoxyCompactList}\small\item\em TIM Extended HAL module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___u_a_r_t}{UART}}
+\begin{DoxyCompactList}\small\item\em HAL UART module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___u_a_r_t_ex}{UARTEx}}
+\begin{DoxyCompactList}\small\item\em UART Extended HAL module driver. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{group___f_l_a_s_h}{FLASH}}
+\item 
+\doxymbox{\hyperlink{group___f_l_a_s_h_ex}{FLASHEx}}
+\item 
+\doxymbox{\hyperlink{group___f_l_a_s_h___r_a_m_f_u_n_c}{FLASH\+\_\+\+RAMFUNC}}
+\item 
+\doxymbox{\hyperlink{group___r_c_c_ex}{RCCEx}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gafca78bb6fbfed8a31ef7ee030d424b50}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+ENABLE\+\_\+\+IT}}()
+\begin{DoxyCompactList}\small\item\em Enable interrupt on RCC LSE CSS EXTI Line 19. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gaa5c2a31f367b8085be517e315b8c0196}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+DISABLE\+\_\+\+IT}}()
+\begin{DoxyCompactList}\small\item\em Disable interrupt on RCC LSE CSS EXTI Line 19. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gad5f8173d2752512c30375c9ca7890fbc}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+ENABLE\+\_\+\+EVENT}}()
+\begin{DoxyCompactList}\small\item\em Enable event on RCC LSE CSS EXTI Line 19. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga20711e52b237c9c598c87d5329a9700f}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+DISABLE\+\_\+\+EVENT}}()
+\begin{DoxyCompactList}\small\item\em Disable event on RCC LSE CSS EXTI Line 19. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga45a0bf105427b24b377125346b2e597d}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+ENABLE\+\_\+\+FALLING\+\_\+\+EDGE}}()
+\begin{DoxyCompactList}\small\item\em RCC LSE CSS EXTI line configuration:\+ set falling edge trigger. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga5b8a28d3896b67495b996d001084885e}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+DISABLE\+\_\+\+FALLING\+\_\+\+EDGE}}()
+\begin{DoxyCompactList}\small\item\em Disable the RCC LSE CSS Extended Interrupt Falling Trigger. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga14487ed9c109cb494cae4a9762b7c294}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+ENABLE\+\_\+\+RISING\+\_\+\+EDGE}}()
+\begin{DoxyCompactList}\small\item\em RCC LSE CSS EXTI line configuration:\+ set rising edge trigger. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga2746b06cbf0f080a600f3f895c95f3fb}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+DISABLE\+\_\+\+RISING\+\_\+\+EDGE}}()
+\begin{DoxyCompactList}\small\item\em Disable the RCC LSE CSS Extended Interrupt Rising Trigger. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga075e9194bfc08b5da32af130a74e7cb4}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+ENABLE\+\_\+\+RISING\+\_\+\+FALLING\+\_\+\+EDGE}}()
+\begin{DoxyCompactList}\small\item\em RCC LSE CSS EXTI line configuration:\+ set rising \& falling edge trigger. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gacea34070069d535080039e3067aba82d}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+DISABLE\+\_\+\+RISING\+\_\+\+FALLING\+\_\+\+EDGE}}()
+\begin{DoxyCompactList}\small\item\em Disable the RCC LSE CSS Extended Interrupt Rising \& Falling Trigger. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga65fa248e1dd8c7258a50ba03c4e2ff85}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+GET\+\_\+\+FLAG}}()
+\begin{DoxyCompactList}\small\item\em Check whether the specified RCC LSE CSS EXTI interrupt flag is set or not. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga6171e2da4b75a993142330025862864f}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+CLEAR\+\_\+\+FLAG}}()
+\begin{DoxyCompactList}\small\item\em Clear the RCC LSE CSS EXTI flag. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gac5a7ed26daae142eb6cce551728ee88c}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+GENERATE\+\_\+\+SWIT}}()
+\begin{DoxyCompactList}\small\item\em Generate a Software interrupt on selected EXTI line. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga90e36ab9a2478f1c6066432e230845a2}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+I2\+C1\+\_\+\+CONFIG}}(\+\_\+\+\_\+\+I2\+C1\+\_\+\+CLKSOURCE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Macro to configure the I2\+C1 clock (I2\+C1\+CLK). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gab9372aa811e622a602d2b3657790c8e7}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+I2\+C1\+\_\+\+SOURCE}}()
+\begin{DoxyCompactList}\small\item\em Macro to get the I2\+C1 clock source. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gaa413643f4a106ca54111e8ff510290ca}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+USART2\+\_\+\+CONFIG}}(\+\_\+\+\_\+\+USART2\+\_\+\+CLKSOURCE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Macro to configure the USART2 clock (USART2\+CLK). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga7f2fecdd9f75bb71677602f9b2c22dd7}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+USART2\+\_\+\+SOURCE}}()
+\begin{DoxyCompactList}\small\item\em Macro to get the USART2 clock source. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gac85728cc36ce921048d46f6f9be3bf39}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LPUART1\+\_\+\+CONFIG}}(\+\_\+\+\_\+\+LPUART1\+\_\+\+CLKSOURCE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Macro to configure the LPUART1 clock (LPUART1\+CLK). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga193015f4df5fb541bd4fbbc20d1e20ae}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+LPUART1\+\_\+\+SOURCE}}()
+\begin{DoxyCompactList}\small\item\em Macro to get the LPUART1 clock source. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga2a59d733248c7e8f36c2c6abd1dd2bb4}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LPTIM1\+\_\+\+CONFIG}}(\+\_\+\+\_\+\+LPTIM1\+\_\+\+CLKSOURCE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Macro to configure the LPTIM1 clock (LPTIM1\+CLK). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gad6688c07a2a8c314df547de8caf378bb}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+LPTIM1\+\_\+\+SOURCE}}()
+\begin{DoxyCompactList}\small\item\em Macro to get the LPTIM1 clock source. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gae069a430441e0547d753a7b47feaebd1}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+HSISTOP\+\_\+\+ENABLE}}()
+\begin{DoxyCompactList}\small\item\em Macro to enable the force of the Internal High Speed oscillator (HSI) in STOP mode to be quickly available as kernel clock for USART and I2C. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gaca5ca4b6c2cbd0e638b4c3b8b71cbc61}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+HSISTOP\+\_\+\+DISABLE}}()
+\begin{DoxyCompactList}\small\item\em Macro to disable the force of the Internal High Speed oscillator (HSI) in STOP mode to be quickly available as kernel clock for USART and I2C. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga9e21c193560567cfc3f908d733d9b19b}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSEDRIVE\+\_\+\+CONFIG}}(\+\_\+\+\_\+\+RCC\+\_\+\+LSEDRIVE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Macro to configures the External Low Speed oscillator (LSE) drive capability. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gada37410b216acbb9cd062f17c585517b}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+WAKEUPSTOP\+\_\+\+CLK\+\_\+\+CONFIG}}(\+\_\+\+\_\+\+RCC\+\_\+\+STOPWUCLK\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Macro to configures the wake up from stop clock. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga5d08471046a663db76d2252848a7d66c}{FLASH\+\_\+\+Erase\+Init\+Type\+Def::\+\+Type\+Erase}}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gab078898fc3e86294ce8335f6c03387b1}{FLASH\+\_\+\+Erase\+Init\+Type\+Def::\+\+Page\+Address}}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gad18bd4b3caaccd0d51a4faf3c6b3b57f}{FLASH\+\_\+\+Erase\+Init\+Type\+Def::\+\+Nb\+Pages}}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga46bffc2a63ea02e15b9187856535d890}{FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+Option\+Type}}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga2607ba046f7a3af46e7209b8f1e9e20d}{FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+WRPState}}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gaa3db423f4b3038a56b67ca2d48af79ff}{FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+WRPSector}}
+\item 
+uint8\+\_\+t \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga165bbb65be0086a30b13895594d274b1}{FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+RDPLevel}}
+\item 
+uint8\+\_\+t \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_ga14c9f3c032ca3073d0c33f0c2bf4d5f9}{FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+BORLevel}}
+\item 
+uint8\+\_\+t \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gae6c9b55d49bc9627a2319ba680a924de}{FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+USERConfig}}
+\item 
+uint8\+\_\+t \doxymbox{\hyperlink{group___s_t_m32_l0xx___h_a_l___driver_gaf4ddb72dcec578a41c940350aae6eb8c}{FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+BOOTBit1\+Config}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+\label{doc-define-members}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_doc-define-members}
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gab9372aa811e622a602d2b3657790c8e7}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_GET\_I2C1\_SOURCE@{\_\_HAL\_RCC\_GET\_I2C1\_SOURCE}}
+\index{\_\_HAL\_RCC\_GET\_I2C1\_SOURCE@{\_\_HAL\_RCC\_GET\_I2C1\_SOURCE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_GET\_I2C1\_SOURCE}{\_\_HAL\_RCC\_GET\_I2C1\_SOURCE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gab9372aa811e622a602d2b3657790c8e7} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+I2\+C1\+\_\+\+SOURCE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((uint32\_t)(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CCIPR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4d6642e349b787f27dba7198f0a93653}{RCC\_CCIPR\_I2C1SEL}})))}
+
+\end{DoxyCode}
+
+
+Macro to get the I2\+C1 clock source. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em The} & clock source can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c_ex___i2_c1___clock___source_ga2fc90800e3059c5e65977746386f651c}{RCC\+\_\+\+I2\+C1\+CLKSOURCE\+\_\+\+PCLK1} PCLK1 selected as I2\+C1 clock \item \doxylink{group___r_c_c_ex___i2_c1___clock___source_ga5645524b292048cfe127da02ba9b3df7}{RCC\+\_\+\+I2\+C1\+CLKSOURCE\+\_\+\+HSI} HSI selected as I2\+C1 clock \item \doxylink{group___r_c_c_ex___i2_c1___clock___source_ga1a04c52a4f4665188e40cd7f4018ea3f}{RCC\+\_\+\+I2\+C1\+CLKSOURCE\+\_\+\+SYSCLK} System Clock selected as I2\+C1 clock \end{DoxyItemize}
+\\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gad6688c07a2a8c314df547de8caf378bb}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_GET\_LPTIM1\_SOURCE@{\_\_HAL\_RCC\_GET\_LPTIM1\_SOURCE}}
+\index{\_\_HAL\_RCC\_GET\_LPTIM1\_SOURCE@{\_\_HAL\_RCC\_GET\_LPTIM1\_SOURCE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_GET\_LPTIM1\_SOURCE}{\_\_HAL\_RCC\_GET\_LPTIM1\_SOURCE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gad6688c07a2a8c314df547de8caf378bb} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+LPTIM1\+\_\+\+SOURCE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((uint32\_t)(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CCIPR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gad9eaab25edaafed6b067b7fdcb982f33}{RCC\_CCIPR\_LPTIM1SEL}})))}
+
+\end{DoxyCode}
+
+
+Macro to get the LPTIM1 clock source. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em The} & clock source can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c_ex___l_p_t_i_m1___clock___source_ga40cdb170aad26d4c4d0860ad5b35b455}{RCC\+\_\+\+LPTIM1\+CLKSOURCE\+\_\+\+PCLK1} PCLK1 selected as LPUART1 clock \item \doxylink{group___r_c_c_ex___l_p_t_i_m1___clock___source_gac6dc141d42b90f46a14f6dc653856055}{RCC\+\_\+\+LPTIM1\+CLKSOURCE\+\_\+\+LSI} HSI selected as LPUART1 clock \item \doxylink{group___r_c_c_ex___l_p_t_i_m1___clock___source_ga3194a321e6699246642dd78dcdefa7b9}{RCC\+\_\+\+LPTIM1\+CLKSOURCE\+\_\+\+HSI} System Clock selected as LPUART1 clock \item \doxylink{group___r_c_c_ex___l_p_t_i_m1___clock___source_ga6f268c170b61a50711db963c02356874}{RCC\+\_\+\+LPTIM1\+CLKSOURCE\+\_\+\+LSE} LSE selected as LPUART1 clock \end{DoxyItemize}
+\\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga193015f4df5fb541bd4fbbc20d1e20ae}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_GET\_LPUART1\_SOURCE@{\_\_HAL\_RCC\_GET\_LPUART1\_SOURCE}}
+\index{\_\_HAL\_RCC\_GET\_LPUART1\_SOURCE@{\_\_HAL\_RCC\_GET\_LPUART1\_SOURCE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_GET\_LPUART1\_SOURCE}{\_\_HAL\_RCC\_GET\_LPUART1\_SOURCE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga193015f4df5fb541bd4fbbc20d1e20ae} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+LPUART1\+\_\+\+SOURCE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((uint32\_t)(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CCIPR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gae7ae21eb98c76d77916109c378bd1bfe}{RCC\_CCIPR\_LPUART1SEL}})))}
+
+\end{DoxyCode}
+
+
+Macro to get the LPUART1 clock source. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em The} & clock source can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_ga8158f86dafbb5879aed91b766f64f360}{RCC\+\_\+\+LPUART1\+CLKSOURCE\+\_\+\+PCLK1} PCLK1 selected as LPUART1 clock \item \doxylink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_gacbe5b8226a6804b33af9409d3de4986d}{RCC\+\_\+\+LPUART1\+CLKSOURCE\+\_\+\+HSI} HSI selected as LPUART1 clock \item \doxylink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_gaec4723bf0172e21fcd0a1f85404c370d}{RCC\+\_\+\+LPUART1\+CLKSOURCE\+\_\+\+SYSCLK} System Clock selected as LPUART1 clock \item \doxylink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_gaf12ce77cb8bf9ec5b4053c7c3df8d8a0}{RCC\+\_\+\+LPUART1\+CLKSOURCE\+\_\+\+LSE} LSE selected as LPUART1 clock \end{DoxyItemize}
+\\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga7f2fecdd9f75bb71677602f9b2c22dd7}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_GET\_USART2\_SOURCE@{\_\_HAL\_RCC\_GET\_USART2\_SOURCE}}
+\index{\_\_HAL\_RCC\_GET\_USART2\_SOURCE@{\_\_HAL\_RCC\_GET\_USART2\_SOURCE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_GET\_USART2\_SOURCE}{\_\_HAL\_RCC\_GET\_USART2\_SOURCE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga7f2fecdd9f75bb71677602f9b2c22dd7} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+USART2\+\_\+\+SOURCE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((uint32\_t)(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CCIPR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga82c3fac770b150f2989fb4c45648aaed}{RCC\_CCIPR\_USART2SEL}})))}
+
+\end{DoxyCode}
+
+
+Macro to get the USART2 clock source. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em The} & clock source can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gab289cffbef2f41c7df1866d7da23e8ec}{RCC\+\_\+\+USART2\+CLKSOURCE\+\_\+\+PCLK1} PCLK1 selected as USART2 clock \item \doxylink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gae2ca7c150d24aa19b3cdfff9859872fc}{RCC\+\_\+\+USART2\+CLKSOURCE\+\_\+\+HSI} HSI selected as USART2 clock \item \doxylink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gab06c008b4b6015e3a13fbbdbfe8d0121}{RCC\+\_\+\+USART2\+CLKSOURCE\+\_\+\+SYSCLK} System Clock selected as USART2 clock \item \doxylink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gae95fa6fc4e888e6ea48d8f83ea4c0f4b}{RCC\+\_\+\+USART2\+CLKSOURCE\+\_\+\+LSE} LSE selected as USART2 clock \end{DoxyItemize}
+\\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gaca5ca4b6c2cbd0e638b4c3b8b71cbc61}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_HSISTOP\_DISABLE@{\_\_HAL\_RCC\_HSISTOP\_DISABLE}}
+\index{\_\_HAL\_RCC\_HSISTOP\_DISABLE@{\_\_HAL\_RCC\_HSISTOP\_DISABLE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_HSISTOP\_DISABLE}{\_\_HAL\_RCC\_HSISTOP\_DISABLE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gaca5ca4b6c2cbd0e638b4c3b8b71cbc61} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+HSISTOP\+\_\+\+DISABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaa9172ae30b26b2daad9442579b8e2dd0}{RCC\_CR\_HSIKERON}})}
+
+\end{DoxyCode}
+
+
+Macro to disable the force of the Internal High Speed oscillator (HSI) in STOP mode to be quickly available as kernel clock for USART and I2C. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gae069a430441e0547d753a7b47feaebd1}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_HSISTOP\_ENABLE@{\_\_HAL\_RCC\_HSISTOP\_ENABLE}}
+\index{\_\_HAL\_RCC\_HSISTOP\_ENABLE@{\_\_HAL\_RCC\_HSISTOP\_ENABLE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_HSISTOP\_ENABLE}{\_\_HAL\_RCC\_HSISTOP\_ENABLE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gae069a430441e0547d753a7b47feaebd1} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+HSISTOP\+\_\+\+ENABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaa9172ae30b26b2daad9442579b8e2dd0}{RCC\_CR\_HSIKERON}})}
+
+\end{DoxyCode}
+
+
+Macro to enable the force of the Internal High Speed oscillator (HSI) in STOP mode to be quickly available as kernel clock for USART and I2C. 
+
+\begin{DoxyNote}{Note}
+The Enable of this function has not effect on the HSION bit. 
+\end{DoxyNote}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga90e36ab9a2478f1c6066432e230845a2}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_I2C1\_CONFIG@{\_\_HAL\_RCC\_I2C1\_CONFIG}}
+\index{\_\_HAL\_RCC\_I2C1\_CONFIG@{\_\_HAL\_RCC\_I2C1\_CONFIG}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_I2C1\_CONFIG}{\_\_HAL\_RCC\_I2C1\_CONFIG}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga90e36ab9a2478f1c6066432e230845a2} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+I2\+C1\+\_\+\+CONFIG(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+I2\+C1\+\_\+\+CLKSOURCE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\_REG}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CCIPR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4d6642e349b787f27dba7198f0a93653}{RCC\_CCIPR\_I2C1SEL}},\ (uint32\_t)(\_\_I2C1\_CLKSOURCE\_\_))}
+
+\end{DoxyCode}
+
+
+Macro to configure the I2\+C1 clock (I2\+C1\+CLK). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+I2\+C1\+\_\+\+CLKSOURCE\+\_\+\+\_\+} & specifies the I2\+C1 clock source. This parameter can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c_ex___i2_c1___clock___source_ga2fc90800e3059c5e65977746386f651c}{RCC\+\_\+\+I2\+C1\+CLKSOURCE\+\_\+\+PCLK1} PCLK1 selected as I2\+C1 clock \item \doxylink{group___r_c_c_ex___i2_c1___clock___source_ga5645524b292048cfe127da02ba9b3df7}{RCC\+\_\+\+I2\+C1\+CLKSOURCE\+\_\+\+HSI} HSI selected as I2\+C1 clock \item \doxylink{group___r_c_c_ex___i2_c1___clock___source_ga1a04c52a4f4665188e40cd7f4018ea3f}{RCC\+\_\+\+I2\+C1\+CLKSOURCE\+\_\+\+SYSCLK} System Clock selected as I2\+C1 clock \end{DoxyItemize}
+\\
+\hline
+\end{DoxyParams}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga2a59d733248c7e8f36c2c6abd1dd2bb4}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LPTIM1\_CONFIG@{\_\_HAL\_RCC\_LPTIM1\_CONFIG}}
+\index{\_\_HAL\_RCC\_LPTIM1\_CONFIG@{\_\_HAL\_RCC\_LPTIM1\_CONFIG}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LPTIM1\_CONFIG}{\_\_HAL\_RCC\_LPTIM1\_CONFIG}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga2a59d733248c7e8f36c2c6abd1dd2bb4} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LPTIM1\+\_\+\+CONFIG(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+LPTIM1\+\_\+\+CLKSOURCE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\_REG}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CCIPR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gad9eaab25edaafed6b067b7fdcb982f33}{RCC\_CCIPR\_LPTIM1SEL}},\ (uint32\_t)(\_\_LPTIM1\_CLKSOURCE\_\_))}
+
+\end{DoxyCode}
+
+
+Macro to configure the LPTIM1 clock (LPTIM1\+CLK). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+LPTIM1\+\_\+\+CLKSOURCE\+\_\+\+\_\+} & specifies the LPTIM1 clock source. This parameter can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c_ex___l_p_t_i_m1___clock___source_ga40cdb170aad26d4c4d0860ad5b35b455}{RCC\+\_\+\+LPTIM1\+CLKSOURCE\+\_\+\+PCLK1} PCLK1 selected as LPTIM1 clock \item \doxylink{group___r_c_c_ex___l_p_t_i_m1___clock___source_gac6dc141d42b90f46a14f6dc653856055}{RCC\+\_\+\+LPTIM1\+CLKSOURCE\+\_\+\+LSI} HSI selected as LPTIM1 clock \item \doxylink{group___r_c_c_ex___l_p_t_i_m1___clock___source_ga3194a321e6699246642dd78dcdefa7b9}{RCC\+\_\+\+LPTIM1\+CLKSOURCE\+\_\+\+HSI} LSI selected as LPTIM1 clock \item \doxylink{group___r_c_c_ex___l_p_t_i_m1___clock___source_ga6f268c170b61a50711db963c02356874}{RCC\+\_\+\+LPTIM1\+CLKSOURCE\+\_\+\+LSE} LSE selected as LPTIM1 clock \end{DoxyItemize}
+\\
+\hline
+\end{DoxyParams}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gac85728cc36ce921048d46f6f9be3bf39}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LPUART1\_CONFIG@{\_\_HAL\_RCC\_LPUART1\_CONFIG}}
+\index{\_\_HAL\_RCC\_LPUART1\_CONFIG@{\_\_HAL\_RCC\_LPUART1\_CONFIG}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LPUART1\_CONFIG}{\_\_HAL\_RCC\_LPUART1\_CONFIG}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gac85728cc36ce921048d46f6f9be3bf39} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LPUART1\+\_\+\+CONFIG(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+LPUART1\+\_\+\+CLKSOURCE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\_REG}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CCIPR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gae7ae21eb98c76d77916109c378bd1bfe}{RCC\_CCIPR\_LPUART1SEL}},\ (uint32\_t)(\_\_LPUART1\_CLKSOURCE\_\_))}
+
+\end{DoxyCode}
+
+
+Macro to configure the LPUART1 clock (LPUART1\+CLK). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+LPUART1\+\_\+\+CLKSOURCE\+\_\+\+\_\+} & specifies the LPUART1 clock source. This parameter can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_ga8158f86dafbb5879aed91b766f64f360}{RCC\+\_\+\+LPUART1\+CLKSOURCE\+\_\+\+PCLK1} PCLK1 selected as LPUART1 clock \item \doxylink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_gacbe5b8226a6804b33af9409d3de4986d}{RCC\+\_\+\+LPUART1\+CLKSOURCE\+\_\+\+HSI} HSI selected as LPUART1 clock \item \doxylink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_gaec4723bf0172e21fcd0a1f85404c370d}{RCC\+\_\+\+LPUART1\+CLKSOURCE\+\_\+\+SYSCLK} System Clock selected as LPUART1 clock \item \doxylink{group___r_c_c_ex___l_p_u_a_r_t1___clock___source_gaf12ce77cb8bf9ec5b4053c7c3df8d8a0}{RCC\+\_\+\+LPUART1\+CLKSOURCE\+\_\+\+LSE} LSE selected as LPUART1 clock \end{DoxyItemize}
+\\
+\hline
+\end{DoxyParams}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga6171e2da4b75a993142330025862864f}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_CLEAR\_FLAG@{\_\_HAL\_RCC\_LSECSS\_EXTI\_CLEAR\_FLAG}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_CLEAR\_FLAG@{\_\_HAL\_RCC\_LSECSS\_EXTI\_CLEAR\_FLAG}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_CLEAR\_FLAG}{\_\_HAL\_RCC\_LSECSS\_EXTI\_CLEAR\_FLAG}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga6171e2da4b75a993142330025862864f} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+CLEAR\+\_\+\+FLAG(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>PR\ =\ (\doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}}))}
+
+\end{DoxyCode}
+
+
+Clear the RCC LSE CSS EXTI flag. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None.} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga20711e52b237c9c598c87d5329a9700f}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_EVENT@{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_EVENT}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_EVENT@{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_EVENT}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_EVENT}{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_EVENT}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga20711e52b237c9c598c87d5329a9700f} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+DISABLE\+\_\+\+EVENT(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>EMR,\ \doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}})}
+
+\end{DoxyCode}
+
+
+Disable event on RCC LSE CSS EXTI Line 19. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None.} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga5b8a28d3896b67495b996d001084885e}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_FALLING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_FALLING\_EDGE}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_FALLING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_FALLING\_EDGE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_FALLING\_EDGE}{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_FALLING\_EDGE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga5b8a28d3896b67495b996d001084885e} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+DISABLE\+\_\+\+FALLING\+\_\+\+EDGE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>FTSR,\ \doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}})}
+
+\end{DoxyCode}
+
+
+Disable the RCC LSE CSS Extended Interrupt Falling Trigger. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None.} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gaa5c2a31f367b8085be517e315b8c0196}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_IT@{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_IT}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_IT@{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_IT}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_IT}{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_IT}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gaa5c2a31f367b8085be517e315b8c0196} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+DISABLE\+\_\+\+IT(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>IMR,\ \doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}})}
+
+\end{DoxyCode}
+
+
+Disable interrupt on RCC LSE CSS EXTI Line 19. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga2746b06cbf0f080a600f3f895c95f3fb}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_EDGE}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_EDGE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_EDGE}{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_EDGE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga2746b06cbf0f080a600f3f895c95f3fb} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+DISABLE\+\_\+\+RISING\+\_\+\+EDGE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>RTSR,\ \doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}})}
+
+\end{DoxyCode}
+
+
+Disable the RCC LSE CSS Extended Interrupt Rising Trigger. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None.} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gacea34070069d535080039e3067aba82d}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_FALLING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_FALLING\_EDGE}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_FALLING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_FALLING\_EDGE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_FALLING\_EDGE}{\_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_FALLING\_EDGE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gacea34070069d535080039e3067aba82d} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+DISABLE\+\_\+\+RISING\+\_\+\+FALLING\+\_\+\+EDGE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keywordflow}{do}\ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_RISING\_EDGE();\ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \_\_HAL\_RCC\_LSECSS\_EXTI\_DISABLE\_FALLING\_EDGE();\ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\}\ \textcolor{keywordflow}{while}(0)}
+
+\end{DoxyCode}
+
+
+Disable the RCC LSE CSS Extended Interrupt Rising \& Falling Trigger. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None.} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gad5f8173d2752512c30375c9ca7890fbc}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_EVENT@{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_EVENT}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_EVENT@{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_EVENT}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_EVENT}{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_EVENT}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gad5f8173d2752512c30375c9ca7890fbc} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+ENABLE\+\_\+\+EVENT(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>EMR,\ \doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}})}
+
+\end{DoxyCode}
+
+
+Enable event on RCC LSE CSS EXTI Line 19. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None.} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga45a0bf105427b24b377125346b2e597d}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_FALLING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_FALLING\_EDGE}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_FALLING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_FALLING\_EDGE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_FALLING\_EDGE}{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_FALLING\_EDGE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga45a0bf105427b24b377125346b2e597d} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+ENABLE\+\_\+\+FALLING\+\_\+\+EDGE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>FTSR,\ \doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}})}
+
+\end{DoxyCode}
+
+
+RCC LSE CSS EXTI line configuration:\+ set falling edge trigger. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None.} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gafca78bb6fbfed8a31ef7ee030d424b50}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_IT@{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_IT}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_IT@{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_IT}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_IT}{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_IT}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gafca78bb6fbfed8a31ef7ee030d424b50} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+ENABLE\+\_\+\+IT(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>IMR,\ \doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}})}
+
+\end{DoxyCode}
+
+
+Enable interrupt on RCC LSE CSS EXTI Line 19. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga14487ed9c109cb494cae4a9762b7c294}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_EDGE}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_EDGE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_EDGE}{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_EDGE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga14487ed9c109cb494cae4a9762b7c294} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+ENABLE\+\_\+\+RISING\+\_\+\+EDGE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>RTSR,\ \doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}})}
+
+\end{DoxyCode}
+
+
+RCC LSE CSS EXTI line configuration:\+ set rising edge trigger. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None.} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga075e9194bfc08b5da32af130a74e7cb4}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_FALLING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_FALLING\_EDGE}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_FALLING\_EDGE@{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_FALLING\_EDGE}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_FALLING\_EDGE}{\_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_FALLING\_EDGE}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga075e9194bfc08b5da32af130a74e7cb4} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+ENABLE\+\_\+\+RISING\+\_\+\+FALLING\+\_\+\+EDGE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keywordflow}{do}\ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_RISING\_EDGE();\ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \_\_HAL\_RCC\_LSECSS\_EXTI\_ENABLE\_FALLING\_EDGE();\ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\}\ \textcolor{keywordflow}{while}(0)}
+
+\end{DoxyCode}
+
+
+RCC LSE CSS EXTI line configuration:\+ set rising \& falling edge trigger. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None.} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gac5a7ed26daae142eb6cce551728ee88c}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_GENERATE\_SWIT@{\_\_HAL\_RCC\_LSECSS\_EXTI\_GENERATE\_SWIT}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_GENERATE\_SWIT@{\_\_HAL\_RCC\_LSECSS\_EXTI\_GENERATE\_SWIT}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_GENERATE\_SWIT}{\_\_HAL\_RCC\_LSECSS\_EXTI\_GENERATE\_SWIT}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gac5a7ed26daae142eb6cce551728ee88c} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+GENERATE\+\_\+\+SWIT(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>SWIER,\ \doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}})}
+
+\end{DoxyCode}
+
+
+Generate a Software interrupt on selected EXTI line. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em None.} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga65fa248e1dd8c7258a50ba03c4e2ff85}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSECSS\_EXTI\_GET\_FLAG@{\_\_HAL\_RCC\_LSECSS\_EXTI\_GET\_FLAG}}
+\index{\_\_HAL\_RCC\_LSECSS\_EXTI\_GET\_FLAG@{\_\_HAL\_RCC\_LSECSS\_EXTI\_GET\_FLAG}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSECSS\_EXTI\_GET\_FLAG}{\_\_HAL\_RCC\_LSECSS\_EXTI\_GET\_FLAG}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga65fa248e1dd8c7258a50ba03c4e2ff85} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSECSS\+\_\+\+EXTI\+\_\+\+GET\+\_\+\+FLAG(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}}-\/>PR\ \&\ (\doxymbox{\hyperlink{group___r_c_c_ex___e_x_t_i___l_i_n_e___l_s_e_c_s_s_ga9b28da23df63fe2a235536edd669d8e9}{RCC\_EXTI\_LINE\_LSECSS}}))}
+
+\end{DoxyCode}
+
+
+Check whether the specified RCC LSE CSS EXTI interrupt flag is set or not. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em \doxylink{group___peripheral__declaration_ga9189e770cd9b63dadd36683eb9843cac}{EXTI}} & RCC LSE CSS Line Status. \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga9e21c193560567cfc3f908d733d9b19b}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_LSEDRIVE\_CONFIG@{\_\_HAL\_RCC\_LSEDRIVE\_CONFIG}}
+\index{\_\_HAL\_RCC\_LSEDRIVE\_CONFIG@{\_\_HAL\_RCC\_LSEDRIVE\_CONFIG}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_LSEDRIVE\_CONFIG}{\_\_HAL\_RCC\_LSEDRIVE\_CONFIG}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga9e21c193560567cfc3f908d733d9b19b} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+LSEDRIVE\+\_\+\+CONFIG(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+RCC\+\_\+\+LSEDRIVE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\_REG}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CSR,\(\backslash\)}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga94035e22789daabd92f0033fde51f815}{RCC\_CSR\_LSEDRV}},\ (uint32\_t)(\_\_RCC\_LSEDRIVE\_\_)\ ))}
+
+\end{DoxyCode}
+
+
+Macro to configures the External Low Speed oscillator (LSE) drive capability. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+RCC\+\_\+\+LSEDRIVE\+\_\+\+\_\+} & specifies the new state of the LSE drive capability. This parameter can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c_ex___l_s_e_drive___configuration_gab5fa5b50304710db2d7f6d583a225da3}{RCC\+\_\+\+LSEDRIVE\+\_\+\+LOW} LSE oscillator low drive capability. \item \doxylink{group___r_c_c_ex___l_s_e_drive___configuration_ga1151beb7f9869e91fe7617936ad0efff}{RCC\+\_\+\+LSEDRIVE\+\_\+\+MEDIUMLOW} LSE oscillator medium low drive capability. \item \doxylink{group___r_c_c_ex___l_s_e_drive___configuration_ga295eed1e1368d526fa0f6356ceecbc48}{RCC\+\_\+\+LSEDRIVE\+\_\+\+MEDIUMHIGH} LSE oscillator medium high drive capability. \item \doxylink{group___r_c_c_ex___l_s_e_drive___configuration_ga90b0854f3813d7ab2781519bfa58fd95}{RCC\+\_\+\+LSEDRIVE\+\_\+\+HIGH} LSE oscillator high drive capability. \end{DoxyItemize}
+\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gaa413643f4a106ca54111e8ff510290ca}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_USART2\_CONFIG@{\_\_HAL\_RCC\_USART2\_CONFIG}}
+\index{\_\_HAL\_RCC\_USART2\_CONFIG@{\_\_HAL\_RCC\_USART2\_CONFIG}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_USART2\_CONFIG}{\_\_HAL\_RCC\_USART2\_CONFIG}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gaa413643f4a106ca54111e8ff510290ca} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+USART2\+\_\+\+CONFIG(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+USART2\+\_\+\+CLKSOURCE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\_REG}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CCIPR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga82c3fac770b150f2989fb4c45648aaed}{RCC\_CCIPR\_USART2SEL}},\ (uint32\_t)(\_\_USART2\_CLKSOURCE\_\_))}
+
+\end{DoxyCode}
+
+
+Macro to configure the USART2 clock (USART2\+CLK). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+USART2\+\_\+\+CLKSOURCE\+\_\+\+\_\+} & specifies the USART2 clock source. This parameter can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gab289cffbef2f41c7df1866d7da23e8ec}{RCC\+\_\+\+USART2\+CLKSOURCE\+\_\+\+PCLK1} PCLK1 selected as USART2 clock \item \doxylink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gae2ca7c150d24aa19b3cdfff9859872fc}{RCC\+\_\+\+USART2\+CLKSOURCE\+\_\+\+HSI} HSI selected as USART2 clock \item \doxylink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gab06c008b4b6015e3a13fbbdbfe8d0121}{RCC\+\_\+\+USART2\+CLKSOURCE\+\_\+\+SYSCLK} System Clock selected as USART2 clock \item \doxylink{group___r_c_c_ex___u_s_a_r_t2___clock___source_gae95fa6fc4e888e6ea48d8f83ea4c0f4b}{RCC\+\_\+\+USART2\+CLKSOURCE\+\_\+\+LSE} LSE selected as USART2 clock \end{DoxyItemize}
+\\
+\hline
+\end{DoxyParams}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gada37410b216acbb9cd062f17c585517b}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!\_\_HAL\_RCC\_WAKEUPSTOP\_CLK\_CONFIG@{\_\_HAL\_RCC\_WAKEUPSTOP\_CLK\_CONFIG}}
+\index{\_\_HAL\_RCC\_WAKEUPSTOP\_CLK\_CONFIG@{\_\_HAL\_RCC\_WAKEUPSTOP\_CLK\_CONFIG}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{\_\_HAL\_RCC\_WAKEUPSTOP\_CLK\_CONFIG}{\_\_HAL\_RCC\_WAKEUPSTOP\_CLK\_CONFIG}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gada37410b216acbb9cd062f17c585517b} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+WAKEUPSTOP\+\_\+\+CLK\+\_\+\+CONFIG(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+RCC\+\_\+\+STOPWUCLK\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\_REG}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CFGR,\(\backslash\)}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga623e4f1eb613f4793d3d500c1cfd746a}{RCC\_CFGR\_STOPWUCK}},\ (uint32\_t)(\_\_RCC\_STOPWUCLK\_\_)\ ))}
+
+\end{DoxyCode}
+
+
+Macro to configures the wake up from stop clock. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+RCC\+\_\+\+STOPWUCLK\+\_\+\+\_\+} & specifies the clock source used after wake up from stop This parameter can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c_ex___stop_wake_up___clock_gac18b40ff768e227cbb2f661b9f40373a}{RCC\+\_\+\+STOP\+\_\+\+WAKEUPCLOCK\+\_\+\+MSI} MSI selected as system clock source \item \doxylink{group___r_c_c_ex___stop_wake_up___clock_ga7230033023839d06ad8cad89ea60a6c9}{RCC\+\_\+\+STOP\+\_\+\+WAKEUPCLOCK\+\_\+\+HSI} HSI selected as system clock source \end{DoxyItemize}
+\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+
+
+\label{doc-var-members}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gaf4ddb72dcec578a41c940350aae6eb8c}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!BOOTBit1Config@{BOOTBit1Config}}
+\index{BOOTBit1Config@{BOOTBit1Config}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{BOOTBit1Config}{BOOTBit1Config}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gaf4ddb72dcec578a41c940350aae6eb8c} 
+uint8\+\_\+t FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+BOOTBit1\+Config}
+
+BOOT1\+Config:\+ Together with input pad Boot0, this bit selects the boot source, flash, ram or system memory This parameter can be a value of \doxylink{group___f_l_a_s_h_ex___option___bytes___b_o_o_t_bit1}{FLASH Option Bytes BOOT Bit1 Setup} \Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga14c9f3c032ca3073d0c33f0c2bf4d5f9}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!BORLevel@{BORLevel}}
+\index{BORLevel@{BORLevel}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{BORLevel}{BORLevel}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga14c9f3c032ca3073d0c33f0c2bf4d5f9} 
+uint8\+\_\+t FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+BORLevel}
+
+BORLevel:\+ Set the BOR Level. This parameter can be a value of \doxylink{group___f_l_a_s_h_ex___option___bytes___b_o_r___level}{FLASHEx Option Bytes BOR Level} \Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gad18bd4b3caaccd0d51a4faf3c6b3b57f}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!NbPages@{NbPages}}
+\index{NbPages@{NbPages}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{NbPages}{NbPages}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gad18bd4b3caaccd0d51a4faf3c6b3b57f} 
+uint32\+\_\+t FLASH\+\_\+\+Erase\+Init\+Type\+Def::\+\+Nb\+Pages}
+
+Nb\+Pages:\+ Number of pages to be erased. This parameter must be a value between 1 and (max number of pages -\/ value of Initial page) \Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga46bffc2a63ea02e15b9187856535d890}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!OptionType@{OptionType}}
+\index{OptionType@{OptionType}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{OptionType}{OptionType}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga46bffc2a63ea02e15b9187856535d890} 
+uint32\+\_\+t FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+Option\+Type}
+
+Option\+Type:\+ Option byte to be configured. This parameter can be a value of \doxylink{group___f_l_a_s_h_ex___option___type}{FLASHEx Option Type} \Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gab078898fc3e86294ce8335f6c03387b1}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!PageAddress@{PageAddress}}
+\index{PageAddress@{PageAddress}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{PageAddress}{PageAddress}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gab078898fc3e86294ce8335f6c03387b1} 
+uint32\+\_\+t FLASH\+\_\+\+Erase\+Init\+Type\+Def::\+\+Page\+Address}
+
+Page\+Address:\+ Initial FLASH address to be erased This parameter must be a value belonging to FLASH Program address (depending on the devices) \Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga165bbb65be0086a30b13895594d274b1}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!RDPLevel@{RDPLevel}}
+\index{RDPLevel@{RDPLevel}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{RDPLevel}{RDPLevel}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga165bbb65be0086a30b13895594d274b1} 
+uint8\+\_\+t FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+RDPLevel}
+
+RDPLevel:\+ Set the read protection level. This parameter can be a value of \doxylink{group___f_l_a_s_h_ex___option___bytes___read___protection}{FLASHEx Option Bytes Read Protection} \Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga5d08471046a663db76d2252848a7d66c}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!TypeErase@{TypeErase}}
+\index{TypeErase@{TypeErase}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{TypeErase}{TypeErase}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga5d08471046a663db76d2252848a7d66c} 
+uint32\+\_\+t FLASH\+\_\+\+Erase\+Init\+Type\+Def::\+\+Type\+Erase}
+
+Type\+Erase:\+ Page Erase only. This parameter can be a value of \doxylink{group___f_l_a_s_h_ex___type___erase}{FLASHEx\+\_\+\+Type\+\_\+\+Erase} \Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gae6c9b55d49bc9627a2319ba680a924de}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!USERConfig@{USERConfig}}
+\index{USERConfig@{USERConfig}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{USERConfig}{USERConfig}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gae6c9b55d49bc9627a2319ba680a924de} 
+uint8\+\_\+t FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+USERConfig}
+
+USERConfig:\+ Program the FLASH User Option Byte:\+ IWDG\+\_\+\+SW /\+ RST\+\_\+\+STOP /\+ RST\+\_\+\+STDBY. This parameter can be a combination of \doxylink{group___f_l_a_s_h_ex___option___bytes___i_watchdog}{FLASHEx Option Bytes IWatchdog}, \doxylink{group___f_l_a_s_h_ex___option___bytes__n_r_s_t___s_t_o_p}{FLASHEx Option Bytes n\+RST\+\_\+\+STOP} and \doxylink{group___f_l_a_s_h_ex___option___bytes__n_r_s_t___s_t_d_b_y}{FLASHEx Option Bytes n\+RST\+\_\+\+STDBY} \Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_gaa3db423f4b3038a56b67ca2d48af79ff}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!WRPSector@{WRPSector}}
+\index{WRPSector@{WRPSector}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{WRPSector}{WRPSector}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_gaa3db423f4b3038a56b67ca2d48af79ff} 
+uint32\+\_\+t FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+WRPSector}
+
+WRPSector:\+ This bitfield specifies the sector (s) which are write protected. This parameter can be a combination of FLASHEx\+\_\+\+Option\+\_\+\+Bytes\+\_\+\+Write\+\_\+\+Protection \Hypertarget{group___s_t_m32_l0xx___h_a_l___driver_ga2607ba046f7a3af46e7209b8f1e9e20d}\index{STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}!WRPState@{WRPState}}
+\index{WRPState@{WRPState}!STM32L0xx\_HAL\_Driver@{STM32L0xx\_HAL\_Driver}}
+\doxysubsubsection{\texorpdfstring{WRPState}{WRPState}}
+{\footnotesize\ttfamily \label{group___s_t_m32_l0xx___h_a_l___driver_ga2607ba046f7a3af46e7209b8f1e9e20d} 
+uint32\+\_\+t FLASH\+\_\+\+OBProgram\+Init\+Type\+Def::\+\+WRPState}
+
+WRPState:\+ Write protection activation or deactivation. This parameter can be a value of \doxylink{group___f_l_a_s_h_ex___w_r_p___state}{FLASHEx WRP State} \input{group___h_a_l}
+\input{group___c_o_r_t_e_x}
+\input{group___d_a_c}
+\input{group___d_a_c_ex}
+\input{group___e_x_t_i}
+\input{group___g_p_i_o}
+\input{group___g_p_i_o_ex}
+\input{group___p_w_r}
+\input{group___p_w_r_ex}
+\input{group___r_c_c_ex___a_h_b___clock___sleep___enable___disable}
+\input{group___r_c_c_ex___i_o_p_o_r_t___clock___sleep___enable___disable}
+\input{group___r_c_c_ex___a_p_b1___clock___sleep___enable___disable}
+\input{group___a_d_c}
+\input{group___a_d_c_ex}
+\input{group___d_m_a}
+\input{group___i2_c}
+\input{group___i2_c_ex}
+\input{group___r_c_c}
+\input{group___t_i_m}
+\input{group___t_i_m_ex}
+\input{group___u_a_r_t}
+\input{group___u_a_r_t_ex}
+\input{group___f_l_a_s_h}
+\input{group___f_l_a_s_h_ex}
+\input{group___f_l_a_s_h___r_a_m_f_u_n_c}
+\input{group___r_c_c_ex}

@@ -1,0 +1,167 @@
+\doxysection{signals\+\_\+generator/\+core/\+\+Src/\+stm32l0xx\+\_\+it.c File Reference}
+\hypertarget{stm32l0xx__it_8c}{}\label{stm32l0xx__it_8c}\index{signals\_generator/core/Src/stm32l0xx\_it.c@{signals\_generator/core/Src/stm32l0xx\_it.c}}
+
+
+Interrupt Service Routines.  
+
+
+{\ttfamily \+\#include "{}main.\+h"{}}\newline
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+it.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{stm32l0xx__it_8c_a6ad7a5e3ee69cb6db6a6b9111ba898bc}{NMI\+\_\+\+Handler}} (void)
+\begin{DoxyCompactList}\small\item\em This function handles Non maskable Interrupt. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{stm32l0xx__it_8c_a2bffc10d5bd4106753b7c30e86903bea}{Hard\+Fault\+\_\+\+Handler}} (void)
+\begin{DoxyCompactList}\small\item\em This function handles Hard fault interrupt. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{stm32l0xx__it_8c_a3e5ddb3df0d62f2dc357e64a3f04a6ce}{SVC\+\_\+\+Handler}} (void)
+\begin{DoxyCompactList}\small\item\em This function handles System service call via SWI instruction. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{stm32l0xx__it_8c_a6303e1f258cbdc1f970ce579cc015623}{Pend\+SV\+\_\+\+Handler}} (void)
+\begin{DoxyCompactList}\small\item\em This function handles Pendable request for system service. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{stm32l0xx__it_8c_ab5e09814056d617c521549e542639b7e}{Sys\+Tick\+\_\+\+Handler}} (void)
+\begin{DoxyCompactList}\small\item\em This function handles System tick timer. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{stm32l0xx__it_8c_a3595b205bdfadf55a525f2d4f438d122}{EXTI4\+\_\+15\+\_\+\+IRQHandler}} (void)
+\begin{DoxyCompactList}\small\item\em This function handles EXTI line 4 to 15 interrupts. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{stm32l0xx__it_8c_aa3195e116f1b68a5e2acb9ebbd148d0e}{DMA1\+\_\+\+Channel4\+\_\+5\+\_\+6\+\_\+7\+\_\+\+IRQHandler}} (void)
+\begin{DoxyCompactList}\small\item\em This function handles DMA1 channel 4, channel 5, channel 6 and channel 7 interrupts. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{stm32l0xx__it_8c_a66180d7bef479114519b508f6d2beb10}{ADC1\+\_\+\+COMP\+\_\+\+IRQHandler}} (void)
+\begin{DoxyCompactList}\small\item\em This function handles ADC, COMP1 and COMP2 interrupts (COMP interrupts through EXTI lines 21 and 22). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{stm32l0xx__it_8c_a0ca6fd0e6f77921dd1123539857ba0a8}{USART2\+\_\+\+IRQHandler}} (void)
+\begin{DoxyCompactList}\small\item\em This function handles USART2 global interrupt /\+ USART2 wake-\/up interrupt through EXTI line 26. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+ADC\+\_\+\+Handle\+Type\+Def \doxymbox{\hyperlink{stm32l0xx__it_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}}
+\item 
+DMA\+\_\+\+Handle\+Type\+Def \doxymbox{\hyperlink{stm32l0xx__it_8c_a616b4214579049625359b161e7d93d3a}{hdma\+\_\+dac\+\_\+ch2}}
+\item 
+UART\+\_\+\+Handle\+Type\+Def \doxymbox{\hyperlink{stm32l0xx__it_8c_aa9479c261d65eecedd3d9582f7f0f89c}{huart2}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Interrupt Service Routines. 
+
+\begin{DoxyAttention}{Attention}
+
+\end{DoxyAttention}
+Copyright (c) 2025 STMicroelectronics. All rights reserved.
+
+This software is licensed under terms that can be found in the LICENSE file in the root directory of this software component. If no LICENSE file comes with this software, it is provided AS-\/\+IS. 
+
+\label{doc-func-members}
+\Hypertarget{stm32l0xx__it_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{stm32l0xx__it_8c_a66180d7bef479114519b508f6d2beb10}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!ADC1\_COMP\_IRQHandler@{ADC1\_COMP\_IRQHandler}}
+\index{ADC1\_COMP\_IRQHandler@{ADC1\_COMP\_IRQHandler}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{ADC1\_COMP\_IRQHandler()}{ADC1\_COMP\_IRQHandler()}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_a66180d7bef479114519b508f6d2beb10} 
+void ADC1\+\_\+\+COMP\+\_\+\+IRQHandler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+This function handles ADC, COMP1 and COMP2 interrupts (COMP interrupts through EXTI lines 21 and 22). 
+
+\Hypertarget{stm32l0xx__it_8c_aa3195e116f1b68a5e2acb9ebbd148d0e}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!DMA1\_Channel4\_5\_6\_7\_IRQHandler@{DMA1\_Channel4\_5\_6\_7\_IRQHandler}}
+\index{DMA1\_Channel4\_5\_6\_7\_IRQHandler@{DMA1\_Channel4\_5\_6\_7\_IRQHandler}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{DMA1\_Channel4\_5\_6\_7\_IRQHandler()}{DMA1\_Channel4\_5\_6\_7\_IRQHandler()}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_aa3195e116f1b68a5e2acb9ebbd148d0e} 
+void DMA1\+\_\+\+Channel4\+\_\+5\+\_\+6\+\_\+7\+\_\+\+IRQHandler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+This function handles DMA1 channel 4, channel 5, channel 6 and channel 7 interrupts. 
+
+\Hypertarget{stm32l0xx__it_8c_a3595b205bdfadf55a525f2d4f438d122}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!EXTI4\_15\_IRQHandler@{EXTI4\_15\_IRQHandler}}
+\index{EXTI4\_15\_IRQHandler@{EXTI4\_15\_IRQHandler}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{EXTI4\_15\_IRQHandler()}{EXTI4\_15\_IRQHandler()}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_a3595b205bdfadf55a525f2d4f438d122} 
+void EXTI4\+\_\+15\+\_\+\+IRQHandler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+This function handles EXTI line 4 to 15 interrupts. 
+
+\Hypertarget{stm32l0xx__it_8c_a2bffc10d5bd4106753b7c30e86903bea}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!HardFault\_Handler@{HardFault\_Handler}}
+\index{HardFault\_Handler@{HardFault\_Handler}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{HardFault\_Handler()}{HardFault\_Handler()}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_a2bffc10d5bd4106753b7c30e86903bea} 
+void Hard\+Fault\+\_\+\+Handler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+This function handles Hard fault interrupt. 
+
+\Hypertarget{stm32l0xx__it_8c_a6ad7a5e3ee69cb6db6a6b9111ba898bc}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!NMI\_Handler@{NMI\_Handler}}
+\index{NMI\_Handler@{NMI\_Handler}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{NMI\_Handler()}{NMI\_Handler()}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_a6ad7a5e3ee69cb6db6a6b9111ba898bc} 
+void NMI\+\_\+\+Handler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+This function handles Non maskable Interrupt. 
+
+\Hypertarget{stm32l0xx__it_8c_a6303e1f258cbdc1f970ce579cc015623}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!PendSV\_Handler@{PendSV\_Handler}}
+\index{PendSV\_Handler@{PendSV\_Handler}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{PendSV\_Handler()}{PendSV\_Handler()}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_a6303e1f258cbdc1f970ce579cc015623} 
+void Pend\+SV\+\_\+\+Handler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+This function handles Pendable request for system service. 
+
+\Hypertarget{stm32l0xx__it_8c_a3e5ddb3df0d62f2dc357e64a3f04a6ce}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!SVC\_Handler@{SVC\_Handler}}
+\index{SVC\_Handler@{SVC\_Handler}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{SVC\_Handler()}{SVC\_Handler()}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_a3e5ddb3df0d62f2dc357e64a3f04a6ce} 
+void SVC\+\_\+\+Handler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+This function handles System service call via SWI instruction. 
+
+\Hypertarget{stm32l0xx__it_8c_ab5e09814056d617c521549e542639b7e}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!SysTick\_Handler@{SysTick\_Handler}}
+\index{SysTick\_Handler@{SysTick\_Handler}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{SysTick\_Handler()}{SysTick\_Handler()}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_ab5e09814056d617c521549e542639b7e} 
+void Sys\+Tick\+\_\+\+Handler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+This function handles System tick timer. 
+
+\Hypertarget{stm32l0xx__it_8c_a0ca6fd0e6f77921dd1123539857ba0a8}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!USART2\_IRQHandler@{USART2\_IRQHandler}}
+\index{USART2\_IRQHandler@{USART2\_IRQHandler}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{USART2\_IRQHandler()}{USART2\_IRQHandler()}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_a0ca6fd0e6f77921dd1123539857ba0a8} 
+void USART2\+\_\+\+IRQHandler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+This function handles USART2 global interrupt /\+ USART2 wake-\/up interrupt through EXTI line 26. 
+
+
+
+\label{doc-var-members}
+\Hypertarget{stm32l0xx__it_8c_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{stm32l0xx__it_8c_a62fcafba91cf315db7e0e0c8f22c656f}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!hadc@{hadc}}
+\index{hadc@{hadc}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{hadc}{hadc}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_a62fcafba91cf315db7e0e0c8f22c656f} 
+ADC\+\_\+\+Handle\+Type\+Def hadc\hspace{0.3cm}{\ttfamily [extern]}}
+
+\Hypertarget{stm32l0xx__it_8c_a616b4214579049625359b161e7d93d3a}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!hdma\_dac\_ch2@{hdma\_dac\_ch2}}
+\index{hdma\_dac\_ch2@{hdma\_dac\_ch2}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{hdma\_dac\_ch2}{hdma\_dac\_ch2}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_a616b4214579049625359b161e7d93d3a} 
+DMA\+\_\+\+Handle\+Type\+Def hdma\+\_\+dac\+\_\+ch2\hspace{0.3cm}{\ttfamily [extern]}}
+
+\Hypertarget{stm32l0xx__it_8c_aa9479c261d65eecedd3d9582f7f0f89c}\index{stm32l0xx\_it.c@{stm32l0xx\_it.c}!huart2@{huart2}}
+\index{huart2@{huart2}!stm32l0xx\_it.c@{stm32l0xx\_it.c}}
+\doxysubsubsection{\texorpdfstring{huart2}{huart2}}
+{\footnotesize\ttfamily \label{stm32l0xx__it_8c_aa9479c261d65eecedd3d9582f7f0f89c} 
+UART\+\_\+\+Handle\+Type\+Def huart2\hspace{0.3cm}{\ttfamily [extern]}}
+

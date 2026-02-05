@@ -1,0 +1,132 @@
+\doxysection{stm32l0xx\+\_\+hal\+\_\+adc\+\_\+ex.\+h}
+\hypertarget{stm32l0xx__hal__adc__ex_8h_source}{}\label{stm32l0xx__hal__adc__ex_8h_source}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_adc\_ex.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_adc\_ex.h}}
+\doxymbox{\hyperlink{stm32l0xx__hal__adc__ex_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{comment}{/*\ Define\ to\ prevent\ recursive\ inclusion\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#ifndef\ \_\_STM32L0xx\_HAL\_ADC\_EX\_H}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#define\ \_\_STM32L0xx\_HAL\_ADC\_EX\_H}}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{00024\ \textcolor{keyword}{extern}\ \textcolor{stringliteral}{"{}C"{}}\ \{}
+\DoxyCodeLine{00025\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{comment}{/*\ Includes\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00028\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{stm32l0xx__hal__def_8h}{stm32l0xx\_hal\_def.h}}"{}}}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \textcolor{comment}{/*\ Exported\ types\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00039\ \textcolor{comment}{/*\ Exported\ constants\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00048\ \textcolor{preprocessor}{\#define\ ADC\_SINGLE\_ENDED\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0x00000000U\ \ \ }\textcolor{comment}{/*\ dummy\ value\ */}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00056\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONV\_T6\_TRGO\ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00057\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONV\_T21\_CC2\ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CFGR1\_EXTSEL\_0)}}
+\DoxyCodeLine{00058\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONV\_T2\_TRGO\ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CFGR1\_EXTSEL\_1)}}
+\DoxyCodeLine{00059\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONV\_T2\_CC4\ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CFGR1\_EXTSEL\_1\ |\ ADC\_CFGR1\_EXTSEL\_0)}}
+\DoxyCodeLine{00060\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONV\_T22\_TRGO\ \ \ \ \ \ \ \ \ \ \ (ADC\_CFGR1\_EXTSEL\_2)}}
+\DoxyCodeLine{00061\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONV\_T3\_TRGO\ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CFGR1\_EXTSEL\_2\ |\ ADC\_CFGR1\_EXTSEL\_1)}}
+\DoxyCodeLine{00062\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONV\_EXT\_IT11\ \ \ \ \ \ \ \ \ \ \ (ADC\_CFGR1\_EXTSEL\_2\ |\ ADC\_CFGR1\_EXTSEL\_1\ |\ ADC\_CFGR1\_EXTSEL\_0)}}
+\DoxyCodeLine{00063\ \textcolor{preprocessor}{\#define\ ADC\_SOFTWARE\_START\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CFGR1\_EXTSEL\ +\ 1U)}}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00065\ \textcolor{comment}{/*\ ADC\ group\ regular\ external\ trigger\ TIM21\_TRGO\ available\ only\ on\ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00066\ \textcolor{comment}{/*\ STM32L0\ devices\ categories:\ Cat.2,\ Cat.3,\ Cat.5\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00067\ \textcolor{preprocessor}{\#if\ defined\ (STM32L031xx)\ ||\ defined\ (STM32L041xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00068\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L051xx)\ ||\ defined\ (STM32L052xx)\ ||\ defined\ (STM32L053xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00069\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L062xx)\ ||\ defined\ (STM32L063xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00070\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L071xx)\ ||\ defined\ (STM32L072xx)\ ||\ defined\ (STM32L073xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00071\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L081xx)\ ||\ defined\ (STM32L082xx)\ ||\ defined\ (STM32L083xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00072\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L010x6)\ ||\ defined\ (STM32L010x8)\ ||\ defined\ (STM32L010xB)}}
+\DoxyCodeLine{00073\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONV\_T21\_TRGO\ \ \ \ \ \ \ \ \ \ \ (ADC\_EXTERNALTRIGCONV\_T22\_TRGO)}}
+\DoxyCodeLine{00074\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \textcolor{comment}{/*\ ADC\ group\ regular\ external\ trigger\ TIM2\_CC3\ available\ only\ on\ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00077\ \textcolor{comment}{/*\ STM32L0\ devices\ categories:\ Cat.1,\ Cat.2,\ Cat.5\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00078\ \textcolor{preprocessor}{\#if\ defined\ (STM32L011xx)\ ||\ defined\ (STM32L021xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00079\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L031xx)\ ||\ defined\ (STM32L041xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00080\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L071xx)\ ||\ defined\ (STM32L072xx)\ ||\ defined\ (STM32L073xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00081\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L081xx)\ ||\ defined\ (STM32L082xx)\ ||\ defined\ (STM32L083xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00082\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L010x4)\ ||\ defined\ (STM32L010x6)\ ||\ defined\ (STM32L010x8)\ ||\ defined\ (STM32L010xB)}}
+\DoxyCodeLine{00083\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONV\_T2\_CC3\ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CFGR1\_EXTSEL\_2\ |\ ADC\_CFGR1\_EXTSEL\_0)}}
+\DoxyCodeLine{00084\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00093\ \textcolor{preprocessor}{\#define\ ADC\_FLAG\_SENSOR\ \ \ \ \ \ \ \ \ SYSCFG\_CFGR3\_VREFINT\_RDYF}}
+\DoxyCodeLine{00094\ \textcolor{preprocessor}{\#define\ ADC\_FLAG\_VREFINT\ \ \ \ \ \ \ \ SYSCFG\_VREFINT\_ADC\_RDYF}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00103\ \textcolor{comment}{/*\ Private\ macros\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00104\ }
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00109\ \textcolor{preprocessor}{\#define\ IS\_ADC\_SINGLE\_DIFFERENTIAL(SING\_DIFF)\ \ \ ((SING\_DIFF)\ ==\ ADC\_SINGLE\_ENDED)}}
+\DoxyCodeLine{00110\ }
+\DoxyCodeLine{00119\ \textcolor{preprocessor}{\#define\ IS\_ADC\_CALFACT(\_Calibration\_Factor\_)\ ((\_Calibration\_Factor\_)\ <=\ (0x7FU))}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00123\ }
+\DoxyCodeLine{00127\ \textcolor{preprocessor}{\#if\ defined\ (STM32L031xx)\ ||\ defined\ (STM32L041xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00128\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L071xx)\ ||\ defined\ (STM32L072xx)\ ||\ defined\ (STM32L073xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00129\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L081xx)\ ||\ defined\ (STM32L082xx)\ ||\ defined\ (STM32L083xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00130\ \textcolor{preprocessor}{\ \ \ \ defined\ (STM32L010x6)\ ||\ defined\ (STM32L010x8)\ ||\ defined\ (STM32L010xB)}}
+\DoxyCodeLine{00131\ \textcolor{preprocessor}{\#define\ IS\_ADC\_EXTTRIG(CONV)\ (((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T6\_TRGO\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00132\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T21\_CC2\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00133\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T2\_TRGO\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00134\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T2\_CC4\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00135\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T22\_TRGO\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00136\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T21\_TRGO\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00137\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T2\_CC3\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00138\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T3\_TRGO\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00139\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_EXT\_IT11\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00140\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_SOFTWARE\_START))}}
+\DoxyCodeLine{00141\ \textcolor{preprocessor}{\#elif\ defined\ (STM32L010x4)\ ||\ defined\ (STM32L011xx)\ ||\ defined\ (STM32L021xx)}}
+\DoxyCodeLine{00142\ \textcolor{preprocessor}{\#define\ IS\_ADC\_EXTTRIG(CONV)\ (((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T6\_TRGO\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00143\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T21\_CC2\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00144\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T2\_TRGO\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00145\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T2\_CC4\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00146\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T22\_TRGO\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00147\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T2\_CC3\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00148\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T3\_TRGO\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00149\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_EXT\_IT11\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00150\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_SOFTWARE\_START))}}
+\DoxyCodeLine{00151\ \textcolor{preprocessor}{\#elif\ defined\ (STM32L051xx)\ ||\ defined\ (STM32L052xx)\ ||\ defined\ (STM32L053xx)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00152\ \textcolor{preprocessor}{\ \ \ \ \ \ defined\ (STM32L062xx)\ ||\ defined\ (STM32L063xx)}}
+\DoxyCodeLine{00153\ \textcolor{preprocessor}{\#define\ IS\_ADC\_EXTTRIG(CONV)\ (((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T6\_TRGO\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00154\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T21\_CC2\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00155\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T2\_TRGO\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00156\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T2\_CC4\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00157\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T22\_TRGO\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00158\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T21\_TRGO\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00159\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_T3\_TRGO\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00160\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_EXTERNALTRIGCONV\_EXT\_IT11\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00161\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CONV)\ ==\ ADC\_SOFTWARE\_START))}}
+\DoxyCodeLine{00162\ \textcolor{preprocessor}{\#endif}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00166\ }
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00171\ \textcolor{comment}{/*\ Exported\ functions\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00175\ }
+\DoxyCodeLine{00179\ \textcolor{comment}{/*\ IO\ operation\ functions\ *****************************************************/}}
+\DoxyCodeLine{00180\ }
+\DoxyCodeLine{00181\ \textcolor{comment}{/*\ ADC\ calibration\ */}}
+\DoxyCodeLine{00182\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_ga12d140e07af14ab117239e9d0b4a6545}{HAL\_ADCEx\_Calibration\_Start}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}},\ uint32\_t\ SingleDiff);}
+\DoxyCodeLine{00183\ uint32\_t\ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_gaf2f0a441cdd5047e313d5be7abbdb022}{HAL\_ADCEx\_Calibration\_GetValue}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}},\ uint32\_t\ SingleDiff);}
+\DoxyCodeLine{00184\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_ga716630eb7958eb75d3053c886a205e48}{HAL\_ADCEx\_Calibration\_SetValue}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}},\ uint32\_t\ SingleDiff,\ uint32\_t\ CalibrationFactor);}
+\DoxyCodeLine{00185\ }
+\DoxyCodeLine{00186\ \textcolor{comment}{/*\ ADC\ VrefInt\ and\ Temperature\ sensor\ functions\ specific\ to\ this\ STM32\ series\ */}}
+\DoxyCodeLine{00187\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_gabd3ab06f4f8800d941860d0569d10b0a}{HAL\_ADCEx\_EnableVREFINT}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00188\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_gaac38ad106d666cb2f6cc1595027241b7}{HAL\_ADCEx\_DisableVREFINT}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00189\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_ga4e884dfb1f38c9927db48f41d6ca6af0}{HAL\_ADCEx\_EnableVREFINTTempSensor}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00190\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c_ex___exported___functions___group1_gaa17bc4941389b6b33431fdafcb0b1898}{HAL\_ADCEx\_DisableVREFINTTempSensor}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00194\ }
+\DoxyCodeLine{00198\ }
+\DoxyCodeLine{00199\ }
+\DoxyCodeLine{00203\ }
+\DoxyCodeLine{00207\ }
+\DoxyCodeLine{00208\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{00209\ \}}
+\DoxyCodeLine{00210\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00211\ }
+\DoxyCodeLine{00212\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\_\_STM32L0xx\_HAL\_ADC\_EX\_H\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00213\ }
+
+\end{DoxyCode}

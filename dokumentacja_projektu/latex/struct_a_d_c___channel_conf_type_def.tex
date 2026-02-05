@@ -1,0 +1,51 @@
+\doxysection{ADC\+\_\+\+Channel\+Conf\+Type\+Def Struct Reference}
+\hypertarget{struct_a_d_c___channel_conf_type_def}{}\label{struct_a_d_c___channel_conf_type_def}\index{ADC\_ChannelConfTypeDef@{ADC\_ChannelConfTypeDef}}
+
+
+Structure definition of ADC channel for regular group.  
+
+
+
+
+{\ttfamily \+\#include $<$stm32l0xx\+\_\+hal\+\_\+adc.\+h$>$}
+
+\doxysubsubsection*{Data Fields}
+\begin{DoxyCompactItemize}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{struct_a_d_c___channel_conf_type_def_a771e64a3695f61cb1cce4fd65e956f6b}{Channel}}
+\item 
+uint32\+\_\+t \doxymbox{\hyperlink{struct_a_d_c___channel_conf_type_def_a106e52a928aefb7778802bac0b75cf2d}{Rank}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Structure definition of ADC channel for regular group. 
+
+\begin{DoxyNote}{Note}
+The setting of these parameters by function \doxylink{group___a_d_c___exported___functions___group3_gac6f70c4927204d6f50ab44c8e4800106}{HAL\+\_\+\+ADC\+\_\+\+Config\+Channel()} is conditioned to ADC state. ADC state can be either:\+
+\begin{DoxyItemize}
+\item For all parameters:\+ ADC disabled or enabled without conversion on going on regular group. If ADC is not in the appropriate state to modify some parameters, these parameters setting is bypassed without error reporting (as it can be the expected behavior in case of intended action to update another parameter (which fulfills the ADC state condition) on the fly). 
+\end{DoxyItemize}
+\end{DoxyNote}
+
+
+\label{doc-variable-members}
+\Hypertarget{struct_a_d_c___channel_conf_type_def_doc-variable-members}
+\doxysubsection{Field Documentation}
+\Hypertarget{struct_a_d_c___channel_conf_type_def_a771e64a3695f61cb1cce4fd65e956f6b}\index{ADC\_ChannelConfTypeDef@{ADC\_ChannelConfTypeDef}!Channel@{Channel}}
+\index{Channel@{Channel}!ADC\_ChannelConfTypeDef@{ADC\_ChannelConfTypeDef}}
+\doxysubsubsection{\texorpdfstring{Channel}{Channel}}
+{\footnotesize\ttfamily \label{struct_a_d_c___channel_conf_type_def_a771e64a3695f61cb1cce4fd65e956f6b} 
+uint32\+\_\+t ADC\+\_\+\+Channel\+Conf\+Type\+Def::\+\+Channel}
+
+Specify the channel to configure into ADC regular group. This parameter can be a value of \doxylink{group___a_d_c__channels}{ADC\+\_\+\+Channels} Note:\+ Depending on devices, some channels may not be available on device package pins. Refer to device datasheet for channels availability. \Hypertarget{struct_a_d_c___channel_conf_type_def_a106e52a928aefb7778802bac0b75cf2d}\index{ADC\_ChannelConfTypeDef@{ADC\_ChannelConfTypeDef}!Rank@{Rank}}
+\index{Rank@{Rank}!ADC\_ChannelConfTypeDef@{ADC\_ChannelConfTypeDef}}
+\doxysubsubsection{\texorpdfstring{Rank}{Rank}}
+{\footnotesize\ttfamily \label{struct_a_d_c___channel_conf_type_def_a106e52a928aefb7778802bac0b75cf2d} 
+uint32\+\_\+t ADC\+\_\+\+Channel\+Conf\+Type\+Def::\+\+Rank}
+
+Add or remove the channel from ADC regular group sequencer. On STM32\+L0 devices, number of ranks in the sequence is defined by number of channels enabled, rank of each channel is defined by channel number (channel 0 fixed on rank 0, channel 1 fixed on rank1, ...). Despite the channel rank is fixed, this parameter allow an additional possibility:\+ to remove the selected rank (selected channel) from sequencer. This parameter can be a value of \doxylink{group___a_d_c__rank}{ADC rank} 
+
+The documentation for this struct was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+signals\+\_\+generator/\+\+Drivers/\+\+STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver/\+\+Inc/\+\doxymbox{\hyperlink{stm32l0xx__hal__adc_8h}{stm32l0xx\+\_\+hal\+\_\+adc.\+h}}\end{DoxyCompactItemize}

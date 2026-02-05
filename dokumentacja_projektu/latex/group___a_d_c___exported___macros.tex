@@ -1,0 +1,1110 @@
+\doxysubsubsection{ADC Exported Macros }
+\hypertarget{group___a_d_c___exported___macros}{}\label{group___a_d_c___exported___macros}\index{ADC Exported Macros@{ADC Exported Macros}}
+Collaboration diagram for ADC Exported Macros:\+
+% FIG 0
+\doxysubsubsubsubsection*{Topics}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{group___a_d_c__range__verification}{ADC Range Verification}}
+\item 
+\doxymbox{\hyperlink{group___a_d_c__regular__nb__conv__verification}{ADC Regular Nb Conversion Verification}}
+\end{DoxyCompactItemize}
+\doxysubsubsubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gacb290bae25b972942021331122a3600f}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+RESET\+\_\+\+HANDLE\+\_\+\+STATE}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Reset ADC handle state. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gaadf16862da7593def189559423c287f4}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+ENABLE}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Enable the ADC peripheral. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga659ecd034552504fc163da87bad15ddc}{ADC\+\_\+\+ENABLING\+\_\+\+CONDITIONS}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Verification of hardware constraints before ADC can be enabled. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga8afd5963c41c0a30c5cf1fec5c5710b3}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+DISABLE}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Disable the ADC peripheral. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga52dac43dfd7bb8d95df16b30d7567c3f}{ADC\+\_\+\+DISABLING\+\_\+\+CONDITIONS}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Verification of hardware constraints before ADC can be disabled. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gafe3a7a04ff078c62ae98b19403f696c7}{ADC\+\_\+\+IS\+\_\+\+ENABLE}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Verification of ADC state:\+ enabled or disabled. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gae2da95074db4dd0418c1dd1f13ad7970}{ADC\+\_\+\+GET\+\_\+\+RESOLUTION}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Returns resolution bits in CFGR register:\+ RES\+[1:\+0]\+. Return value among parameter to \doxylink{group___a_d_c___resolution}{ADC Resolution}. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga2ccb82ecf85d6c6d1ff2cdf9b6a82d2b}{ADC\+\_\+\+IS\+\_\+\+SOFTWARE\+\_\+\+START\+\_\+\+REGULAR}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Test if conversion trigger of regular group is software start or external trigger. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga5df8ea820271c854b85617162b08c6d3}{ADC\+\_\+\+IS\+\_\+\+CONVERSION\+\_\+\+ONGOING\+\_\+\+REGULAR}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Check if no conversion on going on regular group. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga11ef1c65e1dfd8a48dc29ae9af32c276}{ADC\+\_\+\+CONTINUOUS}}(\+\_\+\+CONTINUOUS\+\_\+\+MODE\+\_\+)
+\begin{DoxyCompactList}\small\item\em Enable ADC continuous conversion mode. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gaf160864141810a124f506714b47446ca}{ADC\+\_\+\+SCANDIR}}(\+\_\+\+SCAN\+\_\+\+MODE\+\_\+)
+\begin{DoxyCompactList}\small\item\em Enable ADC scan mode to convert multiple ranks with sequencer. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga53e3cf7fea3d65823c3ed7a056798c06}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CFGR1\+\_\+\+DISCONTINUOUS\+\_\+\+NUM}}(\+\_\+\+NBR\+\_\+\+DISCONTINUOUS\+\_\+\+CONV\+\_\+)
+\begin{DoxyCompactList}\small\item\em Configures the number of discontinuous conversions for the regular group channels. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga075641e9cedd3b98b2dc54a5701bd841}{ADC\+\_\+\+DMACONTREQ}}(\+\_\+\+DMACont\+Req\+\_\+\+MODE\+\_\+)
+\begin{DoxyCompactList}\small\item\em Enable the ADC DMA continuous request. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga2519a629f0187c1f18390d1596ae2f67}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CFGR1\+\_\+\+Auto\+Delay}}(\+\_\+\+Auto\+Delay\+\_\+)
+\begin{DoxyCompactList}\small\item\em Enable the ADC Auto Delay. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga25fd81d6cc26ce5683b8e1a3435e495d}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CFGR1\+\_\+\+AUTOFF}}(\+\_\+\+AUTOFF\+\_\+)
+\begin{DoxyCompactList}\small\item\em Enable the ADC Low\+Power\+Auto\+Power\+Off. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gaa93c21f107b7c38b524cd72b12ec18ac}{ADC\+\_\+\+TRX\+\_\+\+HIGHTHRESHOLD}}(\+\_\+\+Threshold\+\_\+)
+\begin{DoxyCompactList}\small\item\em Configure the analog watchdog high threshold into registers TR1, TR2 or TR3. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga866f52bcb70cd7113151fedb9f9f09d3}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CCR\+\_\+\+LOWFREQUENCY}}(\+\_\+\+LOW\+\_\+\+FREQUENCY\+\_\+\+MODE\+\_\+)
+\begin{DoxyCompactList}\small\item\em Enable the ADC Low Frequency mode. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga4217fe5c9b913db80291e00f80c3a42f}{ADC\+\_\+\+OFFSET\+\_\+\+SHIFT\+\_\+\+RESOLUTION}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+Offset\+\_\+)
+\begin{DoxyCompactList}\small\item\em Shift the offset in function of the selected ADC resolution. Offset has to be left-\/aligned on bit 11, the LSB (right bits) are set to 0 If resolution 12 bits, no shift. If resolution 10 bits, shift of 2 ranks on the right. If resolution 8 bits, shift of 4 ranks on the right. If resolution 6 bits, shift of 6 ranks on the right. therefore, shift = (12 -\/ resolution) = 12 -\/ (12-\/ (((RES\+[1:\+0]\+) \texorpdfstring{$>$}{>}\texorpdfstring{$>$}{>} 3)\texorpdfstring{$\ast$}{*}2)). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga6964dd348041232d34696fd535ad4450}{ADC\+\_\+\+AWD1\+THRESHOLD\+\_\+\+SHIFT\+\_\+\+RESOLUTION}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+Threshold\+\_\+)
+\begin{DoxyCompactList}\small\item\em Shift the AWD1 threshold in function of the selected ADC resolution. Thresholds have to be left-\/aligned on bit 11, the LSB (right bits) are set to 0 If resolution 12 bits, no shift. If resolution 10 bits, shift of 2 ranks on the right. If resolution 8 bits, shift of 4 ranks on the right. If resolution 6 bits, shift of 6 ranks on the right. therefore, shift = (12 -\/ resolution) = 12 -\/ (12-\/ (((RES\+[1:\+0]\+) \texorpdfstring{$>$}{>}\texorpdfstring{$>$}{>} 3)\texorpdfstring{$\ast$}{*}2)). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga23fc6c3dd382bbad11ab220744418e88}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+Value\+\_\+\+Shift\+\_\+left}}(\+\_\+\+Value\+\_\+,  \+\_\+\+Shift\+\_\+)
+\begin{DoxyCompactList}\small\item\em Shift the value on the left, less significant are set to 0. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga650073de508d335d0a1c7bf9b4d07afe}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+ENABLE\+\_\+\+IT}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Enable the ADC end of conversion interrupt. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gadcec48b44a2133effd20f41ab227edb9}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+DISABLE\+\_\+\+IT}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Disable the ADC end of conversion interrupt. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gaf29cd943cb451e4ed1f07bd7d4854fb0}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+GET\+\_\+\+IT\+\_\+\+SOURCE}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Checks if the specified ADC interrupt source is enabled or disabled. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gafe44e1e66141bca3665bb82981a81a17}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CLEAR\+\_\+\+FLAG}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+FLAG\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Clear the ADC\textquotesingle{}s pending flags. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gaff951862689bb92173f803577cf2d447}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+GET\+\_\+\+FLAG}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+,  \+\_\+\+\_\+\+FLAG\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Get the selected ADC\textquotesingle{}s flag status. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gaaf93e91b164d4a220aae475eff82665f}{ADC\+\_\+\+STATE\+\_\+\+CLR\+\_\+\+SET}}~\doxymbox{\hyperlink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\+\_\+\+REG}}
+\begin{DoxyCompactList}\small\item\em Simultaneously clears and sets specific bits of the handle State. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gac7ab87a3ab932eed1b3ac5faad4e3aa9}{ADC\+\_\+\+CLEAR\+\_\+\+ERRORCODE}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Clear ADC error code (set it to error code:\+ "{}no error"{}). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga07bb10f3524cca4f6da84105339f0f36}{\+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CLOCK\+\_\+\+PRESCALER}}(\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Configuration of ADC clock \& prescaler:\+ clock source PCLK or Asynchronous with selectable prescaler. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga519de99233de22e355a7702a7dab2f06}{IS\+\_\+\+ADC\+\_\+\+CLOCKPRESCALER}}(ADC\+\_\+\+CLOCK)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga346d83dd4af81b36a6dbd78c7bf2ff0a}{IS\+\_\+\+ADC\+\_\+\+RESOLUTION}}(RESOLUTION)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga93a56cc5f3027127a5076bfcb0850c44}{IS\+\_\+\+ADC\+\_\+\+RESOLUTION\+\_\+8\+\_\+6\+\_\+\+BITS}}(RESOLUTION)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga2903b620e3c61dc47ed8c0fbf4197801}{IS\+\_\+\+ADC\+\_\+\+DATA\+\_\+\+ALIGN}}(ALIGN)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gaa862868aea997c7a9e1c808faee75e6c}{IS\+\_\+\+ADC\+\_\+\+EXTTRIG\+\_\+\+EDGE}}(EDGE)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga9e0a777b64cb66657c862021cd05ae64}{IS\+\_\+\+ADC\+\_\+\+EOC\+\_\+\+SELECTION}}(EOC\+\_\+\+SELECTION)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga99e2ba194894e94fd851e3852dbbc4eb}{IS\+\_\+\+ADC\+\_\+\+OVERRUN}}(OVR)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gaa961c34cbbbfe877ec9ab52a12dcf79b}{IS\+\_\+\+ADC\+\_\+\+RANK}}(WATCHDOG)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gaba41910dcb2b449c613a5ef638862e77}{IS\+\_\+\+ADC\+\_\+\+CHANNEL}}(CHANNEL)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga30e0307fa009e1c383d3047b48e94644}{IS\+\_\+\+ADC\+\_\+\+SAMPLE\+\_\+\+TIME}}(TIME)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_gad86e7d7e94679a54f66e79b002f936f0}{IS\+\_\+\+ADC\+\_\+\+SCAN\+\_\+\+MODE}}(SCAN\+\_\+\+MODE)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga1bd2bd21003f7a010c23bcf782703250}{IS\+\_\+\+ADC\+\_\+\+OVERSAMPLING\+\_\+\+RATIO}}(RATIO)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga7026d083554c65f3c28d75be8a713f4b}{IS\+\_\+\+ADC\+\_\+\+RIGHT\+\_\+\+BIT\+\_\+\+SHIFT}}(SHIFT)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga7f81b28fa27a7109a097e1c14cd82193}{IS\+\_\+\+ADC\+\_\+\+TRIGGERED\+\_\+\+OVERSAMPLING\+\_\+\+MODE}}(MODE)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga331ffc36ba5922efeff033f075e8174d}{IS\+\_\+\+ADC\+\_\+\+ANALOG\+\_\+\+WATCHDOG\+\_\+\+MODE}}(WATCHDOG)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga575ea8557edb68b24e8f9a10bb8b1cae}{IS\+\_\+\+ADC\+\_\+\+CONVERSION\+\_\+\+GROUP}}(CONVERSION)
+\item 
+\+\#define \doxymbox{\hyperlink{group___a_d_c___exported___macros_ga26fd0ba397566ade5d960ff29bccbc31}{IS\+\_\+\+ADC\+\_\+\+EVENT\+\_\+\+TYPE}}(EVENT)
+\end{DoxyCompactItemize}
+
+
+\doxysubsubsubsection{Detailed Description}
+
+
+\label{doc-define-members}
+\Hypertarget{group___a_d_c___exported___macros_doc-define-members}
+\doxysubsubsubsection{Macro Definition Documentation}
+\Hypertarget{group___a_d_c___exported___macros_ga866f52bcb70cd7113151fedb9f9f09d3}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_CCR\_LOWFREQUENCY@{\_\_HAL\_ADC\_CCR\_LOWFREQUENCY}}
+\index{\_\_HAL\_ADC\_CCR\_LOWFREQUENCY@{\_\_HAL\_ADC\_CCR\_LOWFREQUENCY}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_CCR\_LOWFREQUENCY}{\_\_HAL\_ADC\_CCR\_LOWFREQUENCY}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga866f52bcb70cd7113151fedb9f9f09d3} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CCR\+\_\+\+LOWFREQUENCY(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+LOW\+\_\+\+FREQUENCY\+\_\+\+MODE\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_LOW\_FREQUENCY\_MODE\_)\ <<\ 25U)}
+
+\end{DoxyCode}
+
+
+Enable the ADC Low Frequency mode. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+LOW\+\_\+\+FREQUENCY\+\_\+\+MODE\+\_\+} & Low Frequency mode. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga2519a629f0187c1f18390d1596ae2f67}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_CFGR1\_AutoDelay@{\_\_HAL\_ADC\_CFGR1\_AutoDelay}}
+\index{\_\_HAL\_ADC\_CFGR1\_AutoDelay@{\_\_HAL\_ADC\_CFGR1\_AutoDelay}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_CFGR1\_AutoDelay}{\_\_HAL\_ADC\_CFGR1\_AutoDelay}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga2519a629f0187c1f18390d1596ae2f67} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CFGR1\+\_\+\+Auto\+Delay(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+Auto\+Delay\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_AutoDelay\_)\ <<\ 14U)}
+
+\end{DoxyCode}
+
+
+Enable the ADC Auto Delay. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+Auto\+Delay\+\_\+} & Auto delay bit enable or disable. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga25fd81d6cc26ce5683b8e1a3435e495d}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_CFGR1\_AUTOFF@{\_\_HAL\_ADC\_CFGR1\_AUTOFF}}
+\index{\_\_HAL\_ADC\_CFGR1\_AUTOFF@{\_\_HAL\_ADC\_CFGR1\_AUTOFF}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_CFGR1\_AUTOFF}{\_\_HAL\_ADC\_CFGR1\_AUTOFF}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga25fd81d6cc26ce5683b8e1a3435e495d} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CFGR1\+\_\+\+AUTOFF(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+AUTOFF\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_AUTOFF\_)\ <<\ 15U)}
+
+\end{DoxyCode}
+
+
+Enable the ADC Low\+Power\+Auto\+Power\+Off. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+AUTOFF\+\_\+} & Auto\+Off bit enable or disable. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga53e3cf7fea3d65823c3ed7a056798c06}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_CFGR1\_DISCONTINUOUS\_NUM@{\_\_HAL\_ADC\_CFGR1\_DISCONTINUOUS\_NUM}}
+\index{\_\_HAL\_ADC\_CFGR1\_DISCONTINUOUS\_NUM@{\_\_HAL\_ADC\_CFGR1\_DISCONTINUOUS\_NUM}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_CFGR1\_DISCONTINUOUS\_NUM}{\_\_HAL\_ADC\_CFGR1\_DISCONTINUOUS\_NUM}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga53e3cf7fea3d65823c3ed7a056798c06} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CFGR1\+\_\+\+DISCONTINUOUS\+\_\+\+NUM(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+NBR\+\_\+\+DISCONTINUOUS\+\_\+\+CONV\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_NBR\_DISCONTINUOUS\_CONV\_)\ -\/\ 1U)\ <<\ 17U)}
+
+\end{DoxyCode}
+
+
+Configures the number of discontinuous conversions for the regular group channels. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+NBR\+\_\+\+DISCONTINUOUS\+\_\+\+CONV\+\_\+} & Number of discontinuous conversions. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gafe44e1e66141bca3665bb82981a81a17}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_CLEAR\_FLAG@{\_\_HAL\_ADC\_CLEAR\_FLAG}}
+\index{\_\_HAL\_ADC\_CLEAR\_FLAG@{\_\_HAL\_ADC\_CLEAR\_FLAG}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_CLEAR\_FLAG}{\_\_HAL\_ADC\_CLEAR\_FLAG}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gafe44e1e66141bca3665bb82981a81a17} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CLEAR\+\_\+\+FLAG(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{, }\item[{}]{\+\_\+\+\_\+\+FLAG\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_HANDLE\_\_)-\/>Instance-\/>ISR)\ =\ (\_\_FLAG\_\_))}
+
+\end{DoxyCode}
+
+
+Clear the ADC\textquotesingle{}s pending flags. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle. \\
+\hline
+{\em \+\_\+\+\_\+\+FLAG\+\_\+\+\_\+} & ADC flag. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga07bb10f3524cca4f6da84105339f0f36}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_CLOCK\_PRESCALER@{\_\_HAL\_ADC\_CLOCK\_PRESCALER}}
+\index{\_\_HAL\_ADC\_CLOCK\_PRESCALER@{\_\_HAL\_ADC\_CLOCK\_PRESCALER}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_CLOCK\_PRESCALER}{\_\_HAL\_ADC\_CLOCK\_PRESCALER}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga07bb10f3524cca4f6da84105339f0f36} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+CLOCK\+\_\+\+PRESCALER(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keywordflow}{do}\{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ if\ ((((\_\_HANDLE\_\_)-\/>Init.ClockPrescaler)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga82b23f1d4c415971ce7339b5484c89e5}{ADC\_CLOCK\_SYNC\_PCLK\_DIV1}})\ ||\ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ (((\_\_HANDLE\_\_)-\/>Init.ClockPrescaler)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga71571b183aa6d0ddbaeef8a1da11d00a}{ADC\_CLOCK\_SYNC\_PCLK\_DIV2}})\ ||\ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ (((\_\_HANDLE\_\_)-\/>Init.ClockPrescaler)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga41b6a6d1cdf7806ec1e5790fc7fdc651}{ADC\_CLOCK\_SYNC\_PCLK\_DIV4}}))\ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>Instance-\/>CFGR2\ \&=\ \string~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga5821334c58af9ea7fa1205c1459f5a3a}{ADC\_CFGR2\_CKMODE}});\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>Instance-\/>CFGR2\ |=\ \ (\_\_HANDLE\_\_)-\/>Init.ClockPrescaler;\ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{else}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \textcolor{comment}{/*\ CKMOD\ bits\ must\ be\ reset\ */}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>Instance-\/>CFGR2\ \&=\ \string~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga5821334c58af9ea7fa1205c1459f5a3a}{ADC\_CFGR2\_CKMODE}});\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \doxymbox{\hyperlink{group___peripheral__declaration_ga54d148b91f3d356713f7e367a2243bea}{ADC}}-\/>CCR\ \&=\ \string~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga163968c55b1756d3880add05e08e452f}{ADC\_CCR\_PRESC}});\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \doxymbox{\hyperlink{group___peripheral__declaration_ga54d148b91f3d356713f7e367a2243bea}{ADC}}-\/>CCR\ |=\ \ (\_\_HANDLE\_\_)-\/>Init.ClockPrescaler;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\}\ \textcolor{keywordflow}{while}(0)}
+
+\end{DoxyCode}
+
+
+Configuration of ADC clock \& prescaler:\+ clock source PCLK or Asynchronous with selectable prescaler. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga8afd5963c41c0a30c5cf1fec5c5710b3}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_DISABLE@{\_\_HAL\_ADC\_DISABLE}}
+\index{\_\_HAL\_ADC\_DISABLE@{\_\_HAL\_ADC\_DISABLE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_DISABLE}{\_\_HAL\_ADC\_DISABLE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga8afd5963c41c0a30c5cf1fec5c5710b3} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+DISABLE(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keywordflow}{do}\{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>Instance-\/>CR\ |=\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gad99494f414a25f32a5f00ea39ea2150a}{ADC\_CR\_ADDIS}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \_\_HAL\_ADC\_CLEAR\_FLAG((\_\_HANDLE\_\_),\ (\doxymbox{\hyperlink{group___a_d_c__flags__definition_gacf79acb4682b5c104fe38f9dff035656}{ADC\_FLAG\_EOSMP}}\ |\ \doxymbox{\hyperlink{group___a_d_c__flags__definition_gaf1a4a140115121cc0ec1f821d2c8c199}{ADC\_FLAG\_RDY}}));\ \(\backslash\)}
+\DoxyCodeLine{\}\ \textcolor{keywordflow}{while}(0)}
+
+\end{DoxyCode}
+
+
+Disable the ADC peripheral. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gadcec48b44a2133effd20f41ab227edb9}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_DISABLE\_IT@{\_\_HAL\_ADC\_DISABLE\_IT}}
+\index{\_\_HAL\_ADC\_DISABLE\_IT@{\_\_HAL\_ADC\_DISABLE\_IT}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_DISABLE\_IT}{\_\_HAL\_ADC\_DISABLE\_IT}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gadcec48b44a2133effd20f41ab227edb9} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+DISABLE\+\_\+\+IT(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{, }\item[{}]{\+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_HANDLE\_\_)-\/>Instance-\/>IER)\ \&=\ \string~(\_\_INTERRUPT\_\_))}
+
+\end{DoxyCode}
+
+
+Disable the ADC end of conversion interrupt. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle. \\
+\hline
+{\em \+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+} & ADC interrupt. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gaadf16862da7593def189559423c287f4}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_ENABLE@{\_\_HAL\_ADC\_ENABLE}}
+\index{\_\_HAL\_ADC\_ENABLE@{\_\_HAL\_ADC\_ENABLE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_ENABLE}{\_\_HAL\_ADC\_ENABLE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gaadf16862da7593def189559423c287f4} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+ENABLE(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_\_HANDLE\_\_)-\/>Instance-\/>CR\ |=\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga26fe09dfd6969dd95591942e80cc3d2b}{ADC\_CR\_ADEN}})}
+
+\end{DoxyCode}
+
+
+Enable the ADC peripheral. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga650073de508d335d0a1c7bf9b4d07afe}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_ENABLE\_IT@{\_\_HAL\_ADC\_ENABLE\_IT}}
+\index{\_\_HAL\_ADC\_ENABLE\_IT@{\_\_HAL\_ADC\_ENABLE\_IT}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_ENABLE\_IT}{\_\_HAL\_ADC\_ENABLE\_IT}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga650073de508d335d0a1c7bf9b4d07afe} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+ENABLE\+\_\+\+IT(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{, }\item[{}]{\+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_HANDLE\_\_)-\/>Instance-\/>IER)\ |=\ (\_\_INTERRUPT\_\_))}
+
+\end{DoxyCode}
+
+
+Enable the ADC end of conversion interrupt. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle. \\
+\hline
+{\em \+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+} & ADC Interrupt. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gaff951862689bb92173f803577cf2d447}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_GET\_FLAG@{\_\_HAL\_ADC\_GET\_FLAG}}
+\index{\_\_HAL\_ADC\_GET\_FLAG@{\_\_HAL\_ADC\_GET\_FLAG}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_GET\_FLAG}{\_\_HAL\_ADC\_GET\_FLAG}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gaff951862689bb92173f803577cf2d447} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+GET\+\_\+\+FLAG(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{, }\item[{}]{\+\_\+\+\_\+\+FLAG\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((((\_\_HANDLE\_\_)-\/>Instance-\/>ISR)\ \&\ (\_\_FLAG\_\_))\ ==\ (\_\_FLAG\_\_))}
+
+\end{DoxyCode}
+
+
+Get the selected ADC\textquotesingle{}s flag status. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle. \\
+\hline
+{\em \+\_\+\+\_\+\+FLAG\+\_\+\+\_\+} & ADC flag. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gaf29cd943cb451e4ed1f07bd7d4854fb0}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_GET\_IT\_SOURCE@{\_\_HAL\_ADC\_GET\_IT\_SOURCE}}
+\index{\_\_HAL\_ADC\_GET\_IT\_SOURCE@{\_\_HAL\_ADC\_GET\_IT\_SOURCE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_GET\_IT\_SOURCE}{\_\_HAL\_ADC\_GET\_IT\_SOURCE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gaf29cd943cb451e4ed1f07bd7d4854fb0} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+GET\+\_\+\+IT\+\_\+\+SOURCE(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{, }\item[{}]{\+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_HANDLE\_\_)-\/>Instance-\/>IER\ \&\ (\_\_INTERRUPT\_\_))\ ==\ (\_\_INTERRUPT\_\_))}
+
+\end{DoxyCode}
+
+
+Checks if the specified ADC interrupt source is enabled or disabled. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+{\em \+\_\+\+\_\+\+INTERRUPT\+\_\+\+\_\+} & ADC interrupt source to check \begin{DoxyItemize}
+\item ... \item ... \end{DoxyItemize}
+\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em State} & of interruption (TRUE or FALSE) \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gacb290bae25b972942021331122a3600f}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_RESET\_HANDLE\_STATE@{\_\_HAL\_ADC\_RESET\_HANDLE\_STATE}}
+\index{\_\_HAL\_ADC\_RESET\_HANDLE\_STATE@{\_\_HAL\_ADC\_RESET\_HANDLE\_STATE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_RESET\_HANDLE\_STATE}{\_\_HAL\_ADC\_RESET\_HANDLE\_STATE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gacb290bae25b972942021331122a3600f} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+RESET\+\_\+\+HANDLE\+\_\+\+STATE(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_\_HANDLE\_\_)-\/>State\ =\ \doxymbox{\hyperlink{group___a_d_c___exported___types_ga3f995b6dedd7366d0663f852511b9104}{HAL\_ADC\_STATE\_RESET}})}
+
+\end{DoxyCode}
+
+
+Reset ADC handle state. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga23fc6c3dd382bbad11ab220744418e88}\index{ADC Exported Macros@{ADC Exported Macros}!\_\_HAL\_ADC\_Value\_Shift\_left@{\_\_HAL\_ADC\_Value\_Shift\_left}}
+\index{\_\_HAL\_ADC\_Value\_Shift\_left@{\_\_HAL\_ADC\_Value\_Shift\_left}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_ADC\_Value\_Shift\_left}{\_\_HAL\_ADC\_Value\_Shift\_left}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga23fc6c3dd382bbad11ab220744418e88} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+ADC\+\_\+\+Value\+\_\+\+Shift\+\_\+left(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+Value\+\_\+}{, }\item[{}]{\+\_\+\+Shift\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_Value\_)\ <<\ (\_Shift\_))}
+
+\end{DoxyCode}
+
+
+Shift the value on the left, less significant are set to 0. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+Value\+\_\+} & Value to be shifted \\
+\hline
+{\em \+\_\+\+Shift\+\_\+} & Number of shift to be done \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga6964dd348041232d34696fd535ad4450}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_AWD1THRESHOLD\_SHIFT\_RESOLUTION@{ADC\_AWD1THRESHOLD\_SHIFT\_RESOLUTION}}
+\index{ADC\_AWD1THRESHOLD\_SHIFT\_RESOLUTION@{ADC\_AWD1THRESHOLD\_SHIFT\_RESOLUTION}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_AWD1THRESHOLD\_SHIFT\_RESOLUTION}{ADC\_AWD1THRESHOLD\_SHIFT\_RESOLUTION}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga6964dd348041232d34696fd535ad4450} 
+\+\#define ADC\+\_\+\+AWD1\+THRESHOLD\+\_\+\+SHIFT\+\_\+\+RESOLUTION(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{, }\item[{}]{\+\_\+\+Threshold\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_Threshold\_)\ <<\ ((((\_\_HANDLE\_\_)-\/>Instance-\/>CFGR1\ \&\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga9d5676c559f66561a86e6236ba803f98}{ADC\_CFGR1\_RES}})\ >>\ 3U)*2U))}
+
+\end{DoxyCode}
+
+
+Shift the AWD1 threshold in function of the selected ADC resolution. Thresholds have to be left-\/aligned on bit 11, the LSB (right bits) are set to 0 If resolution 12 bits, no shift. If resolution 10 bits, shift of 2 ranks on the right. If resolution 8 bits, shift of 4 ranks on the right. If resolution 6 bits, shift of 6 ranks on the right. therefore, shift = (12 -\/ resolution) = 12 -\/ (12-\/ (((RES\+[1:\+0]\+) \texorpdfstring{$>$}{>}\texorpdfstring{$>$}{>} 3)\texorpdfstring{$\ast$}{*}2)). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle. \\
+\hline
+{\em \+\_\+\+Threshold\+\_\+} & Value to be shifted \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gac7ab87a3ab932eed1b3ac5faad4e3aa9}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_CLEAR\_ERRORCODE@{ADC\_CLEAR\_ERRORCODE}}
+\index{ADC\_CLEAR\_ERRORCODE@{ADC\_CLEAR\_ERRORCODE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_CLEAR\_ERRORCODE}{ADC\_CLEAR\_ERRORCODE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gac7ab87a3ab932eed1b3ac5faad4e3aa9} 
+\+\#define ADC\+\_\+\+CLEAR\+\_\+\+ERRORCODE(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_\_HANDLE\_\_)-\/>ErrorCode\ =\ \doxymbox{\hyperlink{group___a_d_c___error___code_ga93b4576d46ee0f8c53b7d69f39778e38}{HAL\_ADC\_ERROR\_NONE}})}
+
+\end{DoxyCode}
+
+
+Clear ADC error code (set it to error code:\+ "{}no error"{}). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga11ef1c65e1dfd8a48dc29ae9af32c276}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_CONTINUOUS@{ADC\_CONTINUOUS}}
+\index{ADC\_CONTINUOUS@{ADC\_CONTINUOUS}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_CONTINUOUS}{ADC\_CONTINUOUS}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga11ef1c65e1dfd8a48dc29ae9af32c276} 
+\+\#define ADC\+\_\+\+CONTINUOUS(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+CONTINUOUS\+\_\+\+MODE\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_CONTINUOUS\_MODE\_)\ <<\ 13U)}
+
+\end{DoxyCode}
+
+
+Enable ADC continuous conversion mode. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+CONTINUOUS\+\_\+\+MODE\+\_\+} & Continuous mode. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga52dac43dfd7bb8d95df16b30d7567c3f}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_DISABLING\_CONDITIONS@{ADC\_DISABLING\_CONDITIONS}}
+\index{ADC\_DISABLING\_CONDITIONS@{ADC\_DISABLING\_CONDITIONS}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_DISABLING\_CONDITIONS}{ADC\_DISABLING\_CONDITIONS}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga52dac43dfd7bb8d95df16b30d7567c3f} 
+\+\#define ADC\+\_\+\+DISABLING\+\_\+\+CONDITIONS(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\ (\ ((\_\_HANDLE\_\_)-\/>Instance-\/>CR)\ \&\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ (\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga25021284fb6bfad3e8448edc6ef81218}{ADC\_CR\_ADSTART}}\ |\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga26fe09dfd6969dd95591942e80cc3d2b}{ADC\_CR\_ADEN}}))\ ==\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga26fe09dfd6969dd95591942e80cc3d2b}{ADC\_CR\_ADEN}}\ \ \ \(\backslash\)}
+\DoxyCodeLine{\ )\ ?\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffab44c8101cc294c074709ec1b14211792}{SET}}\ :\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffa589b7d94a3d91d145720e2fed0eb3a05}{RESET}})}
+
+\end{DoxyCode}
+
+
+Verification of hardware constraints before ADC can be disabled. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em \doxylink{group___exported__types_gga89136caac2e14c55151f527ac02daaffab44c8101cc294c074709ec1b14211792}{SET}} & (ADC can be disabled) or RESET (ADC cannot be disabled) \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga075641e9cedd3b98b2dc54a5701bd841}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_DMACONTREQ@{ADC\_DMACONTREQ}}
+\index{ADC\_DMACONTREQ@{ADC\_DMACONTREQ}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_DMACONTREQ}{ADC\_DMACONTREQ}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga075641e9cedd3b98b2dc54a5701bd841} 
+\+\#define ADC\+\_\+\+DMACONTREQ(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+DMACont\+Req\+\_\+\+MODE\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_DMAContReq\_MODE\_)\ <<\ 1U)}
+
+\end{DoxyCode}
+
+
+Enable the ADC DMA continuous request. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+DMACont\+Req\+\_\+\+MODE\+\_\+} & DMA continuous request mode. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga659ecd034552504fc163da87bad15ddc}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_ENABLING\_CONDITIONS@{ADC\_ENABLING\_CONDITIONS}}
+\index{ADC\_ENABLING\_CONDITIONS@{ADC\_ENABLING\_CONDITIONS}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_ENABLING\_CONDITIONS}{ADC\_ENABLING\_CONDITIONS}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga659ecd034552504fc163da87bad15ddc} 
+\+\#define ADC\+\_\+\+ENABLING\+\_\+\+CONDITIONS(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\ (\ ((\_\_HANDLE\_\_)-\/>Instance-\/>CR)\ \&\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ (\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga87c66f671af3241a20d7dfa2a048b40a}{ADC\_CR\_ADCAL}}\ |\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga56c924ba75bdb8b75aa9130b75effbe5}{ADC\_CR\_ADSTP}}\ |\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga25021284fb6bfad3e8448edc6ef81218}{ADC\_CR\_ADSTART}}\ |\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gad99494f414a25f32a5f00ea39ea2150a}{ADC\_CR\_ADDIS}}\ |\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga26fe09dfd6969dd95591942e80cc3d2b}{ADC\_CR\_ADEN}}\ )\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ )\ ==\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffa589b7d94a3d91d145720e2fed0eb3a05}{RESET}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ )\ ?\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffab44c8101cc294c074709ec1b14211792}{SET}}\ :\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffa589b7d94a3d91d145720e2fed0eb3a05}{RESET}})}
+
+\end{DoxyCode}
+
+
+Verification of hardware constraints before ADC can be enabled. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em \doxylink{group___exported__types_gga89136caac2e14c55151f527ac02daaffab44c8101cc294c074709ec1b14211792}{SET}} & (ADC can be enabled) or RESET (ADC cannot be enabled) \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gae2da95074db4dd0418c1dd1f13ad7970}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_GET\_RESOLUTION@{ADC\_GET\_RESOLUTION}}
+\index{ADC\_GET\_RESOLUTION@{ADC\_GET\_RESOLUTION}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_GET\_RESOLUTION}{ADC\_GET\_RESOLUTION}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gae2da95074db4dd0418c1dd1f13ad7970} 
+\+\#define ADC\+\_\+\+GET\+\_\+\+RESOLUTION(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_HANDLE\_\_)-\/>Instance-\/>CFGR1)\ \&\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga9d5676c559f66561a86e6236ba803f98}{ADC\_CFGR1\_RES}})}
+
+\end{DoxyCode}
+
+
+Returns resolution bits in CFGR register:\+ RES\+[1:\+0]\+. Return value among parameter to \doxylink{group___a_d_c___resolution}{ADC Resolution}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga5df8ea820271c854b85617162b08c6d3}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_IS\_CONVERSION\_ONGOING\_REGULAR@{ADC\_IS\_CONVERSION\_ONGOING\_REGULAR}}
+\index{ADC\_IS\_CONVERSION\_ONGOING\_REGULAR@{ADC\_IS\_CONVERSION\_ONGOING\_REGULAR}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_IS\_CONVERSION\_ONGOING\_REGULAR}{ADC\_IS\_CONVERSION\_ONGOING\_REGULAR}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga5df8ea820271c854b85617162b08c6d3} 
+\+\#define ADC\+\_\+\+IS\+\_\+\+CONVERSION\+\_\+\+ONGOING\+\_\+\+REGULAR(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\ (((\_\_HANDLE\_\_)-\/>Instance-\/>CR)\ \&\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga25021284fb6bfad3e8448edc6ef81218}{ADC\_CR\_ADSTART}})\ ==\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffa589b7d94a3d91d145720e2fed0eb3a05}{RESET}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{)\ ?\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffa589b7d94a3d91d145720e2fed0eb3a05}{RESET}}\ :\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffab44c8101cc294c074709ec1b14211792}{SET}})}
+
+\end{DoxyCode}
+
+
+Check if no conversion on going on regular group. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em \doxylink{group___exported__types_gga89136caac2e14c55151f527ac02daaffab44c8101cc294c074709ec1b14211792}{SET}} & (conversion is on going) or RESET (no conversion is on going) \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gafe3a7a04ff078c62ae98b19403f696c7}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_IS\_ENABLE@{ADC\_IS\_ENABLE}}
+\index{ADC\_IS\_ENABLE@{ADC\_IS\_ENABLE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_IS\_ENABLE}{ADC\_IS\_ENABLE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gafe3a7a04ff078c62ae98b19403f696c7} 
+\+\#define ADC\+\_\+\+IS\+\_\+\+ENABLE(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\ ((((\_\_HANDLE\_\_)-\/>Instance-\/>CR)\ \&\ (\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga26fe09dfd6969dd95591942e80cc3d2b}{ADC\_CR\_ADEN}}\ |\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gad99494f414a25f32a5f00ea39ea2150a}{ADC\_CR\_ADDIS}}))\ ==\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga26fe09dfd6969dd95591942e80cc3d2b}{ADC\_CR\_ADEN}})\ \&\&\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ ((((\_\_HANDLE\_\_)-\/>Instance-\/>ISR)\ \&\ \doxymbox{\hyperlink{group___a_d_c__flags__definition_gaf1a4a140115121cc0ec1f821d2c8c199}{ADC\_FLAG\_RDY}})\ ==\ \doxymbox{\hyperlink{group___a_d_c__flags__definition_gaf1a4a140115121cc0ec1f821d2c8c199}{ADC\_FLAG\_RDY}})\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ )\ ?\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffab44c8101cc294c074709ec1b14211792}{SET}}\ :\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffa589b7d94a3d91d145720e2fed0eb3a05}{RESET}})}
+
+\end{DoxyCode}
+
+
+Verification of ADC state:\+ enabled or disabled. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em \doxylink{group___exported__types_gga89136caac2e14c55151f527ac02daaffab44c8101cc294c074709ec1b14211792}{SET}} & (ADC enabled) or RESET (ADC disabled) \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga2ccb82ecf85d6c6d1ff2cdf9b6a82d2b}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_IS\_SOFTWARE\_START\_REGULAR@{ADC\_IS\_SOFTWARE\_START\_REGULAR}}
+\index{ADC\_IS\_SOFTWARE\_START\_REGULAR@{ADC\_IS\_SOFTWARE\_START\_REGULAR}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_IS\_SOFTWARE\_START\_REGULAR}{ADC\_IS\_SOFTWARE\_START\_REGULAR}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga2ccb82ecf85d6c6d1ff2cdf9b6a82d2b} 
+\+\#define ADC\+\_\+\+IS\+\_\+\+SOFTWARE\+\_\+\+START\+\_\+\+REGULAR(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((\_\_HANDLE\_\_)-\/>Instance-\/>CFGR1\ \&\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gafc48e957d935d791a767c763b9225832}{ADC\_CFGR1\_EXTEN}})\ ==\ \doxymbox{\hyperlink{group___exported__types_gga89136caac2e14c55151f527ac02daaffa589b7d94a3d91d145720e2fed0eb3a05}{RESET}})}
+
+\end{DoxyCode}
+
+
+Test if conversion trigger of regular group is software start or external trigger. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em \doxylink{group___exported__types_gga89136caac2e14c55151f527ac02daaffab44c8101cc294c074709ec1b14211792}{SET}} & (software start) or RESET (external trigger) \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga4217fe5c9b913db80291e00f80c3a42f}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_OFFSET\_SHIFT\_RESOLUTION@{ADC\_OFFSET\_SHIFT\_RESOLUTION}}
+\index{ADC\_OFFSET\_SHIFT\_RESOLUTION@{ADC\_OFFSET\_SHIFT\_RESOLUTION}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_OFFSET\_SHIFT\_RESOLUTION}{ADC\_OFFSET\_SHIFT\_RESOLUTION}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga4217fe5c9b913db80291e00f80c3a42f} 
+\+\#define ADC\+\_\+\+OFFSET\+\_\+\+SHIFT\+\_\+\+RESOLUTION(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+}{, }\item[{}]{\+\_\+\+Offset\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_Offset\_)\ <<\ ((((\_\_HANDLE\_\_)-\/>Instance-\/>CFGR\ \&\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga9d5676c559f66561a86e6236ba803f98}{ADC\_CFGR1\_RES}})\ >>\ 3U)*2U))}
+
+\end{DoxyCode}
+
+
+Shift the offset in function of the selected ADC resolution. Offset has to be left-\/aligned on bit 11, the LSB (right bits) are set to 0 If resolution 12 bits, no shift. If resolution 10 bits, shift of 2 ranks on the right. If resolution 8 bits, shift of 4 ranks on the right. If resolution 6 bits, shift of 6 ranks on the right. therefore, shift = (12 -\/ resolution) = 12 -\/ (12-\/ (((RES\+[1:\+0]\+) \texorpdfstring{$>$}{>}\texorpdfstring{$>$}{>} 3)\texorpdfstring{$\ast$}{*}2)). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+HANDLE\+\_\+\+\_\+} & ADC handle. \\
+\hline
+{\em \+\_\+\+Offset\+\_\+} & Value to be shifted \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gaf160864141810a124f506714b47446ca}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_SCANDIR@{ADC\_SCANDIR}}
+\index{ADC\_SCANDIR@{ADC\_SCANDIR}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_SCANDIR}{ADC\_SCANDIR}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gaf160864141810a124f506714b47446ca} 
+\+\#define ADC\+\_\+\+SCANDIR(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+SCAN\+\_\+\+MODE\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\ (\ (\_SCAN\_MODE\_)\ ==\ (\doxymbox{\hyperlink{group___a_d_c___scan__mode_gae160445e1a005fba64d739c321ae61b9}{ADC\_SCAN\_DIRECTION\_BACKWARD}})\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ )?\ (\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga138c4d67e5735326ffc922409f3fc8f4}{ADC\_CFGR1\_SCANDIR}})\ :\ (0x00000000U)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{)}
+
+\end{DoxyCode}
+
+
+Enable ADC scan mode to convert multiple ranks with sequencer. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+SCAN\+\_\+\+MODE\+\_\+} & Scan conversion mode. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gaaf93e91b164d4a220aae475eff82665f}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_STATE\_CLR\_SET@{ADC\_STATE\_CLR\_SET}}
+\index{ADC\_STATE\_CLR\_SET@{ADC\_STATE\_CLR\_SET}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_STATE\_CLR\_SET}{ADC\_STATE\_CLR\_SET}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gaaf93e91b164d4a220aae475eff82665f} 
+\+\#define ADC\+\_\+\+STATE\+\_\+\+CLR\+\_\+\+SET~\doxymbox{\hyperlink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\+\_\+\+REG}}}
+
+
+
+Simultaneously clears and sets specific bits of the handle State. 
+
+\begin{DoxyNote}{Note}
+:\+ \doxylink{group___a_d_c___exported___macros_gaaf93e91b164d4a220aae475eff82665f}{ADC\+\_\+\+STATE\+\_\+\+CLR\+\_\+\+SET()} macro is merely aliased to generic macro \doxylink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\+\_\+\+REG()}, the first parameter is the ADC handle State, the second parameter is the bit field to clear, the third and last parameter is the bit field to set. 
+\end{DoxyNote}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_gaa93c21f107b7c38b524cd72b12ec18ac}\index{ADC Exported Macros@{ADC Exported Macros}!ADC\_TRX\_HIGHTHRESHOLD@{ADC\_TRX\_HIGHTHRESHOLD}}
+\index{ADC\_TRX\_HIGHTHRESHOLD@{ADC\_TRX\_HIGHTHRESHOLD}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{ADC\_TRX\_HIGHTHRESHOLD}{ADC\_TRX\_HIGHTHRESHOLD}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gaa93c21f107b7c38b524cd72b12ec18ac} 
+\+\#define ADC\+\_\+\+TRX\+\_\+\+HIGHTHRESHOLD(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+Threshold\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((\_Threshold\_)\ <<\ 16U)}
+
+\end{DoxyCode}
+
+
+Configure the analog watchdog high threshold into registers TR1, TR2 or TR3. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+Threshold\+\_\+} & Threshold value \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em None} & \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___a_d_c___exported___macros_ga331ffc36ba5922efeff033f075e8174d}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_ANALOG\_WATCHDOG\_MODE@{IS\_ADC\_ANALOG\_WATCHDOG\_MODE}}
+\index{IS\_ADC\_ANALOG\_WATCHDOG\_MODE@{IS\_ADC\_ANALOG\_WATCHDOG\_MODE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_ANALOG\_WATCHDOG\_MODE}{IS\_ADC\_ANALOG\_WATCHDOG\_MODE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga331ffc36ba5922efeff033f075e8174d} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+ANALOG\+\_\+\+WATCHDOG\+\_\+\+MODE(\begin{DoxyParamCaption}\item[{}]{WATCHDOG}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((WATCHDOG)\ ==\ \doxymbox{\hyperlink{group___a_d_c__analog__watchdog__mode_gad173f9dd01d4585c9b7c8c324de399c0}{ADC\_ANALOGWATCHDOG\_NONE}}\ \ \ \ \ \ )\ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((WATCHDOG)\ ==\ \doxymbox{\hyperlink{group___a_d_c__analog__watchdog__mode_gad4cf176e721fd2382fbc7937e352db67}{ADC\_ANALOGWATCHDOG\_SINGLE\_REG}})\ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((WATCHDOG)\ ==\ \doxymbox{\hyperlink{group___a_d_c__analog__watchdog__mode_gad9d25140644089dd34084cb4dfa7ebd8}{ADC\_ANALOGWATCHDOG\_ALL\_REG}}\ \ \ ))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_gaba41910dcb2b449c613a5ef638862e77}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_CHANNEL@{IS\_ADC\_CHANNEL}}
+\index{IS\_ADC\_CHANNEL@{IS\_ADC\_CHANNEL}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_CHANNEL}{IS\_ADC\_CHANNEL}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gaba41910dcb2b449c613a5ef638862e77} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+CHANNEL(\begin{DoxyParamCaption}\item[{}]{CHANNEL}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_ga3c5075aee5af4eae02f1a72d6216199c}{ADC\_CHANNEL\_0}})\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_gaeb119201733a871c94971c51843ffaac}{ADC\_CHANNEL\_1}})\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_gad576132ebd78a3429be34f44e474c914}{ADC\_CHANNEL\_2}})\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_ga56dba5d35f1f7bcad41e4f9a7da3b125}{ADC\_CHANNEL\_3}})\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_ga66f19737ad81a0a62eb97854d0e41a54}{ADC\_CHANNEL\_4}})\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_ga716f2836f655c753c629de439ce50ecf}{ADC\_CHANNEL\_5}})\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_ga418f0223ea88773157638097391716a5}{ADC\_CHANNEL\_6}})\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_ga03b8138c2d87274f94ba675a7e18e666}{ADC\_CHANNEL\_7}})\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_gab0917f6b66213f33f2e2ea8781df5aa9}{ADC\_CHANNEL\_8}})\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_ga95f485ecc05187c3d475238a88beef1c}{ADC\_CHANNEL\_9}})\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_gaa55df8c97225d32b495959896897567c}{ADC\_CHANNEL\_10}})\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_gaf36361a33c07b04f8ab1d58d232bc434}{ADC\_CHANNEL\_11}})\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_gad5ff4f4f0e5f6f9ffbdfb6f4cbc3a6e0}{ADC\_CHANNEL\_12}})\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_gad7550270d90a1a12b00cd9f8ad9f1fc2}{ADC\_CHANNEL\_13}})\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_ga9caff32bcda5dd83f662bf398ab14d36}{ADC\_CHANNEL\_14}})\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_ga66f41aad197a6de160dd8958c90653a2}{ADC\_CHANNEL\_15}})\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((CHANNEL)\ ==\ \doxymbox{\hyperlink{group___a_d_c__channels_ga2647a044275a295693e8fb01db3172f9}{ADC\_CHANNEL\_VREFINT}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga519de99233de22e355a7702a7dab2f06}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_CLOCKPRESCALER@{IS\_ADC\_CLOCKPRESCALER}}
+\index{IS\_ADC\_CLOCKPRESCALER@{IS\_ADC\_CLOCKPRESCALER}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_CLOCKPRESCALER}{IS\_ADC\_CLOCKPRESCALER}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga519de99233de22e355a7702a7dab2f06} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+CLOCKPRESCALER(\begin{DoxyParamCaption}\item[{}]{ADC\+\_\+\+CLOCK}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga092c0277fd6db9b905d229c9f8dda8ab}{ADC\_CLOCK\_ASYNC\_DIV1}})\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga82b23f1d4c415971ce7339b5484c89e5}{ADC\_CLOCK\_SYNC\_PCLK\_DIV1}})\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga71571b183aa6d0ddbaeef8a1da11d00a}{ADC\_CLOCK\_SYNC\_PCLK\_DIV2}})\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga41b6a6d1cdf7806ec1e5790fc7fdc651}{ADC\_CLOCK\_SYNC\_PCLK\_DIV4}})\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga092c0277fd6db9b905d229c9f8dda8ab}{ADC\_CLOCK\_ASYNC\_DIV1}}\ \ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_gacf4ae9c70dd75168acf17fbce10af8b8}{ADC\_CLOCK\_ASYNC\_DIV2}}\ \ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga5fb738b8222dfdbceb02a0ad041f5da5}{ADC\_CLOCK\_ASYNC\_DIV4}}\ \ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga5f601e9eebdb8cdede55795569afba73}{ADC\_CLOCK\_ASYNC\_DIV6}}\ \ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga7b2f8fab64f09ff0b3f1417c35277cba}{ADC\_CLOCK\_ASYNC\_DIV8}}\ \ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga02e1e376967ec71b7de92fd3396ee0c7}{ADC\_CLOCK\_ASYNC\_DIV10}}\ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga4dcf1f94a3bb0d0d302c5d0e036e9be2}{ADC\_CLOCK\_ASYNC\_DIV12}}\ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_gacbc0428c7aedfe765753b1730aaab760}{ADC\_CLOCK\_ASYNC\_DIV16}}\ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_gafe248b4ca392b46aa17cf3364ed1ab26}{ADC\_CLOCK\_ASYNC\_DIV32}}\ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_gafc1ea6ea65684834d93104333f5560e4}{ADC\_CLOCK\_ASYNC\_DIV64}}\ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga833ca0a88cdca2c7c37a7fbf02450bf5}{ADC\_CLOCK\_ASYNC\_DIV128}}\ )\ ||\(\backslash\)}
+\DoxyCodeLine{((ADC\_CLOCK)\ ==\ \doxymbox{\hyperlink{group___a_d_c___clock_prescaler_ga5735f0862aff35cbc195bdf316b286ee}{ADC\_CLOCK\_ASYNC\_DIV256}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga575ea8557edb68b24e8f9a10bb8b1cae}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_CONVERSION\_GROUP@{IS\_ADC\_CONVERSION\_GROUP}}
+\index{IS\_ADC\_CONVERSION\_GROUP@{IS\_ADC\_CONVERSION\_GROUP}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_CONVERSION\_GROUP}{IS\_ADC\_CONVERSION\_GROUP}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga575ea8557edb68b24e8f9a10bb8b1cae} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+CONVERSION\+\_\+\+GROUP(\begin{DoxyParamCaption}\item[{}]{CONVERSION}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((CONVERSION)\ ==\ \doxymbox{\hyperlink{group___a_d_c__conversion__type_ga5330c69e67bd145bcf413b153e4dbf81}{ADC\_REGULAR\_GROUP}})}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga2903b620e3c61dc47ed8c0fbf4197801}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_DATA\_ALIGN@{IS\_ADC\_DATA\_ALIGN}}
+\index{IS\_ADC\_DATA\_ALIGN@{IS\_ADC\_DATA\_ALIGN}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_DATA\_ALIGN}{IS\_ADC\_DATA\_ALIGN}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga2903b620e3c61dc47ed8c0fbf4197801} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+DATA\+\_\+\+ALIGN(\begin{DoxyParamCaption}\item[{}]{ALIGN}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((ALIGN)\ ==\ \doxymbox{\hyperlink{group___a_d_c___data__align_gafed5c0d327ad6d2cc0960f7943beb265}{ADC\_DATAALIGN\_RIGHT}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((ALIGN)\ ==\ \doxymbox{\hyperlink{group___a_d_c___data__align_ga8afeead661c1ffbc27a5405a254d60ba}{ADC\_DATAALIGN\_LEFT}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga9e0a777b64cb66657c862021cd05ae64}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_EOC\_SELECTION@{IS\_ADC\_EOC\_SELECTION}}
+\index{IS\_ADC\_EOC\_SELECTION@{IS\_ADC\_EOC\_SELECTION}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_EOC\_SELECTION}{IS\_ADC\_EOC\_SELECTION}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga9e0a777b64cb66657c862021cd05ae64} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+EOC\+\_\+\+SELECTION(\begin{DoxyParamCaption}\item[{}]{EOC\+\_\+\+SELECTION}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((EOC\_SELECTION)\ ==\ \doxymbox{\hyperlink{group___a_d_c___e_o_c_selection_ga4c455483d74c1be899d4b2e8f45f202b}{ADC\_EOC\_SINGLE\_CONV}})\ \ \ ||\ \(\backslash\)}
+\DoxyCodeLine{((EOC\_SELECTION)\ ==\ \doxymbox{\hyperlink{group___a_d_c___e_o_c_selection_ga6c71ff64c9ecc9ba19ac088009f36cd8}{ADC\_EOC\_SEQ\_CONV}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga26fd0ba397566ade5d960ff29bccbc31}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_EVENT\_TYPE@{IS\_ADC\_EVENT\_TYPE}}
+\index{IS\_ADC\_EVENT\_TYPE@{IS\_ADC\_EVENT\_TYPE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_EVENT\_TYPE}{IS\_ADC\_EVENT\_TYPE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga26fd0ba397566ade5d960ff29bccbc31} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+EVENT\+\_\+\+TYPE(\begin{DoxyParamCaption}\item[{}]{EVENT}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((EVENT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___event__type_ga2d1d545ea1bfecba7a7081be6ef2cb93}{ADC\_AWD\_EVENT}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((EVENT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___event__type_gae1ef5aaecb2d24cac50a59f1bc311221}{ADC\_OVR\_EVENT}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_gaa862868aea997c7a9e1c808faee75e6c}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_EXTTRIG\_EDGE@{IS\_ADC\_EXTTRIG\_EDGE}}
+\index{IS\_ADC\_EXTTRIG\_EDGE@{IS\_ADC\_EXTTRIG\_EDGE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_EXTTRIG\_EDGE}{IS\_ADC\_EXTTRIG\_EDGE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gaa862868aea997c7a9e1c808faee75e6c} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+EXTTRIG\+\_\+\+EDGE(\begin{DoxyParamCaption}\item[{}]{EDGE}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((EDGE)\ ==\ \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__edge_gab2e3a19c05441925f9b9a482238994ac}{ADC\_EXTERNALTRIGCONVEDGE\_NONE}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((EDGE)\ ==\ \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__edge_ga0aaa4e876de630733ca4ca4116b9608e}{ADC\_EXTERNALTRIGCONVEDGE\_RISING}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((EDGE)\ ==\ \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__edge_ga15975c01b6a514f346272a1373239c54}{ADC\_EXTERNALTRIGCONVEDGE\_FALLING}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((EDGE)\ ==\ \doxymbox{\hyperlink{group___a_d_c__regular__external__trigger__edge_gab4221f5f52b5f75dc8cea701bb57be35}{ADC\_EXTERNALTRIGCONVEDGE\_RISINGFALLING}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga99e2ba194894e94fd851e3852dbbc4eb}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_OVERRUN@{IS\_ADC\_OVERRUN}}
+\index{IS\_ADC\_OVERRUN@{IS\_ADC\_OVERRUN}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_OVERRUN}{IS\_ADC\_OVERRUN}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga99e2ba194894e94fd851e3852dbbc4eb} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+OVERRUN(\begin{DoxyParamCaption}\item[{}]{OVR}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((OVR)\ ==\ \doxymbox{\hyperlink{group___a_d_c___overrun_ga5e6fdbe9cab7436c3bf4551944c5c04d}{ADC\_OVR\_DATA\_PRESERVED}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((OVR)\ ==\ \doxymbox{\hyperlink{group___a_d_c___overrun_gaeafc365762736ea8b5d73ba8c163548a}{ADC\_OVR\_DATA\_OVERWRITTEN}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga1bd2bd21003f7a010c23bcf782703250}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_OVERSAMPLING\_RATIO@{IS\_ADC\_OVERSAMPLING\_RATIO}}
+\index{IS\_ADC\_OVERSAMPLING\_RATIO@{IS\_ADC\_OVERSAMPLING\_RATIO}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_OVERSAMPLING\_RATIO}{IS\_ADC\_OVERSAMPLING\_RATIO}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga1bd2bd21003f7a010c23bcf782703250} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+OVERSAMPLING\+\_\+\+RATIO(\begin{DoxyParamCaption}\item[{}]{RATIO}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((RATIO)\ ==\ \doxymbox{\hyperlink{group___a_d_c___oversampling___ratio_ga8b7ef2b103ed4b74548df2c5c91e834d}{ADC\_OVERSAMPLING\_RATIO\_2}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RATIO)\ ==\ \doxymbox{\hyperlink{group___a_d_c___oversampling___ratio_ga7fed785c6c600ca3c1e9d56a67f65a29}{ADC\_OVERSAMPLING\_RATIO\_4}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RATIO)\ ==\ \doxymbox{\hyperlink{group___a_d_c___oversampling___ratio_ga44e4e5bdbf0685521bab769bebd738ec}{ADC\_OVERSAMPLING\_RATIO\_8}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RATIO)\ ==\ \doxymbox{\hyperlink{group___a_d_c___oversampling___ratio_ga0e6746dc5d07bfe513a764e5af0bfa2a}{ADC\_OVERSAMPLING\_RATIO\_16}}\ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RATIO)\ ==\ \doxymbox{\hyperlink{group___a_d_c___oversampling___ratio_ga998964cbba4a4e66fde84b655aac46fd}{ADC\_OVERSAMPLING\_RATIO\_32}}\ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RATIO)\ ==\ \doxymbox{\hyperlink{group___a_d_c___oversampling___ratio_gac4b97019de7b66a75f8d2ebc128e41d9}{ADC\_OVERSAMPLING\_RATIO\_64}}\ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RATIO)\ ==\ \doxymbox{\hyperlink{group___a_d_c___oversampling___ratio_gac31dad5981a1151da1f8017f8424371c}{ADC\_OVERSAMPLING\_RATIO\_128}}\ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RATIO)\ ==\ \doxymbox{\hyperlink{group___a_d_c___oversampling___ratio_ga3d59e0d21e418d8747416c559d64b791}{ADC\_OVERSAMPLING\_RATIO\_256}}\ ))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_gaa961c34cbbbfe877ec9ab52a12dcf79b}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_RANK@{IS\_ADC\_RANK}}
+\index{IS\_ADC\_RANK@{IS\_ADC\_RANK}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_RANK}{IS\_ADC\_RANK}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gaa961c34cbbbfe877ec9ab52a12dcf79b} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+RANK(\begin{DoxyParamCaption}\item[{}]{WATCHDOG}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((WATCHDOG)\ ==\ \doxymbox{\hyperlink{group___a_d_c__rank_ga25907c7d81b72261eff9adc6e9726690}{ADC\_RANK\_CHANNEL\_NUMBER}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((WATCHDOG)\ ==\ \doxymbox{\hyperlink{group___a_d_c__rank_gace464dc0c5d9a401d2842f7f1629d5cd}{ADC\_RANK\_NONE}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga346d83dd4af81b36a6dbd78c7bf2ff0a}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_RESOLUTION@{IS\_ADC\_RESOLUTION}}
+\index{IS\_ADC\_RESOLUTION@{IS\_ADC\_RESOLUTION}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_RESOLUTION}{IS\_ADC\_RESOLUTION}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga346d83dd4af81b36a6dbd78c7bf2ff0a} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+RESOLUTION(\begin{DoxyParamCaption}\item[{}]{RESOLUTION}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((RESOLUTION)\ ==\ \doxymbox{\hyperlink{group___a_d_c___resolution_ga49c8408a1cdbf97bbf29234c3770fa74}{ADC\_RESOLUTION\_12B}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RESOLUTION)\ ==\ \doxymbox{\hyperlink{group___a_d_c___resolution_ga91289e269eb3080d25301909c0f417e5}{ADC\_RESOLUTION\_10B}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RESOLUTION)\ ==\ \doxymbox{\hyperlink{group___a_d_c___resolution_ga39925af93719877bdcc5664e4b95e69a}{ADC\_RESOLUTION\_8B}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RESOLUTION)\ ==\ \doxymbox{\hyperlink{group___a_d_c___resolution_ga24c5226e05db78b4065f2f187d497b04}{ADC\_RESOLUTION\_6B}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga93a56cc5f3027127a5076bfcb0850c44}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_RESOLUTION\_8\_6\_BITS@{IS\_ADC\_RESOLUTION\_8\_6\_BITS}}
+\index{IS\_ADC\_RESOLUTION\_8\_6\_BITS@{IS\_ADC\_RESOLUTION\_8\_6\_BITS}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_RESOLUTION\_8\_6\_BITS}{IS\_ADC\_RESOLUTION\_8\_6\_BITS}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga93a56cc5f3027127a5076bfcb0850c44} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+RESOLUTION\+\_\+8\+\_\+6\+\_\+\+BITS(\begin{DoxyParamCaption}\item[{}]{RESOLUTION}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((RESOLUTION)\ ==\ \doxymbox{\hyperlink{group___a_d_c___resolution_ga39925af93719877bdcc5664e4b95e69a}{ADC\_RESOLUTION\_8B}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((RESOLUTION)\ ==\ \doxymbox{\hyperlink{group___a_d_c___resolution_ga24c5226e05db78b4065f2f187d497b04}{ADC\_RESOLUTION\_6B}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga7026d083554c65f3c28d75be8a713f4b}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_RIGHT\_BIT\_SHIFT@{IS\_ADC\_RIGHT\_BIT\_SHIFT}}
+\index{IS\_ADC\_RIGHT\_BIT\_SHIFT@{IS\_ADC\_RIGHT\_BIT\_SHIFT}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_RIGHT\_BIT\_SHIFT}{IS\_ADC\_RIGHT\_BIT\_SHIFT}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga7026d083554c65f3c28d75be8a713f4b} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+RIGHT\+\_\+\+BIT\+\_\+\+SHIFT(\begin{DoxyParamCaption}\item[{}]{SHIFT}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((SHIFT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___right___bit___shift_ga5aa8708d515776edb746a3cb88340b64}{ADC\_RIGHTBITSHIFT\_NONE}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((SHIFT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___right___bit___shift_ga919c0f1a5ea3266b1547ff3965762d61}{ADC\_RIGHTBITSHIFT\_1}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((SHIFT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___right___bit___shift_ga3e62bdc832f3bf84eb28a8aa1b0515ef}{ADC\_RIGHTBITSHIFT\_2}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((SHIFT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___right___bit___shift_gab1e6d3776e79409c483c5b938e2ddefb}{ADC\_RIGHTBITSHIFT\_3}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((SHIFT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___right___bit___shift_ga496b5b4f7b6539c4b76f05f215c7ffbf}{ADC\_RIGHTBITSHIFT\_4}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((SHIFT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___right___bit___shift_ga0e17345d4907e6e8deccc6f20b2b49a8}{ADC\_RIGHTBITSHIFT\_5}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((SHIFT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___right___bit___shift_ga30848470ecc0e35684b2728b4ca0f3e6}{ADC\_RIGHTBITSHIFT\_6}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((SHIFT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___right___bit___shift_ga94011fd4c7e08dab09e34586345fd1fc}{ADC\_RIGHTBITSHIFT\_7}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((SHIFT)\ ==\ \doxymbox{\hyperlink{group___a_d_c___right___bit___shift_gac94bc7860016de354e25e8b25556dc0b}{ADC\_RIGHTBITSHIFT\_8}}\ \ \ ))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga30e0307fa009e1c383d3047b48e94644}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_SAMPLE\_TIME@{IS\_ADC\_SAMPLE\_TIME}}
+\index{IS\_ADC\_SAMPLE\_TIME@{IS\_ADC\_SAMPLE\_TIME}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_SAMPLE\_TIME}{IS\_ADC\_SAMPLE\_TIME}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga30e0307fa009e1c383d3047b48e94644} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+SAMPLE\+\_\+\+TIME(\begin{DoxyParamCaption}\item[{}]{TIME}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((TIME)\ ==\ \doxymbox{\hyperlink{group___a_d_c__sampling__times_ga01ae8ddd4c3f0a7cace13273c1e67fdd}{ADC\_SAMPLETIME\_1CYCLE\_5}}\ \ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((TIME)\ ==\ \doxymbox{\hyperlink{group___a_d_c__sampling__times_ga26686bf41328f04a94e1943afd24eb18}{ADC\_SAMPLETIME\_3CYCLES\_5}}\ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((TIME)\ ==\ \doxymbox{\hyperlink{group___a_d_c__sampling__times_gac0aff040aa3a0e63147fcdd8ab805af1}{ADC\_SAMPLETIME\_7CYCLES\_5}}\ \ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((TIME)\ ==\ \doxymbox{\hyperlink{group___a_d_c__sampling__times_ga4ec313f4ced6fff99856fe0acf97e83d}{ADC\_SAMPLETIME\_12CYCLES\_5}}\ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((TIME)\ ==\ \doxymbox{\hyperlink{group___a_d_c__sampling__times_ga9f38a23f9c372236ae0ed6d36d0137ba}{ADC\_SAMPLETIME\_19CYCLES\_5}}\ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((TIME)\ ==\ \doxymbox{\hyperlink{group___a_d_c__sampling__times_ga26d97eca41760e6711096b39a2c2eeda}{ADC\_SAMPLETIME\_39CYCLES\_5}}\ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((TIME)\ ==\ \doxymbox{\hyperlink{group___a_d_c__sampling__times_ga3008b603cb73c66117b4719ab96c6319}{ADC\_SAMPLETIME\_79CYCLES\_5}}\ )\ ||\ \(\backslash\)}
+\DoxyCodeLine{((TIME)\ ==\ \doxymbox{\hyperlink{group___a_d_c__sampling__times_gae7fe49d28e93c918174f340bbc75928a}{ADC\_SAMPLETIME\_160CYCLES\_5}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_gad86e7d7e94679a54f66e79b002f936f0}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_SCAN\_MODE@{IS\_ADC\_SCAN\_MODE}}
+\index{IS\_ADC\_SCAN\_MODE@{IS\_ADC\_SCAN\_MODE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_SCAN\_MODE}{IS\_ADC\_SCAN\_MODE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_gad86e7d7e94679a54f66e79b002f936f0} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+SCAN\+\_\+\+MODE(\begin{DoxyParamCaption}\item[{}]{SCAN\+\_\+\+MODE}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((SCAN\_MODE)\ ==\ \doxymbox{\hyperlink{group___a_d_c___scan__mode_ga68fdaadb92f6293fc63cdeefd0c93a4f}{ADC\_SCAN\_DIRECTION\_FORWARD}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((SCAN\_MODE)\ ==\ \doxymbox{\hyperlink{group___a_d_c___scan__mode_gae160445e1a005fba64d739c321ae61b9}{ADC\_SCAN\_DIRECTION\_BACKWARD}}))}
+
+\end{DoxyCode}
+\Hypertarget{group___a_d_c___exported___macros_ga7f81b28fa27a7109a097e1c14cd82193}\index{ADC Exported Macros@{ADC Exported Macros}!IS\_ADC\_TRIGGERED\_OVERSAMPLING\_MODE@{IS\_ADC\_TRIGGERED\_OVERSAMPLING\_MODE}}
+\index{IS\_ADC\_TRIGGERED\_OVERSAMPLING\_MODE@{IS\_ADC\_TRIGGERED\_OVERSAMPLING\_MODE}!ADC Exported Macros@{ADC Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{IS\_ADC\_TRIGGERED\_OVERSAMPLING\_MODE}{IS\_ADC\_TRIGGERED\_OVERSAMPLING\_MODE}}
+{\footnotesize\ttfamily \label{group___a_d_c___exported___macros_ga7f81b28fa27a7109a097e1c14cd82193} 
+\+\#define IS\+\_\+\+ADC\+\_\+\+TRIGGERED\+\_\+\+OVERSAMPLING\+\_\+\+MODE(\begin{DoxyParamCaption}\item[{}]{MODE}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(((MODE)\ ==\ \doxymbox{\hyperlink{group___a_d_c___triggered___oversampling___mode_ga5831fa9473c5c04797104a87576738ba}{ADC\_TRIGGEREDMODE\_SINGLE\_TRIGGER}})\ ||\ \(\backslash\)}
+\DoxyCodeLine{((MODE)\ ==\ \doxymbox{\hyperlink{group___a_d_c___triggered___oversampling___mode_ga4a8368f7c47da236c0abf530b6f5ba44}{ADC\_TRIGGEREDMODE\_MULTI\_TRIGGER}})\ )}
+
+\end{DoxyCode}
+\input{group___a_d_c__range__verification}
+\input{group___a_d_c__regular__nb__conv__verification}

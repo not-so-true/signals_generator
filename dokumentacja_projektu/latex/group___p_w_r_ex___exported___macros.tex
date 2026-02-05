@@ -1,0 +1,55 @@
+\doxysubsubsection{PWREx Exported Macros }
+\hypertarget{group___p_w_r_ex___exported___macros}{}\label{group___p_w_r_ex___exported___macros}\index{PWREx Exported Macros@{PWREx Exported Macros}}
+Collaboration diagram for PWREx Exported Macros:\+
+% FIG 0
+\doxysubsubsubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___p_w_r_ex___exported___macros_gafedb4869c773dc43ddae0db8b0f0c140}{\+\_\+\+\_\+\+HAL\+\_\+\+PWR\+\_\+\+FLASHWAKEUP\+\_\+\+ENABLE}}()
+\begin{DoxyCompactList}\small\item\em Macros to enable the Deep-\/sleep mode with Flash memory kept off. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___p_w_r_ex___exported___macros_ga8ac13e65139ba9534782700dec3948b3}{\+\_\+\+\_\+\+HAL\+\_\+\+PWR\+\_\+\+FLASHWAKEUP\+\_\+\+DISABLE}}()
+\begin{DoxyCompactList}\small\item\em Macros to disable the Deep-\/sleep mode with Flash memory kept off. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsubsubsection{Detailed Description}
+
+
+\label{doc-define-members}
+\Hypertarget{group___p_w_r_ex___exported___macros_doc-define-members}
+\doxysubsubsubsection{Macro Definition Documentation}
+\Hypertarget{group___p_w_r_ex___exported___macros_ga8ac13e65139ba9534782700dec3948b3}\index{PWREx Exported Macros@{PWREx Exported Macros}!\_\_HAL\_PWR\_FLASHWAKEUP\_DISABLE@{\_\_HAL\_PWR\_FLASHWAKEUP\_DISABLE}}
+\index{\_\_HAL\_PWR\_FLASHWAKEUP\_DISABLE@{\_\_HAL\_PWR\_FLASHWAKEUP\_DISABLE}!PWREx Exported Macros@{PWREx Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_PWR\_FLASHWAKEUP\_DISABLE}{\_\_HAL\_PWR\_FLASHWAKEUP\_DISABLE}}
+{\footnotesize\ttfamily \label{group___p_w_r_ex___exported___macros_ga8ac13e65139ba9534782700dec3948b3} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+PWR\+\_\+\+FLASHWAKEUP\+\_\+\+DISABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga04651c526497822a859942b928e57f8e}{PWR}}-\/>CR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga13f0b6b06cf08458ec12cbf4a0438026}{PWR\_CR\_DSEEKOFF}})}
+
+\end{DoxyCode}
+
+
+Macros to disable the Deep-\/sleep mode with Flash memory kept off. 
+
+\begin{DoxyNote}{Note}
+When entering low power mode (stop or standby only), if DS\+\_\+\+EE\+\_\+\+KOFF and RUN\+\_\+\+PD of FLASH\+\_\+\+ACR register are both set , the Flash memory will not be woken up when exiting from deep-\/sleep mode. 
+\end{DoxyNote}
+\Hypertarget{group___p_w_r_ex___exported___macros_gafedb4869c773dc43ddae0db8b0f0c140}\index{PWREx Exported Macros@{PWREx Exported Macros}!\_\_HAL\_PWR\_FLASHWAKEUP\_ENABLE@{\_\_HAL\_PWR\_FLASHWAKEUP\_ENABLE}}
+\index{\_\_HAL\_PWR\_FLASHWAKEUP\_ENABLE@{\_\_HAL\_PWR\_FLASHWAKEUP\_ENABLE}!PWREx Exported Macros@{PWREx Exported Macros}}
+\doxysubsubsubsubsection{\texorpdfstring{\_\_HAL\_PWR\_FLASHWAKEUP\_ENABLE}{\_\_HAL\_PWR\_FLASHWAKEUP\_ENABLE}}
+{\footnotesize\ttfamily \label{group___p_w_r_ex___exported___macros_gafedb4869c773dc43ddae0db8b0f0c140} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+PWR\+\_\+\+FLASHWAKEUP\+\_\+\+ENABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga04651c526497822a859942b928e57f8e}{PWR}}-\/>CR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga13f0b6b06cf08458ec12cbf4a0438026}{PWR\_CR\_DSEEKOFF}})}
+
+\end{DoxyCode}
+
+
+Macros to enable the Deep-\/sleep mode with Flash memory kept off. 
+
+\begin{DoxyNote}{Note}
+When entering low power mode (stop or standby only), if DS\+\_\+\+EE\+\_\+\+KOFF and RUN\+\_\+\+PD of FLASH\+\_\+\+ACR register are both set , the Flash memory will not be woken up when exiting from deep-\/sleep mode. 
+\end{DoxyNote}

@@ -1,0 +1,122 @@
+\doxysubsubsubsection{MSI Configuration }
+\hypertarget{group___r_c_c___m_s_i___configuration}{}\label{group___r_c_c___m_s_i___configuration}\index{MSI Configuration@{MSI Configuration}}
+Collaboration diagram for MSI Configuration:\+
+% FIG 0
+\doxysubsubsubsubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___m_s_i___configuration_gaf6797e8502d134483ba092f5d4345c70}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+MSI\+\_\+\+ENABLE}}()
+\begin{DoxyCompactList}\small\item\em Macro to enable Internal Multi Speed oscillator (MSI). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___m_s_i___configuration_ga49c15fd232bd099f020e508fe9c3cd12}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+MSI\+\_\+\+DISABLE}}()
+\begin{DoxyCompactList}\small\item\em Macro to disable the Internal Multi Speed oscillator (MSI). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___m_s_i___configuration_ga6c1e051a956f43b1895e8b6c0572c45e}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+MSI\+\_\+\+CALIBRATIONVALUE\+\_\+\+ADJUST}}(\+\_\+\+MSICALIBRATIONVALUE\+\_\+)
+\begin{DoxyCompactList}\small\item\em Macro adjusts Internal Multi Speed oscillator (MSI) calibration value. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___m_s_i___configuration_gaa68665004900d9e54d6083861c727af9}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+MSI\+\_\+\+RANGE\+\_\+\+CONFIG}}(\+\_\+\+MSIRANGEVALUE\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___m_s_i___configuration_gaad04b0c76f81734ba4881d97321667b9}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+MSI\+\_\+\+RANGE}}()
+\begin{DoxyCompactList}\small\item\em Macro to get the Internal Multi Speed oscillator (MSI) clock range in run mode. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsubsubsubsection{Detailed Description}
+
+
+\label{doc-define-members}
+\Hypertarget{group___r_c_c___m_s_i___configuration_doc-define-members}
+\doxysubsubsubsubsection{Macro Definition Documentation}
+\Hypertarget{group___r_c_c___m_s_i___configuration_gaad04b0c76f81734ba4881d97321667b9}\index{MSI Configuration@{MSI Configuration}!\_\_HAL\_RCC\_GET\_MSI\_RANGE@{\_\_HAL\_RCC\_GET\_MSI\_RANGE}}
+\index{\_\_HAL\_RCC\_GET\_MSI\_RANGE@{\_\_HAL\_RCC\_GET\_MSI\_RANGE}!MSI Configuration@{MSI Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_GET\_MSI\_RANGE}{\_\_HAL\_RCC\_GET\_MSI\_RANGE}}
+{\footnotesize\ttfamily \label{group___r_c_c___m_s_i___configuration_gaad04b0c76f81734ba4881d97321667b9} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+MSI\+\_\+\+RANGE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(uint32\_t)(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>ICSCR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga015acd05a0c052e05e5ad6c32c442232}{RCC\_ICSCR\_MSIRANGE}}))}
+
+\end{DoxyCode}
+
+
+Macro to get the Internal Multi Speed oscillator (MSI) clock range in run mode. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em MSI} & clock range. This parameter must be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c___m_s_i___clock___range_ga3a266a56e6a43bdaef4bbcc1eee4c360}{RCC\+\_\+\+MSIRANGE\+\_\+0} MSI clock is around 65.\+536 KHz \item \doxylink{group___r_c_c___m_s_i___clock___range_ga90601d6a9beb6a00245ecbf193d0ece5}{RCC\+\_\+\+MSIRANGE\+\_\+1} MSI clock is around 131.\+072 KHz \item \doxylink{group___r_c_c___m_s_i___clock___range_gafa12a5d5063914b4aa66c8f12324926e}{RCC\+\_\+\+MSIRANGE\+\_\+2} MSI clock is around 262.\+144 KHz \item \doxylink{group___r_c_c___m_s_i___clock___range_ga2eb0f8e9e5800747454d52f5497dea57}{RCC\+\_\+\+MSIRANGE\+\_\+3} MSI clock is around 524.\+288 KHz \item \doxylink{group___r_c_c___m_s_i___clock___range_gab5ca16a71f018ae2ceb5bcef29434f1c}{RCC\+\_\+\+MSIRANGE\+\_\+4} MSI clock is around 1.\+048 MHz \item \doxylink{group___r_c_c___m_s_i___clock___range_gabcd068b50d4fdfb3529272fbb169ebb1}{RCC\+\_\+\+MSIRANGE\+\_\+5} MSI clock is around 2.\+097 MHz (default after Reset or wake-\/up from STANDBY) \item \doxylink{group___r_c_c___m_s_i___clock___range_ga7f6e3de13b041244869fba14585c43fe}{RCC\+\_\+\+MSIRANGE\+\_\+6} MSI clock is around 4.\+194 MHz \end{DoxyItemize}
+\\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___r_c_c___m_s_i___configuration_ga6c1e051a956f43b1895e8b6c0572c45e}\index{MSI Configuration@{MSI Configuration}!\_\_HAL\_RCC\_MSI\_CALIBRATIONVALUE\_ADJUST@{\_\_HAL\_RCC\_MSI\_CALIBRATIONVALUE\_ADJUST}}
+\index{\_\_HAL\_RCC\_MSI\_CALIBRATIONVALUE\_ADJUST@{\_\_HAL\_RCC\_MSI\_CALIBRATIONVALUE\_ADJUST}!MSI Configuration@{MSI Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_MSI\_CALIBRATIONVALUE\_ADJUST}{\_\_HAL\_RCC\_MSI\_CALIBRATIONVALUE\_ADJUST}}
+{\footnotesize\ttfamily \label{group___r_c_c___m_s_i___configuration_ga6c1e051a956f43b1895e8b6c0572c45e} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+MSI\+\_\+\+CALIBRATIONVALUE\+\_\+\+ADJUST(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+MSICALIBRATIONVALUE\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\_REG}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>ICSCR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga7f61335b01758a4336598e7fa97445e6}{RCC\_ICSCR\_MSITRIM}},\ (uint32\_t)(\_MSICALIBRATIONVALUE\_)\ <<\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga05b6fa91ff6f0b1264ccb75c1943a4f6}{RCC\_ICSCR\_MSITRIM\_Pos}}))}
+
+\end{DoxyCode}
+
+
+Macro adjusts Internal Multi Speed oscillator (MSI) calibration value. 
+
+\begin{DoxyNote}{Note}
+The calibration is used to compensate for the variations in voltage and temperature that influence the frequency of the internal MSI RC. Refer to the Application Note AN3300 for more details on how to calibrate the MSI. 
+\end{DoxyNote}
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+MSICALIBRATIONVALUE\+\_\+} & specifies the calibration trimming value. (default is RCC\+\_\+\+MSICALIBRATION\+\_\+\+DEFAULT). This parameter must be a number between 0 and 0x\+FF. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{group___r_c_c___m_s_i___configuration_ga49c15fd232bd099f020e508fe9c3cd12}\index{MSI Configuration@{MSI Configuration}!\_\_HAL\_RCC\_MSI\_DISABLE@{\_\_HAL\_RCC\_MSI\_DISABLE}}
+\index{\_\_HAL\_RCC\_MSI\_DISABLE@{\_\_HAL\_RCC\_MSI\_DISABLE}!MSI Configuration@{MSI Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_MSI\_DISABLE}{\_\_HAL\_RCC\_MSI\_DISABLE}}
+{\footnotesize\ttfamily \label{group___r_c_c___m_s_i___configuration_ga49c15fd232bd099f020e508fe9c3cd12} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+MSI\+\_\+\+DISABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaee09fff7bffaaabc64d99627f2249795}{RCC\_CR\_MSION}})}
+
+\end{DoxyCode}
+
+
+Macro to disable the Internal Multi Speed oscillator (MSI). 
+
+\begin{DoxyNote}{Note}
+The MSI is stopped by hardware when entering STOP and STANDBY modes. It is used (enabled by hardware) as system clock source after startup from Reset, wakeup from STOP and STANDBY mode, or in case of failure of the HSE used directly or indirectly as system clock (if the Clock Security System CSS is enabled). 
+
+MSI can not be stopped if it is used as system clock source. In this case, you have to select another source of the system clock then stop the MSI. 
+
+When the MSI is stopped, MSIRDY flag goes low after 6 MSI oscillator clock cycles. 
+\end{DoxyNote}
+\Hypertarget{group___r_c_c___m_s_i___configuration_gaf6797e8502d134483ba092f5d4345c70}\index{MSI Configuration@{MSI Configuration}!\_\_HAL\_RCC\_MSI\_ENABLE@{\_\_HAL\_RCC\_MSI\_ENABLE}}
+\index{\_\_HAL\_RCC\_MSI\_ENABLE@{\_\_HAL\_RCC\_MSI\_ENABLE}!MSI Configuration@{MSI Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_MSI\_ENABLE}{\_\_HAL\_RCC\_MSI\_ENABLE}}
+{\footnotesize\ttfamily \label{group___r_c_c___m_s_i___configuration_gaf6797e8502d134483ba092f5d4345c70} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+MSI\+\_\+\+ENABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaee09fff7bffaaabc64d99627f2249795}{RCC\_CR\_MSION}})}
+
+\end{DoxyCode}
+
+
+Macro to enable Internal Multi Speed oscillator (MSI). 
+
+\begin{DoxyNote}{Note}
+After enabling the MSI, the application software should wait on MSIRDY flag to be set indicating that MSI clock is stable and can be used as system clock source. 
+\end{DoxyNote}
+\Hypertarget{group___r_c_c___m_s_i___configuration_gaa68665004900d9e54d6083861c727af9}\index{MSI Configuration@{MSI Configuration}!\_\_HAL\_RCC\_MSI\_RANGE\_CONFIG@{\_\_HAL\_RCC\_MSI\_RANGE\_CONFIG}}
+\index{\_\_HAL\_RCC\_MSI\_RANGE\_CONFIG@{\_\_HAL\_RCC\_MSI\_RANGE\_CONFIG}!MSI Configuration@{MSI Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_MSI\_RANGE\_CONFIG}{\_\_HAL\_RCC\_MSI\_RANGE\_CONFIG}}
+{\footnotesize\ttfamily \label{group___r_c_c___m_s_i___configuration_gaa68665004900d9e54d6083861c727af9} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+MSI\+\_\+\+RANGE\+\_\+\+CONFIG(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+MSIRANGEVALUE\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___exported__macro_ga6553c99f510c3bab8cc0a91602053247}{MODIFY\_REG}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>ICSCR,\ \(\backslash\)}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga015acd05a0c052e05e5ad6c32c442232}{RCC\_ICSCR\_MSIRANGE}},\ (uint32\_t)(\_MSIRANGEVALUE\_)))}
+
+\end{DoxyCode}

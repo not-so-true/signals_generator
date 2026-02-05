@@ -1,0 +1,682 @@
+\doxysection{stm32l0xx\+\_\+hal\+\_\+adc.\+h}
+\hypertarget{stm32l0xx__hal__adc_8h_source}{}\label{stm32l0xx__hal__adc_8h_source}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_adc.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_adc.h}}
+\doxymbox{\hyperlink{stm32l0xx__hal__adc_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{comment}{/*\ Define\ to\ prevent\ recursive\ inclusion\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#ifndef\ \_\_STM32L0xx\_HAL\_ADC\_H}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#define\ \_\_STM32L0xx\_HAL\_ADC\_H}}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{00024\ \textcolor{keyword}{extern}\ \textcolor{stringliteral}{"{}C"{}}\ \{}
+\DoxyCodeLine{00025\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{comment}{/*\ Includes\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00028\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{stm32l0xx__hal__def_8h}{stm32l0xx\_hal\_def.h}}"{}}}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \textcolor{comment}{/*\ Exported\ types\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00046\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00047\ \{}
+\DoxyCodeLine{00048\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___oversampling_type_def_a081397c4827ce85f25a822ee88da25df}{Ratio}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___oversampling_type_def_acabbc4b374e5f051df3fc7d9c5e9d94e}{RightBitShift}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___oversampling_type_def_aec2d04d14beebc59da2e67055f353231}{TriggeredMode}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00056\ \}\ \doxymbox{\hyperlink{struct_a_d_c___oversampling_type_def}{ADC\_OversamplingTypeDef}};}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00073\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00074\ \{}
+\DoxyCodeLine{00075\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_a7e49d0db9ef7db8806bbfa57a1bd73a6}{ClockPrescaler}};\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00083\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_abebb8d3277cb9a5aae72578076762f5d}{Resolution}};\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00086\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_af9ec9040d55aa68c23d92d174b464ac1}{DataAlign}};\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00090\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_a47cd689a52562a2481059a5d8ed82788}{ScanConvMode}};\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00098\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_ae3eedd269c3acc6c6933e8a252c36e71}{EOCSelection}};\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00100\ }
+\DoxyCodeLine{00101\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_a6ebf4a0acd13047e0ac6316ace559d5d}{LowPowerAutoWait}};\ \ \ \ \ \ }
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00112\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_a34caee54ab87dbe4560dad512513fd42}{LowPowerAutoPowerOff}};\ \ }
+\DoxyCodeLine{00116\ }
+\DoxyCodeLine{00117\ \ \ \doxymbox{\hyperlink{group___exported__types_gac9a7e9a35d2513ec15c3b537aaa4fba1}{FunctionalState}}\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_a1fc1365e223886a079d7c673f0f90b56}{ContinuousConvMode}};\ }
+\DoxyCodeLine{00120\ }
+\DoxyCodeLine{00121\ \ \ \doxymbox{\hyperlink{group___exported__types_gac9a7e9a35d2513ec15c3b537aaa4fba1}{FunctionalState}}\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_afb62fa7128d7c97d53d2eb170ad467eb}{DiscontinuousConvMode}};\ }
+\DoxyCodeLine{00127\ }
+\DoxyCodeLine{00128\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_a47aba277f9d8f3c5774983de4ce9455b}{ExternalTrigConv}};\ \ \ \ \ \ }
+\DoxyCodeLine{00132\ }
+\DoxyCodeLine{00133\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_aeed14631d5f1d118a252ea24edd68ede}{ExternalTrigConvEdge}};\ \ }
+\DoxyCodeLine{00136\ }
+\DoxyCodeLine{00137\ \ \ \doxymbox{\hyperlink{group___exported__types_gac9a7e9a35d2513ec15c3b537aaa4fba1}{FunctionalState}}\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_a2c35c52d6f47c62915fa7d011e526510}{DMAContinuousRequests}};\ }
+\DoxyCodeLine{00141\ }
+\DoxyCodeLine{00142\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_a63237364ceaf8692adea5dd58420086a}{Overrun}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00151\ }
+\DoxyCodeLine{00152\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_a225db2f37a4d8213cccda19d3656f9b5}{LowPowerFrequencyMode}};\ }
+\DoxyCodeLine{00156\ }
+\DoxyCodeLine{00157\ }
+\DoxyCodeLine{00158\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_aa1ecad7288d63a0b604ad5a23b4d68bc}{SamplingTime}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00162\ }
+\DoxyCodeLine{00163\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_ab51c9d103fec3ea225fcf12e46bd817d}{OversamplingMode}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00166\ }
+\DoxyCodeLine{00167\ }
+\DoxyCodeLine{00168\ \ \ \doxymbox{\hyperlink{struct_a_d_c___oversampling_type_def}{ADC\_OversamplingTypeDef}}\ \ \doxymbox{\hyperlink{struct_a_d_c___init_type_def_ad54967f87df8f7d60c18250ba42c4b67}{Oversample}};\ \ \ }
+\DoxyCodeLine{00170\ \}\ \doxymbox{\hyperlink{struct_a_d_c___init_type_def}{ADC\_InitTypeDef}};}
+\DoxyCodeLine{00171\ }
+\DoxyCodeLine{00180\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00181\ \{}
+\DoxyCodeLine{00182\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___channel_conf_type_def_a771e64a3695f61cb1cce4fd65e956f6b}{Channel}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00185\ }
+\DoxyCodeLine{00186\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___channel_conf_type_def_a106e52a928aefb7778802bac0b75cf2d}{Rank}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00191\ \}\ \doxymbox{\hyperlink{struct_a_d_c___channel_conf_type_def}{ADC\_ChannelConfTypeDef}};}
+\DoxyCodeLine{00192\ }
+\DoxyCodeLine{00200\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct}}
+\DoxyCodeLine{00201\ \{}
+\DoxyCodeLine{00202\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def_ad4c60783321a30e8edffa323148e424d}{WatchdogMode}};\ \ \ \ \ \ }
+\DoxyCodeLine{00204\ }
+\DoxyCodeLine{00205\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def_abc86b5861e3eff802fe765e62054f348}{Channel}};\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00208\ }
+\DoxyCodeLine{00209\ \ \ \doxymbox{\hyperlink{group___exported__types_gac9a7e9a35d2513ec15c3b537aaa4fba1}{FunctionalState}}\ \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def_a3bdb322d2f20ec5b94ae50ad954618af}{ITMode}};\ \ \ \ \ }
+\DoxyCodeLine{00211\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def_a9bee62b3d364713a16a15cefcc217e65}{HighThreshold}};\ \ \ \ \ }
+\DoxyCodeLine{00214\ }
+\DoxyCodeLine{00215\ \ \ uint32\_t\ \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def_a77e1743ebd27333ac2c9de55a25cd4c8}{LowThreshold}};\ \ \ \ \ \ }
+\DoxyCodeLine{00218\ \}\ \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def}{ADC\_AnalogWDGConfTypeDef}};}
+\DoxyCodeLine{00219\ }
+\DoxyCodeLine{00228\ \textcolor{comment}{/*\ States\ of\ ADC\ global\ scope\ */}}
+\DoxyCodeLine{00229\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_RESET\ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00230\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_READY\ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000001U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00231\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_BUSY\_INTERNAL\ \ \ \ \ (0x00000002U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00232\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_TIMEOUT\ \ \ \ \ \ \ \ \ \ \ (0x00000004U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00233\ }
+\DoxyCodeLine{00234\ \textcolor{comment}{/*\ States\ of\ ADC\ errors\ */}}
+\DoxyCodeLine{00235\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_ERROR\_INTERNAL\ \ \ \ (0x00000010U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00236\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_ERROR\_CONFIG\ \ \ \ \ \ (0x00000020U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00237\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_ERROR\_DMA\ \ \ \ \ \ \ \ \ (0x00000040U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00238\ }
+\DoxyCodeLine{00239\ \textcolor{comment}{/*\ States\ of\ ADC\ group\ regular\ */}}
+\DoxyCodeLine{00240\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_REG\_BUSY\ \ \ \ \ \ \ \ \ \ (0x00000100U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00242\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_REG\_EOC\ \ \ \ \ \ \ \ \ \ \ (0x00000200U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00243\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_REG\_OVR\ \ \ \ \ \ \ \ \ \ \ (0x00000400U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00244\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_REG\_EOSMP\ \ \ \ \ \ \ \ \ (0x00000800U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00245\ }
+\DoxyCodeLine{00246\ \textcolor{comment}{/*\ States\ of\ ADC\ group\ injected\ */}}
+\DoxyCodeLine{00247\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_INJ\_BUSY\ \ \ \ \ \ \ \ \ \ (0x00001000U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00249\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_INJ\_EOC\ \ \ \ \ \ \ \ \ \ \ (0x00002000U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00250\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_INJ\_JQOVF\ \ \ \ \ \ \ \ \ (0x00004000U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00251\ }
+\DoxyCodeLine{00252\ \textcolor{comment}{/*\ States\ of\ ADC\ analog\ watchdogs\ */}}
+\DoxyCodeLine{00253\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_AWD1\ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00010000U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00254\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_AWD2\ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00020000U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00255\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_AWD3\ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00040000U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00256\ }
+\DoxyCodeLine{00257\ \textcolor{comment}{/*\ States\ of\ ADC\ multi-\/mode\ */}}
+\DoxyCodeLine{00258\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_STATE\_MULTIMODE\_SLAVE\ \ \ (0x00100000U)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00259\ }
+\DoxyCodeLine{00260\ }
+\DoxyCodeLine{00261\ }
+\DoxyCodeLine{00265\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_____a_d_c___handle_type_def}{\_\_ADC\_HandleTypeDef}}}
+\DoxyCodeLine{00266\ \{}
+\DoxyCodeLine{00267\ \ \ \doxymbox{\hyperlink{struct_a_d_c___type_def}{ADC\_TypeDef}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ *\doxymbox{\hyperlink{struct_____a_d_c___handle_type_def_ab714dd7f1dd9599b8115e24d0fa85add}{Instance}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00268\ }
+\DoxyCodeLine{00269\ \ \ \doxymbox{\hyperlink{struct_a_d_c___init_type_def}{ADC\_InitTypeDef}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{struct_____a_d_c___handle_type_def_a8b8e5224f15359298d706b3da0a2bd87}{Init}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00270\ }
+\DoxyCodeLine{00271\ \ \ \doxymbox{\hyperlink{group___d_m_a___exported___types_ga41b754a906b86bce54dc79938970138b}{DMA\_HandleTypeDef}}\ \ \ \ \ \ \ \ \ \ \ \ \ *\doxymbox{\hyperlink{struct_____a_d_c___handle_type_def_a77e05decb048ab3de5ea96bcbd0d1ce6}{DMA\_Handle}};\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00272\ }
+\DoxyCodeLine{00273\ \ \ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_ab367482e943333a1299294eadaad284b}{HAL\_LockTypeDef}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{struct_____a_d_c___handle_type_def_ac4d98baff110474f83f3faf933221e19}{Lock}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00274\ }
+\DoxyCodeLine{00275\ \ \ \doxymbox{\hyperlink{core__armv8mbl_8h_aec43007d9998a0a0e01faede4133d6be}{\_\_IO}}\ uint32\_t\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{struct_____a_d_c___handle_type_def_a688d9b290e7ae9d5b9c79fd1edc55913}{State}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00276\ }
+\DoxyCodeLine{00277\ \ \ \doxymbox{\hyperlink{core__armv8mbl_8h_aec43007d9998a0a0e01faede4133d6be}{\_\_IO}}\ uint32\_t\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{struct_____a_d_c___handle_type_def_a9f9ba74a69780d785ee8d471dcbbf49c}{ErrorCode}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00278\ }
+\DoxyCodeLine{00279\ }
+\DoxyCodeLine{00280\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_ADC\_REGISTER\_CALLBACKS\ ==\ 1)}}
+\DoxyCodeLine{00281\ \ \ void\ (*\ ConvCpltCallback)(\textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_____a_d_c___handle_type_def}{\_\_ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00282\ \ \ void\ (*\ ConvHalfCpltCallback)(\textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_____a_d_c___handle_type_def}{\_\_ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00283\ \ \ void\ (*\ LevelOutOfWindowCallback)(\textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_____a_d_c___handle_type_def}{\_\_ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});\ \ \ \ \ \ }
+\DoxyCodeLine{00284\ \ \ void\ (*\ ErrorCallback)(\textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_____a_d_c___handle_type_def}{\_\_ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00285\ \ \ void\ (*\ MspInitCallback)(\textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_____a_d_c___handle_type_def}{\_\_ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00286\ \ \ void\ (*\ MspDeInitCallback)(\textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_____a_d_c___handle_type_def}{\_\_ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00287\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USE\_HAL\_ADC\_REGISTER\_CALLBACKS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00288\ \}\ \doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}};}
+\DoxyCodeLine{00289\ }
+\DoxyCodeLine{00290\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_ADC\_REGISTER\_CALLBACKS\ ==\ 1)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00294\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{enum}}
+\DoxyCodeLine{00295\ \{}
+\DoxyCodeLine{00296\ \ \ HAL\_ADC\_CONVERSION\_COMPLETE\_CB\_ID\ \ \ \ \ =\ 0x00U,\ \ }
+\DoxyCodeLine{00297\ \ \ HAL\_ADC\_CONVERSION\_HALF\_CB\_ID\ \ \ \ \ \ \ \ \ =\ 0x01U,\ \ }
+\DoxyCodeLine{00298\ \ \ HAL\_ADC\_LEVEL\_OUT\_OF\_WINDOW\_1\_CB\_ID\ \ \ =\ 0x02U,\ \ }
+\DoxyCodeLine{00299\ \ \ HAL\_ADC\_ERROR\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x03U,\ \ }
+\DoxyCodeLine{00300\ \ \ HAL\_ADC\_INJ\_CONVERSION\_COMPLETE\_CB\_ID\ =\ 0x04U,\ \ }
+\DoxyCodeLine{00301\ \ \ HAL\_ADC\_MSPINIT\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x09U,\ \ }
+\DoxyCodeLine{00302\ \ \ HAL\_ADC\_MSPDEINIT\_CB\_ID\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ 0x0AU\ \ \ }
+\DoxyCodeLine{00303\ \}\ HAL\_ADC\_CallbackIDTypeDef;}
+\DoxyCodeLine{00304\ }
+\DoxyCodeLine{00308\ \textcolor{keyword}{typedef}\ \ void\ (*pADC\_CallbackTypeDef)(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});\ }
+\DoxyCodeLine{00309\ }
+\DoxyCodeLine{00310\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USE\_HAL\_ADC\_REGISTER\_CALLBACKS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00311\ }
+\DoxyCodeLine{00315\ }
+\DoxyCodeLine{00316\ }
+\DoxyCodeLine{00317\ \textcolor{comment}{/*\ Exported\ constants\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00318\ }
+\DoxyCodeLine{00322\ }
+\DoxyCodeLine{00326\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_ERROR\_NONE\ \ \ \ \ \ \ \ (0x00U)\ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00327\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_ERROR\_INTERNAL\ \ \ \ (0x01U)\ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00329\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_ERROR\_OVR\ \ \ \ \ \ \ \ \ (0x02U)\ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00330\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_ERROR\_DMA\ \ \ \ \ \ \ \ \ (0x04U)\ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00331\ }
+\DoxyCodeLine{00332\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_ADC\_REGISTER\_CALLBACKS\ ==\ 1)}}
+\DoxyCodeLine{00333\ \textcolor{preprocessor}{\#define\ HAL\_ADC\_ERROR\_INVALID\_CALLBACK\ \ (0x10U)\ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00334\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USE\_HAL\_ADC\_REGISTER\_CALLBACKS\ */}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00338\ }
+\DoxyCodeLine{00342\ }
+\DoxyCodeLine{00343\ \textcolor{comment}{/*\ Fixed\ timeout\ values\ for\ ADC\ calibration,\ enable\ settling\ time,\ disable\ \ */}}
+\DoxyCodeLine{00344\ \textcolor{comment}{/*\ settling\ time.\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00345\ \textcolor{comment}{/*\ Values\ defined\ to\ be\ higher\ than\ worst\ cases:\ low\ clocks\ freq,\ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00346\ \textcolor{comment}{/*\ maximum\ prescalers.\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00347\ \textcolor{comment}{/*\ Unit:\ ms\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00348\ \textcolor{preprocessor}{\#define\ ADC\_ENABLE\_TIMEOUT\ \ \ \ \ \ \ \ \ \ \ \ 10U}}
+\DoxyCodeLine{00349\ \textcolor{preprocessor}{\#define\ ADC\_DISABLE\_TIMEOUT\ \ \ \ \ \ \ \ \ \ \ 10U}}
+\DoxyCodeLine{00350\ \textcolor{preprocessor}{\#define\ ADC\_STOP\_CONVERSION\_TIMEOUT\ \ \ 10U}}
+\DoxyCodeLine{00351\ }
+\DoxyCodeLine{00352\ \textcolor{comment}{/*\ Delay\ of\ 10us\ fixed\ to\ worst\ case:\ maximum\ CPU\ frequency\ 180MHz\ to\ have\ \ */}}
+\DoxyCodeLine{00353\ \textcolor{comment}{/*\ the\ minimum\ number\ of\ CPU\ cycles\ to\ fulfill\ this\ delay\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00354\ \textcolor{preprocessor}{\#define\ ADC\_DELAY\_10US\_MIN\_CPU\_CYCLES\ \ \ \ \ \ \ \ \ 1800U}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00358\ }
+\DoxyCodeLine{00362\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV1\ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00363\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV2\ \ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_0)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00364\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV4\ \ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_1)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00365\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV6\ \ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_1\ |\ ADC\_CCR\_PRESC\_0)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00366\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV8\ \ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_2)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00367\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV10\ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_2\ |\ ADC\_CCR\_PRESC\_0)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00368\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV12\ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_2\ |\ ADC\_CCR\_PRESC\_1)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00369\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV16\ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_2\ |\ ADC\_CCR\_PRESC\_1\ |\ ADC\_CCR\_PRESC\_0)\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00370\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV32\ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_3)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00371\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV64\ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_3\ |\ ADC\_CCR\_PRESC\_0)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00372\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV128\ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_3\ |\ ADC\_CCR\_PRESC\_1)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00373\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_ASYNC\_DIV256\ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CCR\_PRESC\_3\ |\ ADC\_CCR\_PRESC\_1\ |\ ADC\_CCR\_PRESC\_0)\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00374\ }
+\DoxyCodeLine{00375\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_SYNC\_PCLK\_DIV1\ \ \ \ \ \ \ \ \ (ADC\_CFGR2\_CKMODE)\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00379\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_SYNC\_PCLK\_DIV2\ \ \ \ \ \ \ \ \ (ADC\_CFGR2\_CKMODE\_0)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00380\ \textcolor{preprocessor}{\#define\ ADC\_CLOCK\_SYNC\_PCLK\_DIV4\ \ \ \ \ \ \ \ \ (ADC\_CFGR2\_CKMODE\_1)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00381\ }
+\DoxyCodeLine{00385\ }
+\DoxyCodeLine{00389\ \textcolor{preprocessor}{\#define\ ADC\_RESOLUTION\_12B\ \ \ \ \ \ (0x00000000U)\ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00390\ \textcolor{preprocessor}{\#define\ ADC\_RESOLUTION\_10B\ \ \ \ \ \ (ADC\_CFGR1\_RES\_0)\ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00391\ \textcolor{preprocessor}{\#define\ ADC\_RESOLUTION\_8B\ \ \ \ \ \ \ (ADC\_CFGR1\_RES\_1)\ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00392\ \textcolor{preprocessor}{\#define\ ADC\_RESOLUTION\_6B\ \ \ \ \ \ \ (ADC\_CFGR1\_RES)\ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00396\ }
+\DoxyCodeLine{00400\ \textcolor{preprocessor}{\#define\ ADC\_DATAALIGN\_RIGHT\ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00401\ \textcolor{preprocessor}{\#define\ ADC\_DATAALIGN\_LEFT\ \ \ \ \ \ \ (ADC\_CFGR1\_ALIGN)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00405\ }
+\DoxyCodeLine{00409\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONVEDGE\_NONE\ \ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00410\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONVEDGE\_RISING\ \ \ \ \ \ \ \ \ (ADC\_CFGR1\_EXTEN\_0)}}
+\DoxyCodeLine{00411\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONVEDGE\_FALLING\ \ \ \ \ \ \ \ (ADC\_CFGR1\_EXTEN\_1)}}
+\DoxyCodeLine{00412\ \textcolor{preprocessor}{\#define\ ADC\_EXTERNALTRIGCONVEDGE\_RISINGFALLING\ \ (ADC\_CFGR1\_EXTEN)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00416\ }
+\DoxyCodeLine{00420\ \textcolor{preprocessor}{\#define\ ADC\_EOC\_SINGLE\_CONV\ \ \ \ \ \ \ \ \ (ADC\_ISR\_EOC)}}
+\DoxyCodeLine{00421\ \textcolor{preprocessor}{\#define\ ADC\_EOC\_SEQ\_CONV\ \ \ \ \ \ \ \ \ \ \ \ (ADC\_ISR\_EOS)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00425\ }
+\DoxyCodeLine{00429\ \textcolor{preprocessor}{\#define\ ADC\_OVR\_DATA\_PRESERVED\ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00430\ \textcolor{preprocessor}{\#define\ ADC\_OVR\_DATA\_OVERWRITTEN\ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CFGR1\_OVRMOD)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00434\ }
+\DoxyCodeLine{00435\ }
+\DoxyCodeLine{00439\ \textcolor{preprocessor}{\#define\ ADC\_RANK\_CHANNEL\_NUMBER\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00001000U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00440\ \textcolor{preprocessor}{\#define\ ADC\_RANK\_NONE\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00001001U)\ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00444\ }
+\DoxyCodeLine{00445\ }
+\DoxyCodeLine{00449\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_0\ \ \ \ \ \ \ \ \ \ \ (ADC\_CHSELR\_CHSEL0)}}
+\DoxyCodeLine{00450\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_1\ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL1)\ |\ ADC\_CFGR1\_AWDCH\_0)}}
+\DoxyCodeLine{00451\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_2\ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL2)\ |\ ADC\_CFGR1\_AWDCH\_1)}}
+\DoxyCodeLine{00452\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_3\ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL3)|\ ADC\_CFGR1\_AWDCH\_1\ |\ ADC\_CFGR1\_AWDCH\_0)}}
+\DoxyCodeLine{00453\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_4\ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL4)|\ ADC\_CFGR1\_AWDCH\_2)}}
+\DoxyCodeLine{00454\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_5\ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL5)|\ ADC\_CFGR1\_AWDCH\_2|\ ADC\_CFGR1\_AWDCH\_0)}}
+\DoxyCodeLine{00455\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_6\ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL6)|\ ADC\_CFGR1\_AWDCH\_2|\ ADC\_CFGR1\_AWDCH\_1)}}
+\DoxyCodeLine{00456\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_7\ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL7)|\ ADC\_CFGR1\_AWDCH\_2|\ ADC\_CFGR1\_AWDCH\_1\ |\ ADC\_CFGR1\_AWDCH\_0)}}
+\DoxyCodeLine{00457\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_8\ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL8)|\ ADC\_CFGR1\_AWDCH\_3)}}
+\DoxyCodeLine{00458\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_9\ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL9)|\ ADC\_CFGR1\_AWDCH\_3|\ ADC\_CFGR1\_AWDCH\_0)}}
+\DoxyCodeLine{00459\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_10\ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL10)|\ ADC\_CFGR1\_AWDCH\_3|\ ADC\_CFGR1\_AWDCH\_1)}}
+\DoxyCodeLine{00460\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_11\ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL11)|\ ADC\_CFGR1\_AWDCH\_3|\ ADC\_CFGR1\_AWDCH\_1|\ ADC\_CFGR1\_AWDCH\_0)}}
+\DoxyCodeLine{00461\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_12\ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL12)|\ ADC\_CFGR1\_AWDCH\_3|\ ADC\_CFGR1\_AWDCH\_2)}}
+\DoxyCodeLine{00462\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_13\ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL13)|\ ADC\_CFGR1\_AWDCH\_3|\ ADC\_CFGR1\_AWDCH\_2|\ ADC\_CFGR1\_AWDCH\_0)}}
+\DoxyCodeLine{00463\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_14\ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL14)|\ ADC\_CFGR1\_AWDCH\_3|\ ADC\_CFGR1\_AWDCH\_2|\ ADC\_CFGR1\_AWDCH\_1)}}
+\DoxyCodeLine{00464\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_15\ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL15)|\ ADC\_CFGR1\_AWDCH\_3|\ ADC\_CFGR1\_AWDCH\_2|\ ADC\_CFGR1\_AWDCH\_1|\ ADC\_CFGR1\_AWDCH\_0)}}
+\DoxyCodeLine{00465\ \textcolor{preprocessor}{\#if\ defined\ (STM32L053xx)\ ||\ defined\ (STM32L063xx)\ ||\ defined\ (STM32L073xx)\ ||\ defined\ (STM32L083xx)}}
+\DoxyCodeLine{00466\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_16\ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL16)|\ ADC\_CFGR1\_AWDCH\_4)}}
+\DoxyCodeLine{00467\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00468\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_17\ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL17)|\ ADC\_CFGR1\_AWDCH\_4|\ ADC\_CFGR1\_AWDCH\_0)}}
+\DoxyCodeLine{00469\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_18\ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CHSELR\_CHSEL18)|\ ADC\_CFGR1\_AWDCH\_4|\ ADC\_CFGR1\_AWDCH\_1)}}
+\DoxyCodeLine{00470\ }
+\DoxyCodeLine{00471\ \textcolor{comment}{/*\ Internal\ channels\ */}}
+\DoxyCodeLine{00472\ \textcolor{preprocessor}{\#if\ defined\ (STM32L053xx)\ ||\ defined\ (STM32L063xx)\ ||\ defined\ (STM32L073xx)\ ||\ defined\ (STM32L083xx)}}
+\DoxyCodeLine{00473\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_VLCD\ \ \ \ \ \ \ \ \ ADC\_CHANNEL\_16}}
+\DoxyCodeLine{00474\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00475\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_VREFINT\ \ \ \ \ \ ADC\_CHANNEL\_17}}
+\DoxyCodeLine{00476\ \textcolor{preprocessor}{\#if\ defined(ADC\_CCR\_TSEN)}}
+\DoxyCodeLine{00477\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_TEMPSENSOR\ \ \ ADC\_CHANNEL\_18}}
+\DoxyCodeLine{00478\ \textcolor{preprocessor}{\#endif}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00482\ }
+\DoxyCodeLine{00486\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_MASK\ \ \ \ \ \ \ \ (0x0007FFFFU)}}
+\DoxyCodeLine{00487\ \textcolor{preprocessor}{\#define\ ADC\_CHANNEL\_AWD\_MASK\ \ \ \ (0x7C000000U)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00491\ }
+\DoxyCodeLine{00495\ \textcolor{preprocessor}{\#define\ ADC\_SAMPLETIME\_1CYCLE\_5\ \ \ \ \ \ \ (0x00000000U)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00496\ \textcolor{preprocessor}{\#define\ ADC\_SAMPLETIME\_3CYCLES\_5\ \ \ \ \ \ (ADC\_SMPR\_SMPR\_0)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00497\ \textcolor{preprocessor}{\#define\ ADC\_SAMPLETIME\_7CYCLES\_5\ \ \ \ \ \ (ADC\_SMPR\_SMPR\_1)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00498\ \textcolor{preprocessor}{\#define\ ADC\_SAMPLETIME\_12CYCLES\_5\ \ \ \ \ ((uint32\_t)(ADC\_SMPR\_SMPR\_1\ |\ ADC\_SMPR\_SMPR\_0))\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00499\ \textcolor{preprocessor}{\#define\ ADC\_SAMPLETIME\_19CYCLES\_5\ \ \ \ \ (ADC\_SMPR\_SMPR\_2)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00500\ \textcolor{preprocessor}{\#define\ ADC\_SAMPLETIME\_39CYCLES\_5\ \ \ \ \ ((uint32\_t)(ADC\_SMPR\_SMPR\_2\ |\ ADC\_SMPR\_SMPR\_0))\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00501\ \textcolor{preprocessor}{\#define\ ADC\_SAMPLETIME\_79CYCLES\_5\ \ \ \ \ ((uint32\_t)(ADC\_SMPR\_SMPR\_2\ |\ ADC\_SMPR\_SMPR\_1))\ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00502\ \textcolor{preprocessor}{\#define\ ADC\_SAMPLETIME\_160CYCLES\_5\ \ \ \ (ADC\_SMPR\_SMPR)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00506\ }
+\DoxyCodeLine{00510\ \textcolor{comment}{/*\ Note:\ Scan\ mode\ values\ must\ be\ compatible\ with\ other\ STM32\ devices\ having\ \ */}}
+\DoxyCodeLine{00511\ \textcolor{comment}{/*\ \ \ \ \ \ \ a\ configurable\ sequencer.\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00512\ \textcolor{comment}{/*\ \ \ \ \ \ \ Scan\ direction\ setting\ values\ are\ defined\ by\ taking\ in\ account\ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00513\ \textcolor{comment}{/*\ \ \ \ \ \ \ already\ defined\ values\ for\ other\ STM32\ devices:\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00514\ \textcolor{comment}{/*\ \ \ \ \ \ \ \ \ ADC\_SCAN\_DISABLE\ \ \ \ \ \ \ \ \ (0x00000000U)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00515\ \textcolor{comment}{/*\ \ \ \ \ \ \ \ \ ADC\_SCAN\_ENABLE\ \ \ \ \ \ \ \ \ \ (0x00000001U)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00516\ \textcolor{comment}{/*\ \ \ \ \ \ \ Scan\ direction\ forward\ is\ considered\ as\ default\ setting\ equivalent\ \ \ */}}
+\DoxyCodeLine{00517\ \textcolor{comment}{/*\ \ \ \ \ \ \ to\ scan\ enable.\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00518\ \textcolor{comment}{/*\ \ \ \ \ \ \ Scan\ direction\ backward\ is\ considered\ as\ additional\ setting.\ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00519\ \textcolor{comment}{/*\ \ \ \ \ \ \ In\ case\ of\ migration\ from\ another\ STM32\ device,\ the\ user\ will\ be\ \ \ \ \ */}}
+\DoxyCodeLine{00520\ \textcolor{comment}{/*\ \ \ \ \ \ \ warned\ of\ change\ of\ setting\ choices\ with\ assert\ check.\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00521\ \textcolor{preprocessor}{\#define\ ADC\_SCAN\_DIRECTION\_FORWARD\ \ \ \ \ \ \ \ (0x00000001U)\ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00522\ \textcolor{preprocessor}{\#define\ ADC\_SCAN\_DIRECTION\_BACKWARD\ \ \ \ \ \ \ (0x00000002U)\ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00523\ }
+\DoxyCodeLine{00524\ \textcolor{preprocessor}{\#define\ ADC\_SCAN\_ENABLE\ \ \ \ \ \ \ \ \ ADC\_SCAN\_DIRECTION\_FORWARD\ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{comment}{/*\ For\ compatibility\ with\ other\ STM32\ devices\ */}\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00528\ }
+\DoxyCodeLine{00532\ }
+\DoxyCodeLine{00533\ \textcolor{preprocessor}{\#define\ ADC\_OVERSAMPLING\_RATIO\_2\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00534\ \textcolor{preprocessor}{\#define\ ADC\_OVERSAMPLING\_RATIO\_4\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000004U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00535\ \textcolor{preprocessor}{\#define\ ADC\_OVERSAMPLING\_RATIO\_8\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000008U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00536\ \textcolor{preprocessor}{\#define\ ADC\_OVERSAMPLING\_RATIO\_16\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x0000000CU)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00537\ \textcolor{preprocessor}{\#define\ ADC\_OVERSAMPLING\_RATIO\_32\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000010U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00538\ \textcolor{preprocessor}{\#define\ ADC\_OVERSAMPLING\_RATIO\_64\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000014U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00539\ \textcolor{preprocessor}{\#define\ ADC\_OVERSAMPLING\_RATIO\_128\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000018U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00540\ \textcolor{preprocessor}{\#define\ ADC\_OVERSAMPLING\_RATIO\_256\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x0000001CU)\ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00544\ }
+\DoxyCodeLine{00548\ \textcolor{preprocessor}{\#define\ ADC\_RIGHTBITSHIFT\_NONE\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00549\ \textcolor{preprocessor}{\#define\ ADC\_RIGHTBITSHIFT\_1\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000020U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00550\ \textcolor{preprocessor}{\#define\ ADC\_RIGHTBITSHIFT\_2\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000040U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00551\ \textcolor{preprocessor}{\#define\ ADC\_RIGHTBITSHIFT\_3\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000060U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00552\ \textcolor{preprocessor}{\#define\ ADC\_RIGHTBITSHIFT\_4\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000080U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00553\ \textcolor{preprocessor}{\#define\ ADC\_RIGHTBITSHIFT\_5\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x000000A0U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00554\ \textcolor{preprocessor}{\#define\ ADC\_RIGHTBITSHIFT\_6\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x000000C0U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00555\ \textcolor{preprocessor}{\#define\ ADC\_RIGHTBITSHIFT\_7\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x000000E0U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00556\ \textcolor{preprocessor}{\#define\ ADC\_RIGHTBITSHIFT\_8\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000100U)\ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00560\ }
+\DoxyCodeLine{00564\ \textcolor{preprocessor}{\#define\ ADC\_TRIGGEREDMODE\_SINGLE\_TRIGGER\ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)\ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00565\ \textcolor{preprocessor}{\#define\ ADC\_TRIGGEREDMODE\_MULTI\_TRIGGER\ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000200U)\ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00569\ }
+\DoxyCodeLine{00573\ \textcolor{preprocessor}{\#define\ ADC\_ANALOGWATCHDOG\_NONE\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (0x00000000U)}}
+\DoxyCodeLine{00574\ \textcolor{preprocessor}{\#define\ ADC\_ANALOGWATCHDOG\_SINGLE\_REG\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_CFGR1\_AWDSGL\ |\ ADC\_CFGR1\_AWDEN))}}
+\DoxyCodeLine{00575\ \textcolor{preprocessor}{\#define\ ADC\_ANALOGWATCHDOG\_ALL\_REG\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\ ADC\_CFGR1\_AWDEN)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00579\ }
+\DoxyCodeLine{00583\ \textcolor{preprocessor}{\#define\ ADC\_REGULAR\_GROUP\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((uint32\_t)(ADC\_FLAG\_EOC\ |\ ADC\_FLAG\_EOS))}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00587\ }
+\DoxyCodeLine{00591\ \textcolor{preprocessor}{\#define\ ADC\_AWD\_EVENT\ \ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_FLAG\_AWD)}}
+\DoxyCodeLine{00592\ \textcolor{preprocessor}{\#define\ ADC\_OVR\_EVENT\ \ \ \ \ \ \ \ \ \ \ \ \ \ (ADC\_FLAG\_OVR)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00596\ }
+\DoxyCodeLine{00600\ \textcolor{preprocessor}{\#define\ ADC\_IT\_RDY\ \ \ \ \ \ \ \ \ \ \ ADC\_IER\_ADRDYIE\ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00601\ \textcolor{preprocessor}{\#define\ ADC\_IT\_EOSMP\ \ \ \ \ \ \ \ \ ADC\_IER\_EOSMPIE\ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00602\ \textcolor{preprocessor}{\#define\ ADC\_IT\_EOC\ \ \ \ \ \ \ \ \ \ \ ADC\_IER\_EOCIE\ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00603\ \textcolor{preprocessor}{\#define\ ADC\_IT\_EOS\ \ \ \ \ \ \ \ \ \ \ ADC\_IER\_EOSEQIE\ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00604\ \textcolor{preprocessor}{\#define\ ADC\_IT\_OVR\ \ \ \ \ \ \ \ \ \ \ ADC\_IER\_OVRIE\ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00605\ \textcolor{preprocessor}{\#define\ ADC\_IT\_AWD\ \ \ \ \ \ \ \ \ \ \ ADC\_IER\_AWDIE\ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00606\ \textcolor{preprocessor}{\#define\ ADC\_IT\_EOCAL\ \ \ \ \ \ \ \ \ ADC\_IER\_EOCALIE\ \ \ \ \ }\textcolor{preprocessor}{}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00610\ }
+\DoxyCodeLine{00614\ \textcolor{preprocessor}{\#define\ ADC\_FLAG\_RDY\ \ \ \ \ \ \ \ \ \ \ ADC\_ISR\_ADRDY\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00615\ \textcolor{preprocessor}{\#define\ ADC\_FLAG\_EOSMP\ \ \ \ \ \ \ \ \ ADC\_ISR\_EOSMP\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00616\ \textcolor{preprocessor}{\#define\ ADC\_FLAG\_EOC\ \ \ \ \ \ \ \ \ \ \ ADC\_ISR\_EOC\ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00617\ \textcolor{preprocessor}{\#define\ ADC\_FLAG\_EOS\ \ \ \ \ \ \ \ \ \ \ ADC\_ISR\_EOSEQ\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00618\ \textcolor{preprocessor}{\#define\ ADC\_FLAG\_OVR\ \ \ \ \ \ \ \ \ \ \ ADC\_ISR\_OVR\ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00619\ \textcolor{preprocessor}{\#define\ ADC\_FLAG\_AWD\ \ \ \ \ \ \ \ \ \ \ ADC\_ISR\_AWD\ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00620\ \textcolor{preprocessor}{\#define\ ADC\_FLAG\_EOCAL\ \ \ \ \ \ \ \ \ ADC\_ISR\_EOCAL\ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00621\ }
+\DoxyCodeLine{00622\ }
+\DoxyCodeLine{00623\ \textcolor{preprocessor}{\#define\ ADC\_FLAG\_ALL\ \ \ \ (ADC\_FLAG\_RDY\ |\ ADC\_FLAG\_EOSMP\ |\ ADC\_FLAG\_EOC\ |\ ADC\_FLAG\_EOS\ |\ \ \(\backslash\)}}
+\DoxyCodeLine{00624\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ADC\_FLAG\_OVR\ |\ ADC\_FLAG\_AWD\ \ \ |\ ADC\_FLAG\_EOCAL)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00628\ }
+\DoxyCodeLine{00632\ }
+\DoxyCodeLine{00633\ }
+\DoxyCodeLine{00634\ \textcolor{comment}{/*\ Exported\ macro\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{00635\ }
+\DoxyCodeLine{00643\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_ADC\_REGISTER\_CALLBACKS\ ==\ 1)}}
+\DoxyCodeLine{00644\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_RESET\_HANDLE\_STATE(\_\_HANDLE\_\_)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00645\ \textcolor{preprocessor}{\ \ do\{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00646\ \textcolor{preprocessor}{\ \ \ \ \ (\_\_HANDLE\_\_)-\/>State\ =\ HAL\_ADC\_STATE\_RESET;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00647\ \textcolor{preprocessor}{\ \ \ \ \ (\_\_HANDLE\_\_)-\/>MspInitCallback\ =\ NULL;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00648\ \textcolor{preprocessor}{\ \ \ \ \ (\_\_HANDLE\_\_)-\/>MspDeInitCallback\ =\ NULL;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00649\ \textcolor{preprocessor}{\ \ \ \ \}\ while(0)}}
+\DoxyCodeLine{00650\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00651\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_RESET\_HANDLE\_STATE(\_\_HANDLE\_\_)\ ((\_\_HANDLE\_\_)-\/>State\ =\ HAL\_ADC\_STATE\_RESET)}}
+\DoxyCodeLine{00652\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00653\ }
+\DoxyCodeLine{00659\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_ENABLE(\_\_HANDLE\_\_)\ ((\_\_HANDLE\_\_)-\/>Instance-\/>CR\ |=\ ADC\_CR\_ADEN)}}
+\DoxyCodeLine{00660\ }
+\DoxyCodeLine{00666\ \textcolor{preprocessor}{\#define\ ADC\_ENABLING\_CONDITIONS(\_\_HANDLE\_\_)\ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00667\ \textcolor{preprocessor}{\ \ \ \ \ \ \ ((\ (\ ((\_\_HANDLE\_\_)-\/>Instance-\/>CR)\ \&\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00668\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CR\_ADCAL\ |\ ADC\_CR\_ADSTP\ |\ ADC\_CR\_ADSTART\ |\ \(\backslash\)}}
+\DoxyCodeLine{00669\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ ADC\_CR\_ADDIS\ |\ ADC\_CR\_ADEN\ )\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00670\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ )\ ==\ RESET\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00671\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ )\ ?\ SET\ :\ RESET)}}
+\DoxyCodeLine{00672\ }
+\DoxyCodeLine{00678\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_DISABLE(\_\_HANDLE\_\_)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00679\ \textcolor{preprocessor}{\ \ do\{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00680\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>Instance-\/>CR\ |=\ ADC\_CR\_ADDIS;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00681\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \_\_HAL\_ADC\_CLEAR\_FLAG((\_\_HANDLE\_\_),\ (ADC\_FLAG\_EOSMP\ |\ ADC\_FLAG\_RDY));\ \(\backslash\)}}
+\DoxyCodeLine{00682\ \textcolor{preprocessor}{\ \ \}\ while(0)}}
+\DoxyCodeLine{00683\ }
+\DoxyCodeLine{00689\ \textcolor{preprocessor}{\#define\ ADC\_DISABLING\_CONDITIONS(\_\_HANDLE\_\_)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00690\ \textcolor{preprocessor}{\ \ \ \ \ \ \ ((\ (\ ((\_\_HANDLE\_\_)-\/>Instance-\/>CR)\ \&\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00691\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ (ADC\_CR\_ADSTART\ |\ ADC\_CR\_ADEN))\ ==\ ADC\_CR\_ADEN\ \ \ \(\backslash\)}}
+\DoxyCodeLine{00692\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ )\ ?\ SET\ :\ RESET)}}
+\DoxyCodeLine{00693\ }
+\DoxyCodeLine{00699\ \textcolor{preprocessor}{\#define\ ADC\_IS\_ENABLE(\_\_HANDLE\_\_)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00700\ \textcolor{preprocessor}{\ \ \ \ \ \ \ ((\ ((((\_\_HANDLE\_\_)-\/>Instance-\/>CR)\ \&\ (ADC\_CR\_ADEN\ |\ ADC\_CR\_ADDIS))\ ==\ ADC\_CR\_ADEN)\ \&\&\ \(\backslash\)}}
+\DoxyCodeLine{00701\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ ((((\_\_HANDLE\_\_)-\/>Instance-\/>ISR)\ \&\ ADC\_FLAG\_RDY)\ ==\ ADC\_FLAG\_RDY)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00702\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ )\ ?\ SET\ :\ RESET)}}
+\DoxyCodeLine{00703\ }
+\DoxyCodeLine{00709\ \textcolor{preprocessor}{\#define\ ADC\_GET\_RESOLUTION(\_\_HANDLE\_\_)\ (((\_\_HANDLE\_\_)-\/>Instance-\/>CFGR1)\ \&\ ADC\_CFGR1\_RES)}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00716\ \textcolor{preprocessor}{\#define\ ADC\_IS\_SOFTWARE\_START\_REGULAR(\_\_HANDLE\_\_)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00717\ \textcolor{preprocessor}{\ \ (((\_\_HANDLE\_\_)-\/>Instance-\/>CFGR1\ \&\ ADC\_CFGR1\_EXTEN)\ ==\ RESET)}}
+\DoxyCodeLine{00718\ }
+\DoxyCodeLine{00719\ }
+\DoxyCodeLine{00720\ }
+\DoxyCodeLine{00726\ \textcolor{preprocessor}{\#define\ ADC\_IS\_CONVERSION\_ONGOING\_REGULAR(\_\_HANDLE\_\_)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00727\ \textcolor{preprocessor}{\ \ ((\ (((\_\_HANDLE\_\_)-\/>Instance-\/>CR)\ \&\ ADC\_CR\_ADSTART)\ ==\ RESET\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00728\ \textcolor{preprocessor}{\ \ )\ ?\ RESET\ :\ SET)}}
+\DoxyCodeLine{00729\ }
+\DoxyCodeLine{00735\ \textcolor{preprocessor}{\#define\ ADC\_CONTINUOUS(\_CONTINUOUS\_MODE\_)\ ((\_CONTINUOUS\_MODE\_)\ <<\ 13U)}}
+\DoxyCodeLine{00736\ }
+\DoxyCodeLine{00742\ \textcolor{preprocessor}{\#define\ ADC\_SCANDIR(\_SCAN\_MODE\_)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00743\ \textcolor{preprocessor}{\ \ (\ (\ (\_SCAN\_MODE\_)\ ==\ (ADC\_SCAN\_DIRECTION\_BACKWARD)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00744\ \textcolor{preprocessor}{\ \ \ \ )?\ (ADC\_CFGR1\_SCANDIR)\ :\ (0x00000000U)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00745\ \textcolor{preprocessor}{\ \ )}}
+\DoxyCodeLine{00746\ }
+\DoxyCodeLine{00752\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_CFGR1\_DISCONTINUOUS\_NUM(\_NBR\_DISCONTINUOUS\_CONV\_)\ (((\_NBR\_DISCONTINUOUS\_CONV\_)\ -\/\ 1U)\ <<\ 17U)}}
+\DoxyCodeLine{00753\ }
+\DoxyCodeLine{00759\ \textcolor{preprocessor}{\#define\ ADC\_DMACONTREQ(\_DMAContReq\_MODE\_)\ ((\_DMAContReq\_MODE\_)\ <<\ 1U)}}
+\DoxyCodeLine{00760\ }
+\DoxyCodeLine{00766\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_CFGR1\_AutoDelay(\_AutoDelay\_)\ ((\_AutoDelay\_)\ <<\ 14U)}}
+\DoxyCodeLine{00767\ }
+\DoxyCodeLine{00773\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_CFGR1\_AUTOFF(\_AUTOFF\_)\ ((\_AUTOFF\_)\ <<\ 15U)}}
+\DoxyCodeLine{00774\ }
+\DoxyCodeLine{00780\ \textcolor{preprocessor}{\#define\ ADC\_TRX\_HIGHTHRESHOLD(\_Threshold\_)\ ((\_Threshold\_)\ <<\ 16U)}}
+\DoxyCodeLine{00781\ }
+\DoxyCodeLine{00787\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_CCR\_LOWFREQUENCY(\_LOW\_FREQUENCY\_MODE\_)\ ((\_LOW\_FREQUENCY\_MODE\_)\ <<\ 25U)}}
+\DoxyCodeLine{00788\ }
+\DoxyCodeLine{00801\ \textcolor{preprocessor}{\#define\ ADC\_OFFSET\_SHIFT\_RESOLUTION(\_\_HANDLE\_\_,\ \_Offset\_)\ \(\backslash\)}}
+\DoxyCodeLine{00802\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ ((\_Offset\_)\ <<\ ((((\_\_HANDLE\_\_)-\/>Instance-\/>CFGR\ \&\ ADC\_CFGR1\_RES)\ >>\ 3U)*2U))}}
+\DoxyCodeLine{00803\ }
+\DoxyCodeLine{00816\ \textcolor{preprocessor}{\#define\ ADC\_AWD1THRESHOLD\_SHIFT\_RESOLUTION(\_\_HANDLE\_\_,\ \_Threshold\_)\ \(\backslash\)}}
+\DoxyCodeLine{00817\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ ((\_Threshold\_)\ <<\ ((((\_\_HANDLE\_\_)-\/>Instance-\/>CFGR1\ \&\ ADC\_CFGR1\_RES)\ >>\ 3U)*2U))}}
+\DoxyCodeLine{00818\ }
+\DoxyCodeLine{00825\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_Value\_Shift\_left(\_Value\_,\ \_Shift\_)\ ((\_Value\_)\ <<\ (\_Shift\_))}}
+\DoxyCodeLine{00826\ }
+\DoxyCodeLine{00827\ }
+\DoxyCodeLine{00834\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_ENABLE\_IT(\_\_HANDLE\_\_,\ \_\_INTERRUPT\_\_)\ \ \(\backslash\)}}
+\DoxyCodeLine{00835\ \textcolor{preprocessor}{\ \ (((\_\_HANDLE\_\_)-\/>Instance-\/>IER)\ |=\ (\_\_INTERRUPT\_\_))}}
+\DoxyCodeLine{00836\ }
+\DoxyCodeLine{00843\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_DISABLE\_IT(\_\_HANDLE\_\_,\ \_\_INTERRUPT\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{00844\ \textcolor{preprocessor}{\ \ (((\_\_HANDLE\_\_)-\/>Instance-\/>IER)\ \&=\ \string~(\_\_INTERRUPT\_\_))}}
+\DoxyCodeLine{00845\ }
+\DoxyCodeLine{00853\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_GET\_IT\_SOURCE(\_\_HANDLE\_\_,\ \_\_INTERRUPT\_\_)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00854\ \textcolor{preprocessor}{\ \ (((\_\_HANDLE\_\_)-\/>Instance-\/>IER\ \&\ (\_\_INTERRUPT\_\_))\ ==\ (\_\_INTERRUPT\_\_))}}
+\DoxyCodeLine{00855\ }
+\DoxyCodeLine{00862\ \textcolor{comment}{/*\ Note:\ bit\ cleared\ bit\ by\ writing\ 1\ */}}
+\DoxyCodeLine{00863\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_CLEAR\_FLAG(\_\_HANDLE\_\_,\ \_\_FLAG\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{00864\ \textcolor{preprocessor}{\ \ (((\_\_HANDLE\_\_)-\/>Instance-\/>ISR)\ =\ (\_\_FLAG\_\_))}}
+\DoxyCodeLine{00865\ }
+\DoxyCodeLine{00872\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_GET\_FLAG(\_\_HANDLE\_\_,\ \_\_FLAG\_\_)\ \(\backslash\)}}
+\DoxyCodeLine{00873\ \textcolor{preprocessor}{\ \ ((((\_\_HANDLE\_\_)-\/>Instance-\/>ISR)\ \&\ (\_\_FLAG\_\_))\ ==\ (\_\_FLAG\_\_))}}
+\DoxyCodeLine{00874\ }
+\DoxyCodeLine{00875\ }
+\DoxyCodeLine{00883\ \textcolor{preprocessor}{\#define\ ADC\_STATE\_CLR\_SET\ MODIFY\_REG}}
+\DoxyCodeLine{00884\ }
+\DoxyCodeLine{00890\ \textcolor{preprocessor}{\#define\ ADC\_CLEAR\_ERRORCODE(\_\_HANDLE\_\_)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00891\ \textcolor{preprocessor}{\ \ ((\_\_HANDLE\_\_)-\/>ErrorCode\ =\ HAL\_ADC\_ERROR\_NONE)}}
+\DoxyCodeLine{00892\ }
+\DoxyCodeLine{00893\ }
+\DoxyCodeLine{00899\ }
+\DoxyCodeLine{00900\ \textcolor{preprocessor}{\#define\ \_\_HAL\_ADC\_CLOCK\_PRESCALER(\_\_HANDLE\_\_)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00901\ \textcolor{preprocessor}{\ \ do\{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00902\ \textcolor{preprocessor}{\ \ \ \ \ \ if\ ((((\_\_HANDLE\_\_)-\/>Init.ClockPrescaler)\ ==\ ADC\_CLOCK\_SYNC\_PCLK\_DIV1)\ ||\ \ \(\backslash\)}}
+\DoxyCodeLine{00903\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ (((\_\_HANDLE\_\_)-\/>Init.ClockPrescaler)\ ==\ ADC\_CLOCK\_SYNC\_PCLK\_DIV2)\ ||\ \ \(\backslash\)}}
+\DoxyCodeLine{00904\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ (((\_\_HANDLE\_\_)-\/>Init.ClockPrescaler)\ ==\ ADC\_CLOCK\_SYNC\_PCLK\_DIV4))\ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00905\ \textcolor{preprocessor}{\ \ \ \ \ \ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00906\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>Instance-\/>CFGR2\ \&=\ \string~(ADC\_CFGR2\_CKMODE);\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00907\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>Instance-\/>CFGR2\ |=\ \ (\_\_HANDLE\_\_)-\/>Init.ClockPrescaler;\ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00908\ \textcolor{preprocessor}{\ \ \ \ \ \ \}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00909\ \textcolor{preprocessor}{\ \ \ \ \ \ else\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00910\ \textcolor{preprocessor}{\ \ \ \ \ \ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00911\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ }\textcolor{comment}{/*\ CKMOD\ bits\ must\ be\ reset\ */}\textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00912\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ (\_\_HANDLE\_\_)-\/>Instance-\/>CFGR2\ \&=\ \string~(ADC\_CFGR2\_CKMODE);\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00913\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ ADC-\/>CCR\ \&=\ \string~(ADC\_CCR\_PRESC);\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00914\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ ADC-\/>CCR\ |=\ \ (\_\_HANDLE\_\_)-\/>Init.ClockPrescaler;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00915\ \textcolor{preprocessor}{\ \ \ \ \ \ \}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00916\ \textcolor{preprocessor}{\ \ \}\ while(0)}}
+\DoxyCodeLine{00917\ }
+\DoxyCodeLine{00918\ }
+\DoxyCodeLine{00919\ \textcolor{preprocessor}{\#define\ IS\_ADC\_CLOCKPRESCALER(ADC\_CLOCK)\ (((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV1)\ ||\(\backslash\)}}
+\DoxyCodeLine{00920\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_SYNC\_PCLK\_DIV1)\ ||\(\backslash\)}}
+\DoxyCodeLine{00921\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_SYNC\_PCLK\_DIV2)\ ||\(\backslash\)}}
+\DoxyCodeLine{00922\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_SYNC\_PCLK\_DIV4)\ ||\(\backslash\)}}
+\DoxyCodeLine{00923\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV1\ \ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00924\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV2\ \ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00925\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV4\ \ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00926\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV6\ \ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00927\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV8\ \ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00928\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV10\ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00929\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV12\ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00930\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV16\ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00931\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV32\ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00932\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV64\ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00933\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV128\ )\ ||\(\backslash\)}}
+\DoxyCodeLine{00934\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ADC\_CLOCK)\ ==\ ADC\_CLOCK\_ASYNC\_DIV256))}}
+\DoxyCodeLine{00935\ }
+\DoxyCodeLine{00936\ \textcolor{preprocessor}{\#define\ IS\_ADC\_RESOLUTION(RESOLUTION)\ (((RESOLUTION)\ ==\ ADC\_RESOLUTION\_12B)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00937\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RESOLUTION)\ ==\ ADC\_RESOLUTION\_10B)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00938\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RESOLUTION)\ ==\ ADC\_RESOLUTION\_8B)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00939\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RESOLUTION)\ ==\ ADC\_RESOLUTION\_6B))}}
+\DoxyCodeLine{00940\ }
+\DoxyCodeLine{00941\ \textcolor{preprocessor}{\#define\ IS\_ADC\_RESOLUTION\_8\_6\_BITS(RESOLUTION)\ (((RESOLUTION)\ ==\ ADC\_RESOLUTION\_8B)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00942\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RESOLUTION)\ ==\ ADC\_RESOLUTION\_6B))}}
+\DoxyCodeLine{00943\ }
+\DoxyCodeLine{00944\ \textcolor{preprocessor}{\#define\ IS\_ADC\_DATA\_ALIGN(ALIGN)\ (((ALIGN)\ ==\ ADC\_DATAALIGN\_RIGHT)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00945\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((ALIGN)\ ==\ ADC\_DATAALIGN\_LEFT))}}
+\DoxyCodeLine{00946\ }
+\DoxyCodeLine{00947\ \textcolor{preprocessor}{\#define\ IS\_ADC\_EXTTRIG\_EDGE(EDGE)\ (((EDGE)\ ==\ ADC\_EXTERNALTRIGCONVEDGE\_NONE)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00948\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((EDGE)\ ==\ ADC\_EXTERNALTRIGCONVEDGE\_RISING)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00949\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((EDGE)\ ==\ ADC\_EXTERNALTRIGCONVEDGE\_FALLING)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00950\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((EDGE)\ ==\ ADC\_EXTERNALTRIGCONVEDGE\_RISINGFALLING))}}
+\DoxyCodeLine{00951\ }
+\DoxyCodeLine{00952\ \textcolor{preprocessor}{\#define\ IS\_ADC\_EOC\_SELECTION(EOC\_SELECTION)\ (((EOC\_SELECTION)\ ==\ ADC\_EOC\_SINGLE\_CONV)\ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00953\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((EOC\_SELECTION)\ ==\ ADC\_EOC\_SEQ\_CONV))}}
+\DoxyCodeLine{00954\ }
+\DoxyCodeLine{00955\ \textcolor{preprocessor}{\#define\ IS\_ADC\_OVERRUN(OVR)\ (((OVR)\ ==\ ADC\_OVR\_DATA\_PRESERVED)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00956\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((OVR)\ ==\ ADC\_OVR\_DATA\_OVERWRITTEN))}}
+\DoxyCodeLine{00957\ }
+\DoxyCodeLine{00958\ \textcolor{preprocessor}{\#define\ IS\_ADC\_RANK(WATCHDOG)\ (((WATCHDOG)\ ==\ ADC\_RANK\_CHANNEL\_NUMBER)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{00959\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((WATCHDOG)\ ==\ ADC\_RANK\_NONE))}}
+\DoxyCodeLine{00960\ }
+\DoxyCodeLine{00961\ \textcolor{preprocessor}{\#if\ defined\ (ADC\_CHANNEL\_VLCD)}}
+\DoxyCodeLine{00962\ \textcolor{preprocessor}{\#define\ IS\_ADC\_CHANNEL(CHANNEL)\ (((CHANNEL)\ ==\ ADC\_CHANNEL\_0)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00963\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_1)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00964\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_2)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00965\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_3)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00966\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_4)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00967\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_5)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00968\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_6)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00969\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_7)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00970\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_8)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00971\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_9)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00972\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_10)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00973\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_11)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00974\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_12)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00975\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_13)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00976\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_14)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00977\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_15)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00978\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_TEMPSENSOR)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00979\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_VREFINT)\ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00980\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_VLCD))}}
+\DoxyCodeLine{00981\ \textcolor{preprocessor}{\#elif\ defined\ (ADC\_CHANNEL\_TEMPSENSOR)}}
+\DoxyCodeLine{00982\ \textcolor{preprocessor}{\#define\ IS\_ADC\_CHANNEL(CHANNEL)\ (((CHANNEL)\ ==\ ADC\_CHANNEL\_0)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00983\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_1)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00984\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_2)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00985\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_3)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00986\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_4)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00987\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_5)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00988\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_6)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00989\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_7)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00990\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_8)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00991\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_9)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00992\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_10)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00993\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_11)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00994\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_12)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00995\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_13)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00996\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_14)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00997\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_15)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00998\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_TEMPSENSOR)\ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{00999\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_VREFINT))}}
+\DoxyCodeLine{01000\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{01001\ \textcolor{preprocessor}{\#define\ IS\_ADC\_CHANNEL(CHANNEL)\ (((CHANNEL)\ ==\ ADC\_CHANNEL\_0)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01002\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_1)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01003\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_2)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01004\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_3)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01005\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_4)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01006\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_5)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01007\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_6)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01008\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_7)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01009\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_8)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01010\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_9)\ \ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01011\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_10)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01012\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_11)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01013\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_12)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01014\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_13)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01015\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_14)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01016\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_15)\ \ \ \ \ \ \ \ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01017\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((CHANNEL)\ ==\ ADC\_CHANNEL\_VREFINT))}}
+\DoxyCodeLine{01018\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{01019\ }
+\DoxyCodeLine{01020\ \textcolor{preprocessor}{\#define\ IS\_ADC\_SAMPLE\_TIME(TIME)\ (((TIME)\ ==\ ADC\_SAMPLETIME\_1CYCLE\_5\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01021\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TIME)\ ==\ ADC\_SAMPLETIME\_3CYCLES\_5\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01022\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TIME)\ ==\ ADC\_SAMPLETIME\_7CYCLES\_5\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01023\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TIME)\ ==\ ADC\_SAMPLETIME\_12CYCLES\_5\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01024\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TIME)\ ==\ ADC\_SAMPLETIME\_19CYCLES\_5\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01025\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TIME)\ ==\ ADC\_SAMPLETIME\_39CYCLES\_5\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01026\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TIME)\ ==\ ADC\_SAMPLETIME\_79CYCLES\_5\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01027\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((TIME)\ ==\ ADC\_SAMPLETIME\_160CYCLES\_5))}}
+\DoxyCodeLine{01028\ }
+\DoxyCodeLine{01029\ \textcolor{preprocessor}{\#define\ IS\_ADC\_SCAN\_MODE(SCAN\_MODE)\ (((SCAN\_MODE)\ ==\ ADC\_SCAN\_DIRECTION\_FORWARD)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01030\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((SCAN\_MODE)\ ==\ ADC\_SCAN\_DIRECTION\_BACKWARD))}}
+\DoxyCodeLine{01031\ }
+\DoxyCodeLine{01032\ \textcolor{preprocessor}{\#define\ IS\_ADC\_OVERSAMPLING\_RATIO(RATIO)\ \ \ \ \ \ \ \ \ \ (((RATIO)\ ==\ ADC\_OVERSAMPLING\_RATIO\_2\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01033\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RATIO)\ ==\ ADC\_OVERSAMPLING\_RATIO\_4\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01034\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RATIO)\ ==\ ADC\_OVERSAMPLING\_RATIO\_8\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01035\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RATIO)\ ==\ ADC\_OVERSAMPLING\_RATIO\_16\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01036\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RATIO)\ ==\ ADC\_OVERSAMPLING\_RATIO\_32\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01037\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RATIO)\ ==\ ADC\_OVERSAMPLING\_RATIO\_64\ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01038\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RATIO)\ ==\ ADC\_OVERSAMPLING\_RATIO\_128\ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01039\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((RATIO)\ ==\ ADC\_OVERSAMPLING\_RATIO\_256\ ))}}
+\DoxyCodeLine{01040\ }
+\DoxyCodeLine{01041\ \textcolor{preprocessor}{\#define\ IS\_ADC\_RIGHT\_BIT\_SHIFT(SHIFT)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (((SHIFT)\ ==\ ADC\_RIGHTBITSHIFT\_NONE)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01042\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((SHIFT)\ ==\ ADC\_RIGHTBITSHIFT\_1\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01043\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((SHIFT)\ ==\ ADC\_RIGHTBITSHIFT\_2\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01044\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((SHIFT)\ ==\ ADC\_RIGHTBITSHIFT\_3\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01045\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((SHIFT)\ ==\ ADC\_RIGHTBITSHIFT\_4\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01046\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((SHIFT)\ ==\ ADC\_RIGHTBITSHIFT\_5\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01047\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((SHIFT)\ ==\ ADC\_RIGHTBITSHIFT\_6\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01048\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((SHIFT)\ ==\ ADC\_RIGHTBITSHIFT\_7\ \ \ )\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01049\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((SHIFT)\ ==\ ADC\_RIGHTBITSHIFT\_8\ \ \ ))}}
+\DoxyCodeLine{01050\ }
+\DoxyCodeLine{01051\ \textcolor{preprocessor}{\#define\ IS\_ADC\_TRIGGERED\_OVERSAMPLING\_MODE(MODE)\ \ \ \ \ (((MODE)\ ==\ ADC\_TRIGGEREDMODE\_SINGLE\_TRIGGER)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01052\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((MODE)\ ==\ ADC\_TRIGGEREDMODE\_MULTI\_TRIGGER)\ )}}
+\DoxyCodeLine{01053\ }
+\DoxyCodeLine{01054\ \textcolor{preprocessor}{\#define\ IS\_ADC\_ANALOG\_WATCHDOG\_MODE(WATCHDOG)\ \ \ \ \ (((WATCHDOG)\ ==\ ADC\_ANALOGWATCHDOG\_NONE\ \ \ \ \ \ )\ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01055\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((WATCHDOG)\ ==\ ADC\_ANALOGWATCHDOG\_SINGLE\_REG)\ \ \ ||\ \(\backslash\)}}
+\DoxyCodeLine{01056\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((WATCHDOG)\ ==\ ADC\_ANALOGWATCHDOG\_ALL\_REG\ \ \ ))}}
+\DoxyCodeLine{01057\ }
+\DoxyCodeLine{01058\ \textcolor{preprocessor}{\#define\ IS\_ADC\_CONVERSION\_GROUP(CONVERSION)\ \ \ ((CONVERSION)\ ==\ ADC\_REGULAR\_GROUP)}}
+\DoxyCodeLine{01059\ }
+\DoxyCodeLine{01060\ \textcolor{preprocessor}{\#define\ IS\_ADC\_EVENT\_TYPE(EVENT)\ (((EVENT)\ ==\ ADC\_AWD\_EVENT)\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01061\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ((EVENT)\ ==\ ADC\_OVR\_EVENT))}}
+\DoxyCodeLine{01062\ }
+\DoxyCodeLine{01063\ }
+\DoxyCodeLine{01068\ \textcolor{preprocessor}{\#define\ IS\_ADC\_RANGE(RESOLUTION,\ ADC\_VALUE)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{01069\ \textcolor{preprocessor}{\ \ \ ((((RESOLUTION)\ ==\ ADC\_RESOLUTION\_12B)\ \&\&\ ((ADC\_VALUE)\ <=\ (0x0FFFU)))\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01070\ \textcolor{preprocessor}{\ \ \ \ (((RESOLUTION)\ ==\ ADC\_RESOLUTION\_10B)\ \&\&\ ((ADC\_VALUE)\ <=\ (0x03FFU)))\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01071\ \textcolor{preprocessor}{\ \ \ \ (((RESOLUTION)\ ==\ ADC\_RESOLUTION\_8B)\ \ \&\&\ ((ADC\_VALUE)\ <=\ (0x00FFU)))\ ||\ \(\backslash\)}}
+\DoxyCodeLine{01072\ \textcolor{preprocessor}{\ \ \ \ (((RESOLUTION)\ ==\ ADC\_RESOLUTION\_6B)\ \ \&\&\ ((ADC\_VALUE)\ <=\ (0x003FU))))}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01076\ }
+\DoxyCodeLine{01080\ \textcolor{preprocessor}{\#define\ IS\_ADC\_REGULAR\_NB\_CONV(LENGTH)\ (((LENGTH)\ >=\ (1U))\ \&\&\ ((LENGTH)\ <=\ (16U)))}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01084\ }
+\DoxyCodeLine{01088\ }
+\DoxyCodeLine{01089\ \textcolor{comment}{/*\ Include\ ADC\ HAL\ Extended\ module\ */}}
+\DoxyCodeLine{01090\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{stm32l0xx__hal__adc__ex_8h}{stm32l0xx\_hal\_adc\_ex.h}}"{}}}
+\DoxyCodeLine{01091\ }
+\DoxyCodeLine{01092\ \textcolor{comment}{/*\ Exported\ functions\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/*/}}
+\DoxyCodeLine{01096\ }
+\DoxyCodeLine{01101\ \textcolor{comment}{/*\ Initialization\ and\ de-\/initialization\ functions\ \ ****************************/}}
+\DoxyCodeLine{01102\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group1_ga33ddb73d4880bd425aaa43c5c52bb13a}{HAL\_ADC\_Init}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01103\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group1_ga165940b437c6a8843c6032199adbf0a8}{HAL\_ADC\_DeInit}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01104\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group1_gaa30863492d5c3103e3e8ce8a63dadd07}{HAL\_ADC\_MspInit}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01105\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group1_ga39b0f8e80268ab3e660ead921ad4b22f}{HAL\_ADC\_MspDeInit}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01106\ }
+\DoxyCodeLine{01107\ \textcolor{preprocessor}{\#if\ (USE\_HAL\_ADC\_REGISTER\_CALLBACKS\ ==\ 1)}}
+\DoxyCodeLine{01108\ \textcolor{comment}{/*\ Callbacks\ Register/UnRegister\ functions\ \ ***********************************/}}
+\DoxyCodeLine{01109\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ HAL\_ADC\_RegisterCallback(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}},\ HAL\_ADC\_CallbackIDTypeDef\ CallbackID,\ pADC\_CallbackTypeDef\ pCallback);}
+\DoxyCodeLine{01110\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ HAL\_ADC\_UnRegisterCallback(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}},\ HAL\_ADC\_CallbackIDTypeDef\ CallbackID);}
+\DoxyCodeLine{01111\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ USE\_HAL\_ADC\_REGISTER\_CALLBACKS\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01112\ }
+\DoxyCodeLine{01116\ }
+\DoxyCodeLine{01121\ \textcolor{comment}{/*\ IO\ operation\ functions\ \ *****************************************************/}}
+\DoxyCodeLine{01122\ }
+\DoxyCodeLine{01123\ \textcolor{comment}{/*\ Blocking\ mode:\ Polling\ */}}
+\DoxyCodeLine{01124\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_ga193666e3bde978627c9ee1e2073c69c0}{HAL\_ADC\_Start}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01125\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_ga1b00cb85fc6c0f40fabd02701528711d}{HAL\_ADC\_Stop}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01126\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_gad9c0b5763ab75357407e22d310befc30}{HAL\_ADC\_PollForConversion}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}},\ uint32\_t\ Timeout);}
+\DoxyCodeLine{01127\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_ga139d1a4ab69bea84cb39918840e1a64e}{HAL\_ADC\_PollForEvent}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}},\ uint32\_t\ EventType,\ uint32\_t\ Timeout);}
+\DoxyCodeLine{01128\ }
+\DoxyCodeLine{01129\ \textcolor{comment}{/*\ Non-\/blocking\ mode:\ Interruption\ */}}
+\DoxyCodeLine{01130\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_gaeb53035f47a937d54de2164d6c939a04}{HAL\_ADC\_Start\_IT}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01131\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_gae44e6d3d0d9c60897daa7ccfd368952c}{HAL\_ADC\_Stop\_IT}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01132\ }
+\DoxyCodeLine{01133\ \textcolor{comment}{/*\ Non-\/blocking\ mode:\ DMA\ */}}
+\DoxyCodeLine{01134\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_ga7c3ef5532dddebe7fd76bb8f589d11fd}{HAL\_ADC\_Start\_DMA}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}},\ uint32\_t\ *pData,\ uint32\_t\ Length);}
+\DoxyCodeLine{01135\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_gae113bcf7fc3d8ce07d68403bb5a11560}{HAL\_ADC\_Stop\_DMA}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01136\ }
+\DoxyCodeLine{01137\ \textcolor{comment}{/*\ ADC\ retrieve\ conversion\ value\ intended\ to\ be\ used\ with\ polling\ or\ interruption\ */}}
+\DoxyCodeLine{01138\ uint32\_t\ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_ga421008ca3885339acb12f400958ffbe4}{HAL\_ADC\_GetValue}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01139\ }
+\DoxyCodeLine{01140\ \textcolor{comment}{/*\ ADC\ IRQHandler\ and\ Callbacks\ used\ in\ non-\/blocking\ modes\ (Interruption\ and\ DMA)\ */}}
+\DoxyCodeLine{01141\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_ga28aaa5662eced92c5a4d23d8bd6b29ca}{HAL\_ADC\_IRQHandler}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01142\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_gaf20a88180db1113be1e89266917d148b}{HAL\_ADC\_ConvCpltCallback}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01143\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_gad7e3dafc08886b97b9c9e23267645b9e}{HAL\_ADC\_ConvHalfCpltCallback}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01144\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_ga8cf5c59c6355fe7cf3c10816c761b9c2}{HAL\_ADC\_LevelOutOfWindowCallback}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01145\ \textcolor{keywordtype}{void}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group2_gadea1a55c5199d5cb4cfc1fdcd32be1b2}{HAL\_ADC\_ErrorCallback}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01149\ }
+\DoxyCodeLine{01154\ \textcolor{comment}{/*\ Peripheral\ Control\ functions\ ***********************************************/}}
+\DoxyCodeLine{01155\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group3_gac6f70c4927204d6f50ab44c8e4800106}{HAL\_ADC\_ConfigChannel}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}},\ \doxymbox{\hyperlink{struct_a_d_c___channel_conf_type_def}{ADC\_ChannelConfTypeDef}}\ *sConfig);}
+\DoxyCodeLine{01156\ \doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\_StatusTypeDef}}\ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group3_gaebd9d3c15de8c92e92e18ee38d1bd998}{HAL\_ADC\_AnalogWDGConfig}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}},\ \doxymbox{\hyperlink{struct_a_d_c___analog_w_d_g_conf_type_def}{ADC\_AnalogWDGConfTypeDef}}\ *AnalogWDGConfig);}
+\DoxyCodeLine{01160\ }
+\DoxyCodeLine{01161\ \textcolor{comment}{/*\ Peripheral\ State\ functions\ *************************************************/}}
+\DoxyCodeLine{01165\ uint32\_t\ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group4_ga894143f0fa1502ac0afa6eae8fdaadcc}{HAL\_ADC\_GetState}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01166\ uint32\_t\ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{group___a_d_c___exported___functions___group4_ga3a546afb96f473f266573783f37ee8af}{HAL\_ADC\_GetError}}(\doxymbox{\hyperlink{group___a_d_c___exported___types_ga46483fcdb7a528252920c304ec59d006}{ADC\_HandleTypeDef}}\ *\doxymbox{\hyperlink{main_8c_a62fcafba91cf315db7e0e0c8f22c656f}{hadc}});}
+\DoxyCodeLine{01170\ }
+\DoxyCodeLine{01171\ }
+\DoxyCodeLine{01175\ }
+\DoxyCodeLine{01179\ }
+\DoxyCodeLine{01183\ }
+\DoxyCodeLine{01184\ \textcolor{preprocessor}{\#ifdef\ \_\_cplusplus}}
+\DoxyCodeLine{01185\ \}}
+\DoxyCodeLine{01186\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{01187\ }
+\DoxyCodeLine{01188\ }
+\DoxyCodeLine{01189\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\_\_STM32L0xx\_HAL\_ADC\_H\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{01190\ }
+
+\end{DoxyCode}

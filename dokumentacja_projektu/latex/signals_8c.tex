@@ -1,0 +1,133 @@
+\doxysection{signals\+\_\+generator/\+core/\+\+Src/\+signals.c File Reference}
+\hypertarget{signals_8c}{}\label{signals_8c}\index{signals\_generator/core/Src/signals.c@{signals\_generator/core/Src/signals.c}}
+
+
+Implementacja funkcji obliczających próbki potrzebne do generowania podstawowych sygnałów o zmiennych parametrach.  
+
+
+{\ttfamily \+\#include "{}signals.\+h"{}}\newline
+{\ttfamily \+\#include "{}EEPROM.\+h"{}}\newline
+{\ttfamily \+\#include $<$math.\+h$>$}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{signals_8c_ac2b77ec8f973e349482b29c24ccee30a}{Prepare\+Signal}} ()
+\item 
+void \doxymbox{\hyperlink{signals_8c_a6c18c7097f40ed4ccc498c06b3c678c6}{Start\+Generator}} ()
+\item 
+void \doxymbox{\hyperlink{signals_8c_a2ba10012ad442522f82240913c705ef1}{Stop\+Generator}} ()
+\item 
+void \doxymbox{\hyperlink{signals_8c_a7a7b365c0cad5bf807c06ca0724b736d}{calc\+Sinus}} (uint16\+\_\+t amp, uint16\+\_\+t freq)
+\item 
+void \doxymbox{\hyperlink{signals_8c_ac0edf67954b3458ae191a7f1f0af769a}{calc\+Triangle}} (uint16\+\_\+t amp, uint16\+\_\+t freq, uint8\+\_\+t duty)
+\item 
+void \doxymbox{\hyperlink{signals_8c_a0b6f4617a65b04b7c18b9710aaf41a10}{set\+Pulse}} (uint16\+\_\+t freq, uint8\+\_\+t duty)
+\item 
+void \doxymbox{\hyperlink{signals_8c_a279c84224051769e30ea7fd0a4342ecd}{set\+Arbitrary}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+DAC\+\_\+\+Handle\+Type\+Def \doxymbox{\hyperlink{signals_8c_a40a0d1383beda58531dfda6218720e45}{hdac}}
+\item 
+TIM\+\_\+\+Handle\+Type\+Def \doxymbox{\hyperlink{signals_8c_a2c80fd5510e2990a59a5c90d745c716c}{htim2}}
+\item 
+TIM\+\_\+\+Handle\+Type\+Def \doxymbox{\hyperlink{signals_8c_a1564492831a79fa18466467c3420c3c3}{htim6}}
+\item 
+\doxymbox{\hyperlink{struct_signal}{Signal}} \doxymbox{\hyperlink{signals_8c_a01a4a6acb00e82af5bd290402b2fafaf}{signal}} = \{0\}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implementacja funkcji obliczających próbki potrzebne do generowania podstawowych sygnałów o zmiennych parametrach. 
+
+\DoxyHorRuler{0}
+
+
+\begin{DoxyAuthor}{Authors}
+Kacper Konopacki, Kamil Tokarski
+\end{DoxyAuthor}
+
+
+@add. info Z włączonym buforem wyjściowym z przetwornika DAC w Nucleo L073\+RZ możemy uzyskać napięcia z przedziału \+[0.\+2 , VDDA -\/ 0.\+2]\+.
+
+Implementuje autorski tryb hybrydowy generowania sygnałów:\+
+\begin{DoxyItemize}
+\item Poniżej 500 Hz:\+ Stała liczba próbek (100), zmienna częstotliwość taktowania TIM6.
+\item Powyżej 500 Hz:\+ Stała częstotliwość taktowania, zmienna liczba próbek (decyzja o rozdzielczości). 
+\end{DoxyItemize}
+
+\label{doc-func-members}
+\Hypertarget{signals_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{signals_8c_a7a7b365c0cad5bf807c06ca0724b736d}\index{signals.c@{signals.c}!calcSinus@{calcSinus}}
+\index{calcSinus@{calcSinus}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{calcSinus()}{calcSinus()}}
+{\footnotesize\ttfamily \label{signals_8c_a7a7b365c0cad5bf807c06ca0724b736d} 
+void calc\+Sinus (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{amp}{, }\item[{uint16\+\_\+t}]{freq}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8c_ac0edf67954b3458ae191a7f1f0af769a}\index{signals.c@{signals.c}!calcTriangle@{calcTriangle}}
+\index{calcTriangle@{calcTriangle}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{calcTriangle()}{calcTriangle()}}
+{\footnotesize\ttfamily \label{signals_8c_ac0edf67954b3458ae191a7f1f0af769a} 
+void calc\+Triangle (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{amp}{, }\item[{uint16\+\_\+t}]{freq}{, }\item[{uint8\+\_\+t}]{duty}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8c_ac2b77ec8f973e349482b29c24ccee30a}\index{signals.c@{signals.c}!PrepareSignal@{PrepareSignal}}
+\index{PrepareSignal@{PrepareSignal}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{PrepareSignal()}{PrepareSignal()}}
+{\footnotesize\ttfamily \label{signals_8c_ac2b77ec8f973e349482b29c24ccee30a} 
+void Prepare\+Signal (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8c_a279c84224051769e30ea7fd0a4342ecd}\index{signals.c@{signals.c}!setArbitrary@{setArbitrary}}
+\index{setArbitrary@{setArbitrary}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{setArbitrary()}{setArbitrary()}}
+{\footnotesize\ttfamily \label{signals_8c_a279c84224051769e30ea7fd0a4342ecd} 
+void set\+Arbitrary (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8c_a0b6f4617a65b04b7c18b9710aaf41a10}\index{signals.c@{signals.c}!setPulse@{setPulse}}
+\index{setPulse@{setPulse}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{setPulse()}{setPulse()}}
+{\footnotesize\ttfamily \label{signals_8c_a0b6f4617a65b04b7c18b9710aaf41a10} 
+void set\+Pulse (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{freq}{, }\item[{uint8\+\_\+t}]{duty}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8c_a6c18c7097f40ed4ccc498c06b3c678c6}\index{signals.c@{signals.c}!StartGenerator@{StartGenerator}}
+\index{StartGenerator@{StartGenerator}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{StartGenerator()}{StartGenerator()}}
+{\footnotesize\ttfamily \label{signals_8c_a6c18c7097f40ed4ccc498c06b3c678c6} 
+void Start\+Generator (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{signals_8c_a2ba10012ad442522f82240913c705ef1}\index{signals.c@{signals.c}!StopGenerator@{StopGenerator}}
+\index{StopGenerator@{StopGenerator}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{StopGenerator()}{StopGenerator()}}
+{\footnotesize\ttfamily \label{signals_8c_a2ba10012ad442522f82240913c705ef1} 
+void Stop\+Generator (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+\label{doc-var-members}
+\Hypertarget{signals_8c_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{signals_8c_a40a0d1383beda58531dfda6218720e45}\index{signals.c@{signals.c}!hdac@{hdac}}
+\index{hdac@{hdac}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{hdac}{hdac}}
+{\footnotesize\ttfamily \label{signals_8c_a40a0d1383beda58531dfda6218720e45} 
+DAC\+\_\+\+Handle\+Type\+Def hdac\hspace{0.3cm}{\ttfamily [extern]}}
+
+\Hypertarget{signals_8c_a2c80fd5510e2990a59a5c90d745c716c}\index{signals.c@{signals.c}!htim2@{htim2}}
+\index{htim2@{htim2}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{htim2}{htim2}}
+{\footnotesize\ttfamily \label{signals_8c_a2c80fd5510e2990a59a5c90d745c716c} 
+TIM\+\_\+\+Handle\+Type\+Def htim2\hspace{0.3cm}{\ttfamily [extern]}}
+
+\Hypertarget{signals_8c_a1564492831a79fa18466467c3420c3c3}\index{signals.c@{signals.c}!htim6@{htim6}}
+\index{htim6@{htim6}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{htim6}{htim6}}
+{\footnotesize\ttfamily \label{signals_8c_a1564492831a79fa18466467c3420c3c3} 
+TIM\+\_\+\+Handle\+Type\+Def htim6\hspace{0.3cm}{\ttfamily [extern]}}
+
+\Hypertarget{signals_8c_a01a4a6acb00e82af5bd290402b2fafaf}\index{signals.c@{signals.c}!signal@{signal}}
+\index{signal@{signal}!signals.c@{signals.c}}
+\doxysubsubsection{\texorpdfstring{signal}{signal}}
+{\footnotesize\ttfamily \label{signals_8c_a01a4a6acb00e82af5bd290402b2fafaf} 
+\doxymbox{\hyperlink{struct_signal}{Signal}} signal = \{0\}}
+

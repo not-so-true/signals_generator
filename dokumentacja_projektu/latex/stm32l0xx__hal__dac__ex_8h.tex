@@ -1,0 +1,86 @@
+\doxysection{signals\+\_\+generator/\+\+Drivers/\+\+STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver/\+\+Inc/\+stm32l0xx\+\_\+hal\+\_\+dac\+\_\+ex.h File Reference}
+\hypertarget{stm32l0xx__hal__dac__ex_8h}{}\label{stm32l0xx__hal__dac__ex_8h}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_dac\_ex.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_dac\_ex.h}}
+
+
+Header file of DAC HAL Extension module.  
+
+
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal\+\_\+def.\+h"{}}\newline
+Include dependency graph for stm32l0xx\+\_\+hal\+\_\+dac\+\_\+ex.\+h:\+
+% FIG 0
+This graph shows which files directly or indirectly include this file:\+
+% FIG 1
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga7a003ed3e05458a7d00a06c1ef16865b}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BIT0}}~(0x00000000U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga3a40c4b7ef3a0a98ddc5f7f577b2afb4}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS1\+\_\+0}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga0f397695773c89e31930f9909a4668a6}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS2\+\_\+0}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga1a790464fa765ebd57b47385be54b136}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS3\+\_\+0}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}}
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga15f06fc14c8931cecea96186edcc4cfc}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS4\+\_\+0}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0fefef1d798a2685b03e44bd9fdac06b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+2}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_gaf4ddf68e1ca3ff46f9dadc559ac3e16b}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS5\+\_\+0}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0fefef1d798a2685b03e44bd9fdac06b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga17ee7ec51f948f30e8ff1779033de0a8}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS6\+\_\+0}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0fefef1d798a2685b03e44bd9fdac06b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga5ec6464589b3c0d11fff052fbccc6fde}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS7\+\_\+0}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0fefef1d798a2685b03e44bd9fdac06b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_gab70bea148433b9f831806e7f952f6436}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS8\+\_\+0}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gafdc83b4feb742c632ba66f55d102432b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+3}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga06a92bab781b83f69c86e5692f8b175e}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS9\+\_\+0}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gafdc83b4feb742c632ba66f55d102432b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+3}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_gac795f6628d7f47337f7c8361b4c39309}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS10\+\_\+0}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gafdc83b4feb742c632ba66f55d102432b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+3}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga91b57e42ac27ef9cae7c728d4124e75b}{DAC\+\_\+\+LFSRUNMASK\+\_\+\+BITS11\+\_\+0}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gafdc83b4feb742c632ba66f55d102432b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+3}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga3d049906f04fabaf9508c7172d2c125d}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+1}}~(0x00000000U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_gaa334aae5c5295ac13a5f4c0c93a95eac}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+3}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga27c799055d0d9ddc50b73223ab5563d2}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+7}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga1edcf3cccdfcb11c0ca32d8f18abdffd}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+15}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga900e918a12aa0542e8ba9ab6fe821f53}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+31}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0fefef1d798a2685b03e44bd9fdac06b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+2}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_gac6ef2005ddc7472e565ba021b37ef301}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+63}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0fefef1d798a2685b03e44bd9fdac06b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga9592f254a8231d140002c513797a4010}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+127}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0fefef1d798a2685b03e44bd9fdac06b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga9b278ba3c4d0ff08f1a4f0477d66e975}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+255}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga0fefef1d798a2685b03e44bd9fdac06b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+2}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga5db79e666fa79f6a8699c276a57703e7}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+511}}~(\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gafdc83b4feb742c632ba66f55d102432b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+3}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga0302e3294e47d56bd8ccf3c1f9666b67}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+1023}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gafdc83b4feb742c632ba66f55d102432b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+3}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga23eb0e66c25fb8ba56b4a6fe8cc2686a}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+2047}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gafdc83b4feb742c632ba66f55d102432b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+3}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga5dfccaa15e2e0df626aa6bd649b9fb20}{DAC\+\_\+\+TRIANGLEAMPLITUDE\+\_\+4095}}~((uint32\+\_\+t)\doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gafdc83b4feb742c632ba66f55d102432b}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+3}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga6cc15817842cb7992d449c448684f68d}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+1}} \texorpdfstring{$\vert$}{|} \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga4225dcce22b440fcd3a8ad96c5f2baec}{DAC\+\_\+\+CR\+\_\+\+MAMP1\+\_\+0}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___d_a_c_ex__lfsrunmask__triangleamplitude_ga20f7c3c43f917f14593f0c478c2412e1}{IS\+\_\+\+DAC\+\_\+\+LFSR\+\_\+\+UNMASK\+\_\+\+TRIANGLE\+\_\+\+AMPLITUDE}}(VALUE)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c_ex___exported___functions___group1_gaab5fcb54ac9721673810965d72bfc408}{HAL\+\_\+\+DACEx\+\_\+\+Triangle\+Wave\+Generate}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}}, uint32\+\_\+t Channel, uint32\+\_\+t Amplitude)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___d_a_c_ex___exported___functions___group1_ga6081e8d9d87bd7bfa96d0456def1e1d5}{HAL\+\_\+\+DACEx\+\_\+\+Noise\+Wave\+Generate}} (\doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}} \texorpdfstring{$\ast$}{*}\doxymbox{\hyperlink{main_8c_a40a0d1383beda58531dfda6218720e45}{hdac}}, uint32\+\_\+t Channel, uint32\+\_\+t Amplitude)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Header file of DAC HAL Extension module. 
+
+\begin{DoxyAuthor}{Author}
+MCD Application Team 
+\end{DoxyAuthor}
+\begin{DoxyAttention}{Attention}
+
+\end{DoxyAttention}
+Copyright (c) 2016 STMicroelectronics. All rights reserved.
+
+This software is licensed under terms that can be found in the LICENSE file in the root directory of this software component. If no LICENSE file comes with this software, it is provided AS-\/\+IS. 

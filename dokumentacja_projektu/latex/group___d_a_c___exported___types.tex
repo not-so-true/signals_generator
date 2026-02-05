@@ -1,0 +1,73 @@
+\doxysubsubsection{DAC Exported Types }
+\hypertarget{group___d_a_c___exported___types}{}\label{group___d_a_c___exported___types}\index{DAC Exported Types@{DAC Exported Types}}
+Collaboration diagram for DAC Exported Types:\+
+% FIG 0
+\doxysubsubsubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_d_a_c___handle_type_def}{DAC\+\_\+\+Handle\+Type\+Def}}
+\begin{DoxyCompactList}\small\item\em DAC handle Structure definition. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{struct_d_a_c___channel_conf_type_def}{DAC\+\_\+\+Channel\+Conf\+Type\+Def}}
+\begin{DoxyCompactList}\small\item\em DAC Configuration regular Channel structure definition. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsubsubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum \doxymbox{\hyperlink{group___d_a_c___exported___types_ga4e917340aba1cc3afd4e9a7fef15e4a5}{HAL\+\_\+\+DAC\+\_\+\+State\+Type\+Def}} \{ \newline
+\doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a225221a33734e3bfaf96837205e9284a}{HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+RESET}} = 0x00U
+, \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a1aa309188f7914d5f784844845e2fea1}{HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+READY}} = 0x01U
+, \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5affada80e942967574be53057d5605972}{HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+BUSY}} = 0x02U
+, \doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a3c2698f346b203536a01b437f52e4215}{HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+TIMEOUT}} = 0x03U
+, \newline
+\doxymbox{\hyperlink{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a83347a132e56df40341053a475360d9f}{HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+ERROR}} = 0x04U
+ \}
+\begin{DoxyCompactList}\small\item\em HAL State structures definition. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsubsubsection{Detailed Description}
+
+
+\label{doc-enum-members}
+\Hypertarget{group___d_a_c___exported___types_doc-enum-members}
+\doxysubsubsubsection{Enumeration Type Documentation}
+\Hypertarget{group___d_a_c___exported___types_ga4e917340aba1cc3afd4e9a7fef15e4a5}\index{DAC Exported Types@{DAC Exported Types}!HAL\_DAC\_StateTypeDef@{HAL\_DAC\_StateTypeDef}}
+\index{HAL\_DAC\_StateTypeDef@{HAL\_DAC\_StateTypeDef}!DAC Exported Types@{DAC Exported Types}}
+\doxysubsubsubsubsection{\texorpdfstring{HAL\_DAC\_StateTypeDef}{HAL\_DAC\_StateTypeDef}}
+{\footnotesize\ttfamily \label{group___d_a_c___exported___types_ga4e917340aba1cc3afd4e9a7fef15e4a5} 
+enum \doxymbox{\hyperlink{group___d_a_c___exported___types_ga4e917340aba1cc3afd4e9a7fef15e4a5}{HAL\+\_\+\+DAC\+\_\+\+State\+Type\+Def}}}
+
+
+
+HAL State structures definition. 
+
+\begin{DoxyEnumFields}[2]{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{HAL\_DAC\_STATE\_RESET@{HAL\_DAC\_STATE\_RESET}!DAC Exported Types@{DAC Exported Types}}
+\index{DAC Exported Types@{DAC Exported Types}!HAL\_DAC\_STATE\_RESET@{HAL\_DAC\_STATE\_RESET}}
+}\Hypertarget{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a225221a33734e3bfaf96837205e9284a}\label{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a225221a33734e3bfaf96837205e9284a} 
+HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+RESET&DAC not yet initialized or disabled \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{HAL\_DAC\_STATE\_READY@{HAL\_DAC\_STATE\_READY}!DAC Exported Types@{DAC Exported Types}}
+\index{DAC Exported Types@{DAC Exported Types}!HAL\_DAC\_STATE\_READY@{HAL\_DAC\_STATE\_READY}}
+}\Hypertarget{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a1aa309188f7914d5f784844845e2fea1}\label{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a1aa309188f7914d5f784844845e2fea1} 
+HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+READY&DAC initialized and ready for use \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{HAL\_DAC\_STATE\_BUSY@{HAL\_DAC\_STATE\_BUSY}!DAC Exported Types@{DAC Exported Types}}
+\index{DAC Exported Types@{DAC Exported Types}!HAL\_DAC\_STATE\_BUSY@{HAL\_DAC\_STATE\_BUSY}}
+}\Hypertarget{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5affada80e942967574be53057d5605972}\label{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5affada80e942967574be53057d5605972} 
+HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+BUSY&DAC internal processing is ongoing \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{HAL\_DAC\_STATE\_TIMEOUT@{HAL\_DAC\_STATE\_TIMEOUT}!DAC Exported Types@{DAC Exported Types}}
+\index{DAC Exported Types@{DAC Exported Types}!HAL\_DAC\_STATE\_TIMEOUT@{HAL\_DAC\_STATE\_TIMEOUT}}
+}\Hypertarget{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a3c2698f346b203536a01b437f52e4215}\label{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a3c2698f346b203536a01b437f52e4215} 
+HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+TIMEOUT&DAC timeout state \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{HAL\_DAC\_STATE\_ERROR@{HAL\_DAC\_STATE\_ERROR}!DAC Exported Types@{DAC Exported Types}}
+\index{DAC Exported Types@{DAC Exported Types}!HAL\_DAC\_STATE\_ERROR@{HAL\_DAC\_STATE\_ERROR}}
+}\Hypertarget{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a83347a132e56df40341053a475360d9f}\label{group___d_a_c___exported___types_gga4e917340aba1cc3afd4e9a7fef15e4a5a83347a132e56df40341053a475360d9f} 
+HAL\+\_\+\+DAC\+\_\+\+STATE\+\_\+\+ERROR&DAC error state \\
+\hline
+
+\end{DoxyEnumFields}

@@ -1,0 +1,189 @@
+\doxysection{signals\+\_\+generator/\+core/\+\+Inc/\+ui.h File Reference}
+\hypertarget{ui_8h}{}\label{ui_8h}\index{signals\_generator/core/Inc/ui.h@{signals\_generator/core/Inc/ui.h}}
+
+
+:\+ Header for \doxylink{ui_8c}{ui.\+c} file.  
+
+
+{\ttfamily \+\#include "{}main.\+h"{}}\newline
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_user_interface__t}{User\+Interface\+\_\+t}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772}{App\+State\+\_\+t}} \{ \newline
+\doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a8a5d3af84479b7ff599082ded0396395}{STATE\+\_\+\+PARAM\+\_\+\+EDIT}}
+, \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a5bc9ee010a6ed37925f7f88dba85757c}{STATE\+\_\+\+SIGNAL\+\_\+\+SELECT}}
+, \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a90a245a34319694d5688ded3ccdc4291}{STATE\+\_\+\+SAVE\+\_\+\+MENU}}
+, \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a527bc3a1242d08cd0684e956022b8e9b}{STATE\+\_\+\+OVERWRITE\+\_\+\+SAVE}}
+, \newline
+\doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772ab48b45c95e46f218dca2c1eb5e59ca7e}{STATE\+\_\+\+SLEEP}}
+ \}
+\item 
+enum \doxymbox{\hyperlink{ui_8h_a5dd8e356075e80a75dff150772a7ad64}{Param\+Sub\+State\+\_\+t}} \{ \doxymbox{\hyperlink{ui_8h_a5dd8e356075e80a75dff150772a7ad64a296d14c1cf82419a82ce3068a051c98d}{SUB\+\_\+\+NAVIGATE}}
+, \doxymbox{\hyperlink{ui_8h_a5dd8e356075e80a75dff150772a7ad64ae5d3b4368b160fcdfcd33d0e0e6b33b1}{SUB\+\_\+\+EDIT}}
+ \}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{ui_8h_a55aaeaa82656ec027048c109b598fc11}{UI\+\_\+\+Init}} (void)
+\item 
+void \doxymbox{\hyperlink{ui_8h_a7816985fa2611f352fa2bcec21a66849}{UI\+\_\+\+Process}} (int32\+\_\+t enc\+\_\+diff)
+\item 
+void \doxymbox{\hyperlink{ui_8h_a92f583be02b7541ef33c655c2cf2cf27}{UI\+\_\+\+Update\+Display}} (void)
+\item 
+void \doxymbox{\hyperlink{ui_8h_a0d7e4afb2bd942af8c827c456e73ab4c}{UI\+\_\+\+Temporary\+Display}} (const char \texorpdfstring{$\ast$}{*}message1, const char \texorpdfstring{$\ast$}{*}message2)
+\item 
+void \doxymbox{\hyperlink{ui_8h_a81e3e8b2bb8a0b872bee06b9ab97429c}{UI\+\_\+\+Load\+All\+Saves}} (void)
+\item 
+void \doxymbox{\hyperlink{ui_8h_a49e3732cbca27a3db667ee5a1c883797}{UI\+\_\+\+Load\+Slot\+To\+Current}} (uint8\+\_\+t slot)
+\item 
+void \doxymbox{\hyperlink{ui_8h_a5e433d3a46eda66a50c81c1eda46c84b}{UART\+\_\+\+Handler}} (void)
+\item 
+void \doxymbox{\hyperlink{ui_8h_a111ca6cdc05ca1334fc90be9dc18eeda}{UART\+\_\+\+Log}} (char \texorpdfstring{$\ast$}{*}msg)
+\item 
+int \doxymbox{\hyperlink{ui_8h_ad26faebf0996934fa88d8d893be2d60d}{UI\+\_\+\+Connectivity\+Tester}} (uint8\+\_\+t is\+\_\+first\+\_\+init)
+\begin{DoxyCompactList}\small\item\em Tester łączności i system monitorowania stanu sprzętu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+:\+ Header for \doxylink{ui_8c}{ui.\+c} file. 
+
+
+
+\label{doc-enum-members}
+\Hypertarget{ui_8h_doc-enum-members}
+\doxysubsection{Enumeration Type Documentation}
+\Hypertarget{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772}\index{ui.h@{ui.h}!AppState\_t@{AppState\_t}}
+\index{AppState\_t@{AppState\_t}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{AppState\_t}{AppState\_t}}
+{\footnotesize\ttfamily \label{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772} 
+enum \doxymbox{\hyperlink{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772}{App\+State\+\_\+t}}}
+
+\begin{DoxyEnumFields}[2]{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{STATE\_PARAM\_EDIT@{STATE\_PARAM\_EDIT}!ui.h@{ui.h}}
+\index{ui.h@{ui.h}!STATE\_PARAM\_EDIT@{STATE\_PARAM\_EDIT}}
+}\Hypertarget{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a8a5d3af84479b7ff599082ded0396395}\label{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a8a5d3af84479b7ff599082ded0396395} 
+STATE\+\_\+\+PARAM\+\_\+\+EDIT&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{STATE\_SIGNAL\_SELECT@{STATE\_SIGNAL\_SELECT}!ui.h@{ui.h}}
+\index{ui.h@{ui.h}!STATE\_SIGNAL\_SELECT@{STATE\_SIGNAL\_SELECT}}
+}\Hypertarget{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a5bc9ee010a6ed37925f7f88dba85757c}\label{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a5bc9ee010a6ed37925f7f88dba85757c} 
+STATE\+\_\+\+SIGNAL\+\_\+\+SELECT&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{STATE\_SAVE\_MENU@{STATE\_SAVE\_MENU}!ui.h@{ui.h}}
+\index{ui.h@{ui.h}!STATE\_SAVE\_MENU@{STATE\_SAVE\_MENU}}
+}\Hypertarget{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a90a245a34319694d5688ded3ccdc4291}\label{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a90a245a34319694d5688ded3ccdc4291} 
+STATE\+\_\+\+SAVE\+\_\+\+MENU&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{STATE\_OVERWRITE\_SAVE@{STATE\_OVERWRITE\_SAVE}!ui.h@{ui.h}}
+\index{ui.h@{ui.h}!STATE\_OVERWRITE\_SAVE@{STATE\_OVERWRITE\_SAVE}}
+}\Hypertarget{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a527bc3a1242d08cd0684e956022b8e9b}\label{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772a527bc3a1242d08cd0684e956022b8e9b} 
+STATE\+\_\+\+OVERWRITE\+\_\+\+SAVE&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{STATE\_SLEEP@{STATE\_SLEEP}!ui.h@{ui.h}}
+\index{ui.h@{ui.h}!STATE\_SLEEP@{STATE\_SLEEP}}
+}\Hypertarget{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772ab48b45c95e46f218dca2c1eb5e59ca7e}\label{ui_8h_aff6d2ffc32fd17e41204a9c3f9414772ab48b45c95e46f218dca2c1eb5e59ca7e} 
+STATE\+\_\+\+SLEEP&\\
+\hline
+
+\end{DoxyEnumFields}
+\Hypertarget{ui_8h_a5dd8e356075e80a75dff150772a7ad64}\index{ui.h@{ui.h}!ParamSubState\_t@{ParamSubState\_t}}
+\index{ParamSubState\_t@{ParamSubState\_t}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{ParamSubState\_t}{ParamSubState\_t}}
+{\footnotesize\ttfamily \label{ui_8h_a5dd8e356075e80a75dff150772a7ad64} 
+enum \doxymbox{\hyperlink{ui_8h_a5dd8e356075e80a75dff150772a7ad64}{Param\+Sub\+State\+\_\+t}}}
+
+\begin{DoxyEnumFields}[2]{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SUB\_NAVIGATE@{SUB\_NAVIGATE}!ui.h@{ui.h}}
+\index{ui.h@{ui.h}!SUB\_NAVIGATE@{SUB\_NAVIGATE}}
+}\Hypertarget{ui_8h_a5dd8e356075e80a75dff150772a7ad64a296d14c1cf82419a82ce3068a051c98d}\label{ui_8h_a5dd8e356075e80a75dff150772a7ad64a296d14c1cf82419a82ce3068a051c98d} 
+SUB\+\_\+\+NAVIGATE&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SUB\_EDIT@{SUB\_EDIT}!ui.h@{ui.h}}
+\index{ui.h@{ui.h}!SUB\_EDIT@{SUB\_EDIT}}
+}\Hypertarget{ui_8h_a5dd8e356075e80a75dff150772a7ad64ae5d3b4368b160fcdfcd33d0e0e6b33b1}\label{ui_8h_a5dd8e356075e80a75dff150772a7ad64ae5d3b4368b160fcdfcd33d0e0e6b33b1} 
+SUB\+\_\+\+EDIT&\\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\label{doc-func-members}
+\Hypertarget{ui_8h_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{ui_8h_a5e433d3a46eda66a50c81c1eda46c84b}\index{ui.h@{ui.h}!UART\_Handler@{UART\_Handler}}
+\index{UART\_Handler@{UART\_Handler}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{UART\_Handler()}{UART\_Handler()}}
+{\footnotesize\ttfamily \label{ui_8h_a5e433d3a46eda66a50c81c1eda46c84b} 
+void UART\+\_\+\+Handler (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8h_a111ca6cdc05ca1334fc90be9dc18eeda}\index{ui.h@{ui.h}!UART\_Log@{UART\_Log}}
+\index{UART\_Log@{UART\_Log}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{UART\_Log()}{UART\_Log()}}
+{\footnotesize\ttfamily \label{ui_8h_a111ca6cdc05ca1334fc90be9dc18eeda} 
+void UART\+\_\+\+Log (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{msg}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8h_ad26faebf0996934fa88d8d893be2d60d}\index{ui.h@{ui.h}!UI\_ConnectivityTester@{UI\_ConnectivityTester}}
+\index{UI\_ConnectivityTester@{UI\_ConnectivityTester}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{UI\_ConnectivityTester()}{UI\_ConnectivityTester()}}
+{\footnotesize\ttfamily \label{ui_8h_ad26faebf0996934fa88d8d893be2d60d} 
+int UI\+\_\+\+Connectivity\+Tester (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{is\+\_\+first\+\_\+init}{}\end{DoxyParamCaption})}
+
+
+
+Tester łączności i system monitorowania stanu sprzętu. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em is\+\_\+first\+\_\+init} & 1:\+ Pełna inicjalizacja z komunikatami, 0:\+ Ciche sprawdzenie w tle. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int 0 jeśli OK, 1 jeśli wystąpił błąd krytyczny. 
+\end{DoxyReturn}
+\Hypertarget{ui_8h_a55aaeaa82656ec027048c109b598fc11}\index{ui.h@{ui.h}!UI\_Init@{UI\_Init}}
+\index{UI\_Init@{UI\_Init}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{UI\_Init()}{UI\_Init()}}
+{\footnotesize\ttfamily \label{ui_8h_a55aaeaa82656ec027048c109b598fc11} 
+void UI\+\_\+\+Init (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8h_a81e3e8b2bb8a0b872bee06b9ab97429c}\index{ui.h@{ui.h}!UI\_LoadAllSaves@{UI\_LoadAllSaves}}
+\index{UI\_LoadAllSaves@{UI\_LoadAllSaves}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{UI\_LoadAllSaves()}{UI\_LoadAllSaves()}}
+{\footnotesize\ttfamily \label{ui_8h_a81e3e8b2bb8a0b872bee06b9ab97429c} 
+void UI\+\_\+\+Load\+All\+Saves (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8h_a49e3732cbca27a3db667ee5a1c883797}\index{ui.h@{ui.h}!UI\_LoadSlotToCurrent@{UI\_LoadSlotToCurrent}}
+\index{UI\_LoadSlotToCurrent@{UI\_LoadSlotToCurrent}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{UI\_LoadSlotToCurrent()}{UI\_LoadSlotToCurrent()}}
+{\footnotesize\ttfamily \label{ui_8h_a49e3732cbca27a3db667ee5a1c883797} 
+void UI\+\_\+\+Load\+Slot\+To\+Current (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{slot}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8h_a7816985fa2611f352fa2bcec21a66849}\index{ui.h@{ui.h}!UI\_Process@{UI\_Process}}
+\index{UI\_Process@{UI\_Process}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{UI\_Process()}{UI\_Process()}}
+{\footnotesize\ttfamily \label{ui_8h_a7816985fa2611f352fa2bcec21a66849} 
+void UI\+\_\+\+Process (\begin{DoxyParamCaption}\item[{int32\+\_\+t}]{enc\+\_\+diff}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8h_a0d7e4afb2bd942af8c827c456e73ab4c}\index{ui.h@{ui.h}!UI\_TemporaryDisplay@{UI\_TemporaryDisplay}}
+\index{UI\_TemporaryDisplay@{UI\_TemporaryDisplay}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{UI\_TemporaryDisplay()}{UI\_TemporaryDisplay()}}
+{\footnotesize\ttfamily \label{ui_8h_a0d7e4afb2bd942af8c827c456e73ab4c} 
+void UI\+\_\+\+Temporary\+Display (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{message1}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{message2}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8h_a92f583be02b7541ef33c655c2cf2cf27}\index{ui.h@{ui.h}!UI\_UpdateDisplay@{UI\_UpdateDisplay}}
+\index{UI\_UpdateDisplay@{UI\_UpdateDisplay}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{UI\_UpdateDisplay()}{UI\_UpdateDisplay()}}
+{\footnotesize\ttfamily \label{ui_8h_a92f583be02b7541ef33c655c2cf2cf27} 
+void UI\+\_\+\+Update\+Display (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+

@@ -1,0 +1,199 @@
+\doxysubsubsubsection{RCC RTC Clock Configuration }
+\hypertarget{group___r_c_c___r_t_c___clock___configuration}{}\label{group___r_c_c___r_t_c___clock___configuration}\index{RCC RTC Clock Configuration@{RCC RTC Clock Configuration}}
+Collaboration diagram for RCC RTC Clock Configuration:\+
+% FIG 0
+\doxysubsubsubsubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___r_t_c___clock___configuration_gad781a9f1f8aea8713287ca6d7d2ac683}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RTC\+\_\+\+CLKPRESCALER}}(\+\_\+\+\_\+\+RTC\+\_\+\+CLKSOURCE\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Macro to configure the RTC clock (RTCCLK). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___r_t_c___clock___configuration_ga2d6c4c7e951bfd007d26988fbfe6eaa4}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RTC\+\_\+\+CONFIG}}(\+\_\+\+\_\+\+RTC\+\_\+\+CLKSOURCE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___r_t_c___clock___configuration_gad40d00ff1c984ebd011ea9f6e7f93c44}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+RTC\+\_\+\+SOURCE}}()
+\begin{DoxyCompactList}\small\item\em Macro to get the RTC clock source. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___r_t_c___clock___configuration_ga85dc62f0fcb14981c47d7f7da25e26d6}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+RTC\+\_\+\+HSE\+\_\+\+PRESCALER}}()
+\begin{DoxyCompactList}\small\item\em Get the RTC and LCD HSE clock divider (RTCCLK /\+ LCDCLK). \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___r_t_c___clock___configuration_gab7cc36427c31da645a0e38e181f8ce0f}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RTC\+\_\+\+ENABLE}}()
+\begin{DoxyCompactList}\small\item\em Macro to enable the the RTC clock. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___r_t_c___clock___configuration_gaab5eeb81fc9f0c8d4450069f7a751855}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RTC\+\_\+\+DISABLE}}()
+\begin{DoxyCompactList}\small\item\em Macro to disable the the RTC clock. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___r_t_c___clock___configuration_ga3bf7da608ff985873ca8e248fb1dc4f0}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+BACKUPRESET\+\_\+\+FORCE}}()
+\begin{DoxyCompactList}\small\item\em Macro to force the Backup domain reset. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___r_c_c___r_t_c___clock___configuration_ga14f32622c65f4ae239ba8cb00d510321}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+BACKUPRESET\+\_\+\+RELEASE}}()
+\begin{DoxyCompactList}\small\item\em Macros to release the Backup domain reset. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsubsubsubsection{Detailed Description}
+
+
+\label{doc-define-members}
+\Hypertarget{group___r_c_c___r_t_c___clock___configuration_doc-define-members}
+\doxysubsubsubsubsection{Macro Definition Documentation}
+\Hypertarget{group___r_c_c___r_t_c___clock___configuration_ga3bf7da608ff985873ca8e248fb1dc4f0}\index{RCC RTC Clock Configuration@{RCC RTC Clock Configuration}!\_\_HAL\_RCC\_BACKUPRESET\_FORCE@{\_\_HAL\_RCC\_BACKUPRESET\_FORCE}}
+\index{\_\_HAL\_RCC\_BACKUPRESET\_FORCE@{\_\_HAL\_RCC\_BACKUPRESET\_FORCE}!RCC RTC Clock Configuration@{RCC RTC Clock Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_BACKUPRESET\_FORCE}{\_\_HAL\_RCC\_BACKUPRESET\_FORCE}}
+{\footnotesize\ttfamily \label{group___r_c_c___r_t_c___clock___configuration_ga3bf7da608ff985873ca8e248fb1dc4f0} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+BACKUPRESET\+\_\+\+FORCE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CSR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga98f3b508ec0e52edc9c9fd22e292a3a5}{RCC\_CSR\_RTCRST}})}
+
+\end{DoxyCode}
+
+
+Macro to force the Backup domain reset. 
+
+\begin{DoxyNote}{Note}
+This function resets the RTC peripheral (including the backup registers) and the RTC clock source selection in RCC\+\_\+\+CSR register. 
+
+The BKPSRAM is not affected by this reset. 
+\end{DoxyNote}
+\Hypertarget{group___r_c_c___r_t_c___clock___configuration_ga14f32622c65f4ae239ba8cb00d510321}\index{RCC RTC Clock Configuration@{RCC RTC Clock Configuration}!\_\_HAL\_RCC\_BACKUPRESET\_RELEASE@{\_\_HAL\_RCC\_BACKUPRESET\_RELEASE}}
+\index{\_\_HAL\_RCC\_BACKUPRESET\_RELEASE@{\_\_HAL\_RCC\_BACKUPRESET\_RELEASE}!RCC RTC Clock Configuration@{RCC RTC Clock Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_BACKUPRESET\_RELEASE}{\_\_HAL\_RCC\_BACKUPRESET\_RELEASE}}
+{\footnotesize\ttfamily \label{group___r_c_c___r_t_c___clock___configuration_ga14f32622c65f4ae239ba8cb00d510321} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+BACKUPRESET\+\_\+\+RELEASE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CSR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga98f3b508ec0e52edc9c9fd22e292a3a5}{RCC\_CSR\_RTCRST}})}
+
+\end{DoxyCode}
+
+
+Macros to release the Backup domain reset. 
+
+\Hypertarget{group___r_c_c___r_t_c___clock___configuration_ga85dc62f0fcb14981c47d7f7da25e26d6}\index{RCC RTC Clock Configuration@{RCC RTC Clock Configuration}!\_\_HAL\_RCC\_GET\_RTC\_HSE\_PRESCALER@{\_\_HAL\_RCC\_GET\_RTC\_HSE\_PRESCALER}}
+\index{\_\_HAL\_RCC\_GET\_RTC\_HSE\_PRESCALER@{\_\_HAL\_RCC\_GET\_RTC\_HSE\_PRESCALER}!RCC RTC Clock Configuration@{RCC RTC Clock Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_GET\_RTC\_HSE\_PRESCALER}{\_\_HAL\_RCC\_GET\_RTC\_HSE\_PRESCALER}}
+{\footnotesize\ttfamily \label{group___r_c_c___r_t_c___clock___configuration_ga85dc62f0fcb14981c47d7f7da25e26d6} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+RTC\+\_\+\+HSE\+\_\+\+PRESCALER(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{((uint32\_t)(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaf5cb8ce29ab0c579e788999c96f34db3}{RCC\_CR\_RTCPRE}})))}
+
+\end{DoxyCode}
+
+
+Get the RTC and LCD HSE clock divider (RTCCLK /\+ LCDCLK). 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em Returned} & value can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c___h_a_l___e_c___r_t_c___h_s_e___d_i_v_ga1f44740a93ee5b2317052cc78bb2e0ed}{RCC\+\_\+\+RTC\+\_\+\+HSE\+\_\+\+DIV\+\_\+2} HSE divided by 2 selected as RTC clock \item \doxylink{group___r_c_c___h_a_l___e_c___r_t_c___h_s_e___d_i_v_ga76211572770fdd4d498693f977123485}{RCC\+\_\+\+RTC\+\_\+\+HSE\+\_\+\+DIV\+\_\+4} HSE divided by 4 selected as RTC clock \item \doxylink{group___r_c_c___h_a_l___e_c___r_t_c___h_s_e___d_i_v_gae6c2f7167f7c487aa37fd28dd40e6228}{RCC\+\_\+\+RTC\+\_\+\+HSE\+\_\+\+DIV\+\_\+8} HSE divided by 8 selected as RTC clock \item \doxylink{group___r_c_c___h_a_l___e_c___r_t_c___h_s_e___d_i_v_ga60173d5d241b3b64f747672772c6315f}{RCC\+\_\+\+RTC\+\_\+\+HSE\+\_\+\+DIV\+\_\+16} HSE divided by 16 selected as RTC clock \end{DoxyItemize}
+\\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___r_c_c___r_t_c___clock___configuration_gad40d00ff1c984ebd011ea9f6e7f93c44}\index{RCC RTC Clock Configuration@{RCC RTC Clock Configuration}!\_\_HAL\_RCC\_GET\_RTC\_SOURCE@{\_\_HAL\_RCC\_GET\_RTC\_SOURCE}}
+\index{\_\_HAL\_RCC\_GET\_RTC\_SOURCE@{\_\_HAL\_RCC\_GET\_RTC\_SOURCE}!RCC RTC Clock Configuration@{RCC RTC Clock Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_GET\_RTC\_SOURCE}{\_\_HAL\_RCC\_GET\_RTC\_SOURCE}}
+{\footnotesize\ttfamily \label{group___r_c_c___r_t_c___clock___configuration_gad40d00ff1c984ebd011ea9f6e7f93c44} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+RTC\+\_\+\+SOURCE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{(\doxymbox{\hyperlink{group___exported__macro_ga822bb1bb9710d5f2fa6396b84e583c33}{READ\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CSR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga9c870e6b0cf4e8e3f9ed37acaaf86f42}{RCC\_CSR\_RTCSEL}}))}
+
+\end{DoxyCode}
+
+
+Macro to get the RTC clock source. 
+
+
+\begin{DoxyRetVals}{Return values}
+{\em The} & clock source can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_gacce0b2f54d103340d8c3a218e86e295d}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+NO\+\_\+\+CLK} No clock selected as RTC clock \item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_ga5dca8d63f250a20bd6bc005670d0c150}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+LSE} LSE selected as RTC clock \item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_gab47a1afb8b5eef9f20f4772961d0a5f4}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+LSI} LSI selected as RTC clock \item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_ga2e3715826835647795863c32f9aebad7}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+HSE\+\_\+\+DIVX} HSE divided by X selected as RTC clock (X can be retrieved thanks to \doxylink{group___r_c_c___r_t_c___clock___configuration_ga85dc62f0fcb14981c47d7f7da25e26d6}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+GET\+\_\+\+RTC\+\_\+\+HSE\+\_\+\+PRESCALER()} \end{DoxyItemize}
+\\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{group___r_c_c___r_t_c___clock___configuration_gad781a9f1f8aea8713287ca6d7d2ac683}\index{RCC RTC Clock Configuration@{RCC RTC Clock Configuration}!\_\_HAL\_RCC\_RTC\_CLKPRESCALER@{\_\_HAL\_RCC\_RTC\_CLKPRESCALER}}
+\index{\_\_HAL\_RCC\_RTC\_CLKPRESCALER@{\_\_HAL\_RCC\_RTC\_CLKPRESCALER}!RCC RTC Clock Configuration@{RCC RTC Clock Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_RTC\_CLKPRESCALER}{\_\_HAL\_RCC\_RTC\_CLKPRESCALER}}
+{\footnotesize\ttfamily \label{group___r_c_c___r_t_c___clock___configuration_gad781a9f1f8aea8713287ca6d7d2ac683} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RTC\+\_\+\+CLKPRESCALER(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+RTC\+\_\+\+CLKSOURCE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \textcolor{keywordflow}{do}\ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ if(((\_\_RTC\_CLKSOURCE\_\_)\ \&\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga63cfa8b19f84b2018e49afb4c69a76da}{RCC\_CSR\_RTCSEL\_HSE}})\ ==\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga63cfa8b19f84b2018e49afb4c69a76da}{RCC\_CSR\_RTCSEL\_HSE}})\ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ MODIFY\_REG(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaf5cb8ce29ab0c579e788999c96f34db3}{RCC\_CR\_RTCPRE}},\ ((\_\_RTC\_CLKSOURCE\_\_)\ \&\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaf5cb8ce29ab0c579e788999c96f34db3}{RCC\_CR\_RTCPRE}}));\ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\}\ \textcolor{keywordflow}{while}\ (0)}
+
+\end{DoxyCode}
+
+
+Macro to configure the RTC clock (RTCCLK). 
+
+\begin{DoxyNote}{Note}
+As the RTC clock configuration bits are in the Backup domain and write access is denied to this domain after reset, you have to enable write access using the Power Backup Access macro before to configure the RTC clock source (to be done once after reset). 
+
+Once the RTC clock is configured it cannot be changed unless the Backup domain is reset using \doxylink{group___r_c_c___r_t_c___clock___configuration_ga3bf7da608ff985873ca8e248fb1dc4f0}{\+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+BACKUPRESET\+\_\+\+FORCE()} macro, or by a Power On Reset (POR). 
+
+RTC prescaler cannot be modified if HSE is enabled (HSEON = 1).
+\end{DoxyNote}
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+\_\+\+RTC\+\_\+\+CLKSOURCE\+\_\+\+\_\+} & specifies the RTC clock source. This parameter can be one of the following values:\+ \begin{DoxyItemize}
+\item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_gacce0b2f54d103340d8c3a218e86e295d}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+NO\+\_\+\+CLK} No clock selected as RTC clock \item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_ga5dca8d63f250a20bd6bc005670d0c150}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+LSE} LSE selected as RTC clock \item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_gab47a1afb8b5eef9f20f4772961d0a5f4}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+LSI} LSI selected as RTC clock \item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_gac1ee63256acb5637e994abf629edaf3b}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+HSE\+\_\+\+DIV2} HSE divided by 2 selected as RTC clock \item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_ga0f45ba0fe6a8f125137d3cee8b49f7cc}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+HSE\+\_\+\+DIV4} HSE divided by 4 selected as RTC clock \item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_gaf4f0209bbf068b427617f380e8e42490}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+HSE\+\_\+\+DIV8} HSE divided by 8 selected as RTC clock \item \doxylink{group___r_c_c___r_t_c___l_c_d___clock___source_ga48e1ffd844b9e9192c5d7dbeed20765f}{RCC\+\_\+\+RTCCLKSOURCE\+\_\+\+HSE\+\_\+\+DIV16} HSE divided by 16 selected as RTC clock \end{DoxyItemize}
+\\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+If the LSE or LSI is used as RTC clock source, the RTC continues to work in STOP and STANDBY modes, and can be used as wakeup source. However, when the HSE clock is used as RTC clock source, the RTC cannot be used in STOP and STANDBY modes. 
+
+The maximum input clock frequency for RTC is 1MHz (when using HSE as RTC clock source). 
+\end{DoxyNote}
+\Hypertarget{group___r_c_c___r_t_c___clock___configuration_ga2d6c4c7e951bfd007d26988fbfe6eaa4}\index{RCC RTC Clock Configuration@{RCC RTC Clock Configuration}!\_\_HAL\_RCC\_RTC\_CONFIG@{\_\_HAL\_RCC\_RTC\_CONFIG}}
+\index{\_\_HAL\_RCC\_RTC\_CONFIG@{\_\_HAL\_RCC\_RTC\_CONFIG}!RCC RTC Clock Configuration@{RCC RTC Clock Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_RTC\_CONFIG}{\_\_HAL\_RCC\_RTC\_CONFIG}}
+{\footnotesize\ttfamily \label{group___r_c_c___r_t_c___clock___configuration_ga2d6c4c7e951bfd007d26988fbfe6eaa4} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RTC\+\_\+\+CONFIG(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+\_\+\+RTC\+\_\+\+CLKSOURCE\+\_\+\+\_\+}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \textcolor{keywordflow}{do}\ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \_\_HAL\_RCC\_RTC\_CLKPRESCALER(\_\_RTC\_CLKSOURCE\_\_);\ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CSR\ |=\ ((\_\_RTC\_CLKSOURCE\_\_)\ \&\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_ga9c870e6b0cf4e8e3f9ed37acaaf86f42}{RCC\_CSR\_RTCSEL}});\ \(\backslash\)}
+\DoxyCodeLine{\}\ \textcolor{keywordflow}{while}\ (0)}
+
+\end{DoxyCode}
+\Hypertarget{group___r_c_c___r_t_c___clock___configuration_gaab5eeb81fc9f0c8d4450069f7a751855}\index{RCC RTC Clock Configuration@{RCC RTC Clock Configuration}!\_\_HAL\_RCC\_RTC\_DISABLE@{\_\_HAL\_RCC\_RTC\_DISABLE}}
+\index{\_\_HAL\_RCC\_RTC\_DISABLE@{\_\_HAL\_RCC\_RTC\_DISABLE}!RCC RTC Clock Configuration@{RCC RTC Clock Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_RTC\_DISABLE}{\_\_HAL\_RCC\_RTC\_DISABLE}}
+{\footnotesize\ttfamily \label{group___r_c_c___r_t_c___clock___configuration_gaab5eeb81fc9f0c8d4450069f7a751855} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RTC\+\_\+\+DISABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga133aae6fc0d41bffab39ab223a7001de}{CLEAR\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CSR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaf06cc284da6687ccce83abb3696613f9}{RCC\_CSR\_RTCEN}})}
+
+\end{DoxyCode}
+
+
+Macro to disable the the RTC clock. 
+
+\begin{DoxyNote}{Note}
+These macros must be used only after the RTC clock source was selected. 
+\end{DoxyNote}
+\Hypertarget{group___r_c_c___r_t_c___clock___configuration_gab7cc36427c31da645a0e38e181f8ce0f}\index{RCC RTC Clock Configuration@{RCC RTC Clock Configuration}!\_\_HAL\_RCC\_RTC\_ENABLE@{\_\_HAL\_RCC\_RTC\_ENABLE}}
+\index{\_\_HAL\_RCC\_RTC\_ENABLE@{\_\_HAL\_RCC\_RTC\_ENABLE}!RCC RTC Clock Configuration@{RCC RTC Clock Configuration}}
+\doxysubsubsubsubsubsection{\texorpdfstring{\_\_HAL\_RCC\_RTC\_ENABLE}{\_\_HAL\_RCC\_RTC\_ENABLE}}
+{\footnotesize\ttfamily \label{group___r_c_c___r_t_c___clock___configuration_gab7cc36427c31da645a0e38e181f8ce0f} 
+\+\#define \+\_\+\+\_\+\+HAL\+\_\+\+RCC\+\_\+\+RTC\+\_\+\+ENABLE(\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+{\bfseries Value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{group___exported__macro_ga26474f43799fbade9cf300e21dd3a91a}{SET\_BIT}}(\doxymbox{\hyperlink{group___peripheral__declaration_ga74944438a086975793d26ae48d5882d4}{RCC}}-\/>CSR,\ \doxymbox{\hyperlink{group___peripheral___registers___bits___definition_gaf06cc284da6687ccce83abb3696613f9}{RCC\_CSR\_RTCEN}})}
+
+\end{DoxyCode}
+
+
+Macro to enable the the RTC clock. 
+
+\begin{DoxyNote}{Note}
+These macros must be used only after the RTC clock source was selected. 
+\end{DoxyNote}

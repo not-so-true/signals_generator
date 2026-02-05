@@ -1,0 +1,175 @@
+\doxysection{signals\+\_\+generator/\+\+Drivers/\+\+STM32\+L0xx\+\_\+\+HAL\+\_\+\+Driver/\+\+Inc/\+stm32l0xx\+\_\+hal\+\_\+flash\+\_\+ex.h File Reference}
+\hypertarget{stm32l0xx__hal__flash__ex_8h}{}\label{stm32l0xx__hal__flash__ex_8h}\index{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_flash\_ex.h@{signals\_generator/Drivers/STM32L0xx\_HAL\_Driver/Inc/stm32l0xx\_hal\_flash\_ex.h}}
+
+
+Header file of Flash HAL Extended module.  
+
+
+{\ttfamily \+\#include "{}stm32l0xx\+\_\+hal\+\_\+def.\+h"{}}\newline
+Include dependency graph for stm32l0xx\+\_\+hal\+\_\+flash\+\_\+ex.\+h:\+
+% FIG 0
+This graph shows which files directly or indirectly include this file:\+
+% FIG 1
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_f_l_a_s_h___erase_init_type_def}{FLASH\+\_\+\+Erase\+Init\+Type\+Def}}
+\begin{DoxyCompactList}\small\item\em FLASH Erase structure definition. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{struct_f_l_a_s_h___o_b_program_init_type_def}{FLASH\+\_\+\+OBProgram\+Init\+Type\+Def}}
+\begin{DoxyCompactList}\small\item\em FLASH Option Bytes PROGRAM structure definition. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___constants_gab6f93da61ab0bb049e44224ee640de57}{FLASH\+\_\+\+NBPAGES\+\_\+\+MAX}}~(\doxymbox{\hyperlink{group___f_l_a_s_h___page___size_gae69620948dea1b76e0ab7843ab719db7}{FLASH\+\_\+\+SIZE}} /\+ \doxymbox{\hyperlink{group___f_l_a_s_h___page___size_ga4cc14e2c99ae7f8e5a8e371d03c8532c}{FLASH\+\_\+\+PAGE\+\_\+\+SIZE}})
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___constants_ga47c0a8239451373910f64418c4a0bb41}{WRP\+\_\+\+MASK\+\_\+\+LOW}}~(0x0000\+FFFFU)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___constants_ga022b295d484d0463af6dd99db963073d}{WRP\+\_\+\+MASK\+\_\+\+HIGH}}~(0x\+FFFF0000U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_ga4d40dfc92b46733adbabaae5f3db59ab}{IS\+\_\+\+FLASH\+\_\+\+TYPEERASE}}(\+\_\+\+\_\+\+VALUE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_gaaced64683b0f15981a06f3d7581387a4}{IS\+\_\+\+OPTIONBYTE}}(\+\_\+\+\_\+\+VALUE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_ga14c03efeabcaa28b9be3be3e68865e10}{IS\+\_\+\+WRPSTATE}}(\+\_\+\+\_\+\+VALUE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_ga3c4b968d952e28cd4bea2e0a23055076}{IS\+\_\+\+OB\+\_\+\+WRP}}(\+\_\+\+\_\+\+PAGE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_ga478f97a3fc3df80bfff31ec6e90fe4f9}{IS\+\_\+\+OB\+\_\+\+RDP}}(\+\_\+\+\_\+\+LEVEL\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_gaeb13063a8437c23398ed21632b77d243}{IS\+\_\+\+OB\+\_\+\+BOR\+\_\+\+LEVEL}}(\+\_\+\+\_\+\+LEVEL\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_gac7984eb8f1c2943abad77f6cc6db1171}{IS\+\_\+\+OB\+\_\+\+IWDG\+\_\+\+SOURCE}}(\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_ga619ba079dedc08221f54a91a0fd84001}{IS\+\_\+\+OB\+\_\+\+STOP\+\_\+\+SOURCE}}(\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_ga6bd789efc30c91a93b7d1acebdae4a21}{IS\+\_\+\+OB\+\_\+\+STDBY\+\_\+\+SOURCE}}(\+\_\+\+\_\+\+SOURCE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_ga85ba222bdbbc17b41205e0b371c89721}{IS\+\_\+\+OB\+\_\+\+BOOT1}}(\+\_\+\+\_\+\+BOOT\+\_\+\+BIT1\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_gadadfe8375aa99976e14fea66234bf3ae}{IS\+\_\+\+TYPEPROGRAMDATA}}(\+\_\+\+\_\+\+VALUE\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_ga82ec8ebb9c08428f2a65ea5545b57d45}{IS\+\_\+\+FLASH\+\_\+\+DATA\+\_\+\+ADDRESS}}(\+\_\+\+\_\+\+ADDRESS\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_gac07480adefa0f54a920561a97c2e5b8a}{IS\+\_\+\+FLASH\+\_\+\+PROGRAM\+\_\+\+ADDRESS}}(\+\_\+\+\_\+\+ADDRESS\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___macros_gae4721a03a8aae12a05546ee7d1fd0f09}{IS\+\_\+\+NBPAGES}}(\+\_\+\+\_\+\+PAGES\+\_\+\+\_\+)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___type___erase_ga3664ce55155ec4990873c51737d787ce}{FLASH\+\_\+\+TYPEERASE\+\_\+\+PAGES}}~(0x00U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___type_ga48712a166ea192ddcda0f2653679f9ec}{OPTIONBYTE\+\_\+\+WRP}}~(0x01U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___type_ga8f0bdb21ef13bae39d5d8b6619e2df06}{OPTIONBYTE\+\_\+\+RDP}}~(0x02U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___type_gac7d843e666e15c79688a1914e8ffe7a5}{OPTIONBYTE\+\_\+\+USER}}~(0x04U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___type_gaf4063216c8386467d187663190936c07}{OPTIONBYTE\+\_\+\+BOR}}~(0x08U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___type_ga09d23020634e411297e48a97cd6aacaf}{OPTIONBYTE\+\_\+\+BOOT\+\_\+\+BIT1}}~(0x10U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___w_r_p___state_gaa34eb6205fe554f65a311ee974d5a4ab}{OB\+\_\+\+WRPSTATE\+\_\+\+DISABLE}}~(0x00U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___w_r_p___state_ga9fc463145ab57616baa36d95523186a1}{OB\+\_\+\+WRPSTATE\+\_\+\+ENABLE}}~(0x01U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___read___protection_ga22c7871bda267a2844ab9ca9f7bd38e4}{OB\+\_\+\+RDP\+\_\+\+LEVEL\+\_\+0}}~((uint8\+\_\+t)0x\+AA)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___read___protection_ga778207f0d12d87bbff9d55e985aba5bc}{OB\+\_\+\+RDP\+\_\+\+LEVEL\+\_\+1}}~((uint8\+\_\+t)0x\+BB)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___read___protection_ga2262afca565429ce2808d835c49e5ee6}{OB\+\_\+\+RDP\+\_\+\+LEVEL\+\_\+2}}
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___b_o_r___level_gaabc231cb1d05a94fe860f67bb5a37b12}{OB\+\_\+\+BOR\+\_\+\+OFF}}~((uint8\+\_\+t)0x00)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___b_o_r___level_ga3a888b788e75f0bc1f9add85c9ccd9d6}{OB\+\_\+\+BOR\+\_\+\+LEVEL1}}~((uint8\+\_\+t)0x08)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___b_o_r___level_gad678e849fcf817f6ed2d837538e8ebc2}{OB\+\_\+\+BOR\+\_\+\+LEVEL2}}~((uint8\+\_\+t)0x09)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___b_o_r___level_ga3132b8202c0a345e9dd33d136714b046}{OB\+\_\+\+BOR\+\_\+\+LEVEL3}}~((uint8\+\_\+t)0x0A)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___b_o_r___level_gaabff673365a8fc0c7e5b4d62f8b6f16c}{OB\+\_\+\+BOR\+\_\+\+LEVEL4}}~((uint8\+\_\+t)0x0B)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___b_o_r___level_ga20a498ddcc36d0fe244f280227364c07}{OB\+\_\+\+BOR\+\_\+\+LEVEL5}}~((uint8\+\_\+t)0x0C)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___i_watchdog_ga5a357e232c955444c3f2ccb9a937ffce}{OB\+\_\+\+IWDG\+\_\+\+SW}}~((uint8\+\_\+t)0x10)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___i_watchdog_gadfcbfa963d79c339ec8e2d5a7734e47a}{OB\+\_\+\+IWDG\+\_\+\+HW}}~((uint8\+\_\+t)0x00)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes__n_r_s_t___s_t_o_p_gac440badc145bc62ab85e1cbca9483584}{OB\+\_\+\+STOP\+\_\+\+NORST}}~((uint8\+\_\+t)0x20)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes__n_r_s_t___s_t_o_p_gaef92c03b1f279c532bfa13d3bb074b57}{OB\+\_\+\+STOP\+\_\+\+RST}}~((uint8\+\_\+t)0x00)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes__n_r_s_t___s_t_d_b_y_ga001d8bed938edd0640f5461f859c57af}{OB\+\_\+\+STDBY\+\_\+\+NORST}}~((uint8\+\_\+t)0x40)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes__n_r_s_t___s_t_d_b_y_ga69451a6f69247528f58735c9c83499ce}{OB\+\_\+\+STDBY\+\_\+\+RST}}~((uint8\+\_\+t)0x00)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___b_o_o_t_bit1_ga72932b05435cc0f206e2e1b497b55c03}{OB\+\_\+\+BOOT\+\_\+\+BIT1\+\_\+\+RESET}}~(uint8\+\_\+t)(0x00)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___option___bytes___b_o_o_t_bit1_ga43ad5fcc56cb46c23821a4ee0beebd93}{OB\+\_\+\+BOOT\+\_\+\+BIT1\+\_\+\+SET}}~(uint8\+\_\+t)(0x01)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___type___program___data_ga582ae928284a107072cc9d2964081f14}{FLASH\+\_\+\+TYPEPROGRAMDATA\+\_\+\+BYTE}}~(0x00U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___type___program___data_ga5273725206e7d7cda74148ba90c51c9f}{FLASH\+\_\+\+TYPEPROGRAMDATA\+\_\+\+HALFWORD}}~(0x01U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___type___program___data_ga84c4bbdde2127c45ff1dba539b96397f}{FLASH\+\_\+\+TYPEPROGRAMDATA\+\_\+\+WORD}}~(0x02U)
+\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_gac1c9f459b798cc3700b90a6245df5a1a}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+SET\+\_\+\+LATENCY}}(\+\_\+\+\_\+\+LATENCY\+\_\+\+\_\+)
+\begin{DoxyCompactList}\small\item\em Set the FLASH Latency. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_gaa537e44d74ce35ff5bfef80edf03f895}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+GET\+\_\+\+LATENCY}}()
+\begin{DoxyCompactList}\small\item\em Get the FLASH Latency. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_gad36059641057f824516303ea92734e6f}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+PREFETCH\+\_\+\+BUFFER\+\_\+\+ENABLE}}()
+\begin{DoxyCompactList}\small\item\em Enable the FLASH prefetch buffer. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_ga646a4cb92e85659334d14a8c78f0ede8}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+PREFETCH\+\_\+\+BUFFER\+\_\+\+DISABLE}}()
+\begin{DoxyCompactList}\small\item\em Disable the FLASH prefetch buffer. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_gabe982ca798cf751b1caf276d0d135b9c}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+BUFFER\+\_\+\+CACHE\+\_\+\+ENABLE}}()
+\begin{DoxyCompactList}\small\item\em Enable the FLASH Buffer cache. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_ga6085dd0234692593fff82edec670cf08}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+BUFFER\+\_\+\+CACHE\+\_\+\+DISABLE}}()
+\begin{DoxyCompactList}\small\item\em Disable the FLASH Buffer cache. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_ga22e1d2a9f1367947d534da37e1f9794e}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+PREREAD\+\_\+\+BUFFER\+\_\+\+ENABLE}}()
+\begin{DoxyCompactList}\small\item\em Enable the FLASH preread buffer. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_ga275f7b3a14a26b1c876bf7cc1f132177}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+PREREAD\+\_\+\+BUFFER\+\_\+\+DISABLE}}()
+\begin{DoxyCompactList}\small\item\em Disable the FLASH preread buffer. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_ga93004e7cf2386d656acd467a5013015e}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+SLEEP\+\_\+\+POWERDOWN\+\_\+\+ENABLE}}()
+\begin{DoxyCompactList}\small\item\em Enable the FLASH power down during Sleep mode. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_gafde0b06ca855f4bb02e94ba21ca8a19b}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+SLEEP\+\_\+\+POWERDOWN\+\_\+\+DISABLE}}()
+\begin{DoxyCompactList}\small\item\em Disable the FLASH power down during Sleep mode. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_ga73029745a0042834ae7c332fbafc7bb1}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+POWER\+\_\+\+DOWN\+\_\+\+ENABLE}}()
+\begin{DoxyCompactList}\small\item\em Enable the Flash Run power down mode. \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___macros_gaf19524e11b9492975bbecc62ae4c4de6}{\+\_\+\+\_\+\+HAL\+\_\+\+FLASH\+\_\+\+POWER\+\_\+\+DOWN\+\_\+\+DISABLE}}()
+\begin{DoxyCompactList}\small\item\em Disable the Flash Run power down mode. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{group___f_l_a_s_h_ex___private___functions_ga35fd7dd876d296b20c2733f55dde7da7}{FLASH\+\_\+\+Page\+Erase}} (uint32\+\_\+t Page\+Address)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___functions___group1_ga9c4e0c7b4f528b7cccae6ad610eb5953}{HAL\+\_\+\+FLASHEx\+\_\+\+Erase}} (\doxymbox{\hyperlink{struct_f_l_a_s_h___erase_init_type_def}{FLASH\+\_\+\+Erase\+Init\+Type\+Def}} \texorpdfstring{$\ast$}{*}p\+Erase\+Init, uint32\+\_\+t \texorpdfstring{$\ast$}{*}Page\+Error)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___functions___group1_gaf58c6764859e4febc21abe462dfb2615}{HAL\+\_\+\+FLASHEx\+\_\+\+Erase\+\_\+\+IT}} (\doxymbox{\hyperlink{struct_f_l_a_s_h___erase_init_type_def}{FLASH\+\_\+\+Erase\+Init\+Type\+Def}} \texorpdfstring{$\ast$}{*}p\+Erase\+Init)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___functions___group2_ga001dd4a8defa9eb24a17c4df5953a41d}{HAL\+\_\+\+FLASHEx\+\_\+\+OBProgram}} (\doxymbox{\hyperlink{struct_f_l_a_s_h___o_b_program_init_type_def}{FLASH\+\_\+\+OBProgram\+Init\+Type\+Def}} \texorpdfstring{$\ast$}{*}p\+OBInit)
+\item 
+void \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___functions___group2_ga6d45d5442b8147533b1100ec40fe75d7}{HAL\+\_\+\+FLASHEx\+\_\+\+OBGet\+Config}} (\doxymbox{\hyperlink{struct_f_l_a_s_h___o_b_program_init_type_def}{FLASH\+\_\+\+OBProgram\+Init\+Type\+Def}} \texorpdfstring{$\ast$}{*}p\+OBInit)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___functions___group3_ga082faf633bcd8b7b4c1283fec5bd08ee}{HAL\+\_\+\+FLASHEx\+\_\+\+DATAEEPROM\+\_\+\+Unlock}} (void)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___functions___group3_gac96f288a5ca4d57e336c909903961e22}{HAL\+\_\+\+FLASHEx\+\_\+\+DATAEEPROM\+\_\+\+Lock}} (void)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___functions___group3_ga9417a508515f6f4a33616646b4b8e645}{HAL\+\_\+\+FLASHEx\+\_\+\+DATAEEPROM\+\_\+\+Erase}} (uint32\+\_\+t Address)
+\item 
+\doxymbox{\hyperlink{stm32l0xx__hal__def_8h_a63c0679d1cb8b8c684fbb0632743478f}{HAL\+\_\+\+Status\+Type\+Def}} \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___functions___group3_ga8c76627b8f1073dfe90ac55d9a5bdd6f}{HAL\+\_\+\+FLASHEx\+\_\+\+DATAEEPROM\+\_\+\+Program}} (uint32\+\_\+t Type\+Program, uint32\+\_\+t Address, uint32\+\_\+t Data)
+\item 
+void \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___functions___group3_gaf196e67da2ebfb4373eb0d6232a4f2ba}{HAL\+\_\+\+FLASHEx\+\_\+\+DATAEEPROM\+\_\+\+Enable\+Fixed\+Time\+Program}} (void)
+\item 
+void \doxymbox{\hyperlink{group___f_l_a_s_h_ex___exported___functions___group3_gaf353ffb32f1101493c9eb12c9b498f50}{HAL\+\_\+\+FLASHEx\+\_\+\+DATAEEPROM\+\_\+\+Disable\+Fixed\+Time\+Program}} (void)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Header file of Flash HAL Extended module. 
+
+\begin{DoxyAuthor}{Author}
+MCD Application Team 
+\end{DoxyAuthor}
+\begin{DoxyAttention}{Attention}
+
+\end{DoxyAttention}
+Copyright (c) 2016 STMicroelectronics. All rights reserved.
+
+This software is licensed under terms that can be found in the LICENSE file in the root directory of this software component. If no LICENSE file comes with this software, it is provided AS-\/\+IS. 
